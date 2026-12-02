@@ -1,3550 +1,3574 @@
 {
-  "generatedAt": "2026-12-02T18:51:37.963200Z",
-  "teams": [
+ "generatedAt": "2026-12-02T19:50:51.936435Z",
+ "teams": [
+  {
+   "id": 1,
+   "name": "Men's Soccer",
+   "athletes": [
     {
-      "id": 1,
-      "name": "Men's Soccer",
-      "athletes": [
-        {
-          "id": 1,
-          "name": "Casey Shea",
-          "classYear": "Sr."
-        },
-        {
-          "id": 2,
-          "name": "Connor Smith",
-          "classYear": "So."
-        },
-        {
-          "id": 3,
-          "name": "Thomas Rooney",
-          "classYear": "Jr."
-        },
-        {
-          "id": 4,
-          "name": "Jayden Fokuo",
-          "classYear": "Fy."
-        },
-        {
-          "id": 5,
-          "name": "Dylan Hoke",
-          "classYear": "Jr."
-        },
-        {
-          "id": 6,
-          "name": "Freddie Taylor",
-          "classYear": "So."
-        },
-        {
-          "id": 7,
-          "name": "Marco Perugini",
-          "classYear": "Sr."
-        },
-        {
-          "id": 8,
-          "name": "Callum Eager",
-          "classYear": "Fy."
-        },
-        {
-          "id": 9,
-          "name": "Kimani Hopps",
-          "classYear": "So."
-        },
-        {
-          "id": 10,
-          "name": "Oliver Bantu",
-          "classYear": "So."
-        },
-        {
-          "id": 11,
-          "name": "Max Lee",
-          "classYear": "So."
-        },
-        {
-          "id": 12,
-          "name": "Gavin Mpiana",
-          "classYear": "Sr."
-        },
-        {
-          "id": 13,
-          "name": "Daniel Woodward",
-          "classYear": "So."
-        },
-        {
-          "id": 14,
-          "name": "Max Haberman",
-          "classYear": "Sr."
-        },
-        {
-          "id": 15,
-          "name": "Ebenezer Lamptey",
-          "classYear": "So."
-        },
-        {
-          "id": 16,
-          "name": "Devin Kellan",
-          "classYear": "Fy."
-        },
-        {
-          "id": 17,
-          "name": "Sean Fernandez-Davila",
-          "classYear": "Jr."
-        },
-        {
-          "id": 18,
-          "name": "Nicholas Warren",
-          "classYear": "Fy."
-        },
-        {
-          "id": 19,
-          "name": "Charlie Emery",
-          "classYear": "Sr."
-        },
-        {
-          "id": 20,
-          "name": "Charlie Riegel",
-          "classYear": "Jr."
-        },
-        {
-          "id": 21,
-          "name": "Shinya Frank",
-          "classYear": "So."
-        },
-        {
-          "id": 22,
-          "name": "Kimball Bryant",
-          "classYear": "So."
-        },
-        {
-          "id": 23,
-          "name": "Cole Turner",
-          "classYear": "Fy."
-        },
-        {
-          "id": 24,
-          "name": "Chase Corcoran",
-          "classYear": "So."
-        },
-        {
-          "id": 25,
-          "name": "Axel Nilsen",
-          "classYear": "So."
-        },
-        {
-          "id": 26,
-          "name": "Charlie Miles",
-          "classYear": "Sr."
-        },
-        {
-          "id": 27,
-          "name": "Rafael Moro",
-          "classYear": "Jr."
-        },
-        {
-          "id": 28,
-          "name": "Anish Reid",
-          "classYear": "Sr."
-        },
-        {
-          "id": 29,
-          "name": "Quintus Simmons",
-          "classYear": "Fy."
-        },
-        {
-          "id": 30,
-          "name": "Connor Taylor",
-          "classYear": "Fy."
-        },
-        {
-          "id": 31,
-          "name": "Mateo Cosentino",
-          "classYear": "Fy."
-        },
-        {
-          "id": 32,
-          "name": "Matt Walloff",
-          "classYear": "Fy."
-        },
-        {
-          "id": 33,
-          "name": "Boston Childers",
-          "classYear": "Fy."
-        },
-        {
-          "id": 34,
-          "name": "Kevin Hwong",
-          "classYear": "Sr."
-        },
-        {
-          "id": 35,
-          "name": "Max Weiss",
-          "classYear": "Sr."
-        },
-        {
-          "id": 36,
-          "name": "Henry Lester",
-          "classYear": "Jr."
-        },
-        {
-          "id": 37,
-          "name": "Andrew Lowenhar",
-          "classYear": "So."
-        }
-      ]
+     "id": 1,
+     "name": "Casey Shea",
+     "classYear": "Sr."
     },
     {
-      "id": 2,
-      "name": "Women's Soccer",
-      "athletes": [
-        {
-          "id": 38,
-          "name": "Maia Kafer",
-          "classYear": "Jr."
-        },
-        {
-          "id": 39,
-          "name": "Lucy Parker",
-          "classYear": "Jr."
-        },
-        {
-          "id": 40,
-          "name": "Danica Zicha",
-          "classYear": "Fy."
-        },
-        {
-          "id": 41,
-          "name": "Chloe Koubel",
-          "classYear": "Jr."
-        },
-        {
-          "id": 42,
-          "name": "Lilla Kate Tucker",
-          "classYear": "Sr."
-        },
-        {
-          "id": 43,
-          "name": "Lila Cervino",
-          "classYear": "Fy."
-        },
-        {
-          "id": 44,
-          "name": "Saylor Redfearn",
-          "classYear": "Jr."
-        },
-        {
-          "id": 45,
-          "name": "Maya Griffin",
-          "classYear": "Sr."
-        },
-        {
-          "id": 46,
-          "name": "Myla Berrien",
-          "classYear": "Fy."
-        },
-        {
-          "id": 47,
-          "name": "Blessing Kieh",
-          "classYear": "Jr."
-        },
-        {
-          "id": 48,
-          "name": "Rian Goertz",
-          "classYear": "Jr."
-        },
-        {
-          "id": 49,
-          "name": "Lucy Hurlbut",
-          "classYear": "So."
-        },
-        {
-          "id": 50,
-          "name": "Piper Rothman",
-          "classYear": "Fy."
-        },
-        {
-          "id": 51,
-          "name": "Zola Alcaro",
-          "classYear": "Sr."
-        },
-        {
-          "id": 52,
-          "name": "Talia Metz-Topodas",
-          "classYear": "So."
-        },
-        {
-          "id": 53,
-          "name": "Anna Kalapatapu",
-          "classYear": "Sr."
-        },
-        {
-          "id": 54,
-          "name": "Claire Chace",
-          "classYear": "So."
-        },
-        {
-          "id": 55,
-          "name": "Mae Mastrullo",
-          "classYear": "Jr."
-        },
-        {
-          "id": 56,
-          "name": "Evan Millard",
-          "classYear": "Fy."
-        },
-        {
-          "id": 57,
-          "name": "Paige Maffei",
-          "classYear": "Sr."
-        },
-        {
-          "id": 58,
-          "name": "Hailey Stern",
-          "classYear": "Fy."
-        },
-        {
-          "id": 59,
-          "name": "Emma Ward",
-          "classYear": "Sr."
-        },
-        {
-          "id": 60,
-          "name": "Juliana Grontzos",
-          "classYear": "Jr."
-        },
-        {
-          "id": 61,
-          "name": "Victoria Barakat",
-          "classYear": "Jr."
-        },
-        {
-          "id": 62,
-          "name": "Juliet Gardner",
-          "classYear": "Fy."
-        },
-        {
-          "id": 63,
-          "name": "Olivia Smith",
-          "classYear": "Sr."
-        },
-        {
-          "id": 64,
-          "name": "Una McCorry",
-          "classYear": "Sr."
-        },
-        {
-          "id": 65,
-          "name": "Morgan Lovell",
-          "classYear": "Fy."
-        },
-        {
-          "id": 66,
-          "name": "Eleanore Hickman",
-          "classYear": "So."
-        },
-        {
-          "id": 67,
-          "name": "Gwyneth Dygean",
-          "classYear": "Fy."
-        },
-        {
-          "id": 68,
-          "name": "Colette Iwakoshi",
-          "classYear": "Fy."
-        },
-        {
-          "id": 69,
-          "name": "Virginia Head",
-          "classYear": "Jr."
-        },
-        {
-          "id": 70,
-          "name": "Jasmine Graham",
-          "classYear": "Fy."
-        }
-      ]
+     "id": 2,
+     "name": "Connor Smith",
+     "classYear": "So."
     },
     {
-      "id": 3,
-      "name": "Field Hockey",
-      "athletes": [
-        {
-          "id": 71,
-          "name": "Ella Fowler",
-          "classYear": "Fy."
-        },
-        {
-          "id": 72,
-          "name": "Megan Pons",
-          "classYear": "Sr."
-        },
-        {
-          "id": 73,
-          "name": "Meredith du Four",
-          "classYear": "Jr."
-        },
-        {
-          "id": 74,
-          "name": "Eloise Montagano",
-          "classYear": "Fy."
-        },
-        {
-          "id": 75,
-          "name": "Alex Flynn",
-          "classYear": "So."
-        },
-        {
-          "id": 76,
-          "name": "Serena Moore",
-          "classYear": "Jr."
-        },
-        {
-          "id": 77,
-          "name": "Reese Ziegler",
-          "classYear": "Jr."
-        },
-        {
-          "id": 78,
-          "name": "Maddie Mason",
-          "classYear": "Sr."
-        },
-        {
-          "id": 79,
-          "name": "Jamie Culbreth",
-          "classYear": "Fy."
-        },
-        {
-          "id": 80,
-          "name": "Lola Gallo",
-          "classYear": "Fy."
-        },
-        {
-          "id": 81,
-          "name": "Alexa Blaeser",
-          "classYear": "Fy."
-        },
-        {
-          "id": 82,
-          "name": "Frances Brisbane",
-          "classYear": "Sr."
-        },
-        {
-          "id": 83,
-          "name": "Isabelle Steiner",
-          "classYear": "Jr."
-        },
-        {
-          "id": 84,
-          "name": "Ashley Henderson",
-          "classYear": "Fy."
-        },
-        {
-          "id": 85,
-          "name": "Abbie Cotter",
-          "classYear": "Fy."
-        },
-        {
-          "id": 86,
-          "name": "Regan Walke",
-          "classYear": "Fy."
-        },
-        {
-          "id": 87,
-          "name": "Kellyn Scheel",
-          "classYear": "Sr."
-        },
-        {
-          "id": 88,
-          "name": "Eliza Farwell",
-          "classYear": "Fy."
-        },
-        {
-          "id": 89,
-          "name": "Sadie Gearan",
-          "classYear": "Sr."
-        },
-        {
-          "id": 90,
-          "name": "Elizabeth Bonner",
-          "classYear": "Jr."
-        },
-        {
-          "id": 91,
-          "name": "Julia O'Neil",
-          "classYear": "Fy."
-        },
-        {
-          "id": 92,
-          "name": "Katie Dickson",
-          "classYear": "Fy."
-        },
-        {
-          "id": 93,
-          "name": "Isabella Carnall",
-          "classYear": "So."
-        },
-        {
-          "id": 94,
-          "name": "Ellie Costanza",
-          "classYear": "So."
-        },
-        {
-          "id": 95,
-          "name": "Emily Kulpa",
-          "classYear": "Jr."
-        }
-      ]
+     "id": 3,
+     "name": "Thomas Rooney",
+     "classYear": "Jr."
     },
     {
-      "id": 4,
-      "name": "Women's Volleyball",
-      "athletes": [
-        {
-          "id": 96,
-          "name": "Caroline Festersen",
-          "classYear": "Sr."
-        },
-        {
-          "id": 97,
-          "name": "Reagan Pace",
-          "classYear": "So."
-        },
-        {
-          "id": 98,
-          "name": "Sienna McCormack",
-          "classYear": "Jr."
-        },
-        {
-          "id": 99,
-          "name": "Evie Lockwood Mullaney",
-          "classYear": "Sr."
-        },
-        {
-          "id": 100,
-          "name": "Sarah Woodhouse",
-          "classYear": "Jr."
-        },
-        {
-          "id": 101,
-          "name": "Emma Hoffmann",
-          "classYear": "Jr."
-        },
-        {
-          "id": 102,
-          "name": "Lexi Rosenblatt",
-          "classYear": "Fy."
-        },
-        {
-          "id": 103,
-          "name": "Vibha Sheth",
-          "classYear": "So."
-        },
-        {
-          "id": 104,
-          "name": "Dylan Kokkinos",
-          "classYear": "So."
-        },
-        {
-          "id": 105,
-          "name": "Taylor Chatigny",
-          "classYear": "So."
-        },
-        {
-          "id": 106,
-          "name": "Tilde Keatley",
-          "classYear": "So."
-        },
-        {
-          "id": 107,
-          "name": "Josie Kelly",
-          "classYear": "Jr."
-        },
-        {
-          "id": 108,
-          "name": "Rae Wartelle",
-          "classYear": "Sr."
-        },
-        {
-          "id": 109,
-          "name": "Aubrie Letourneau",
-          "classYear": "So."
-        },
-        {
-          "id": 110,
-          "name": "Emilie Ferdinand",
-          "classYear": "Fy."
-        },
-        {
-          "id": 111,
-          "name": "Audrey Hoffman",
-          "classYear": "Fy."
-        },
-        {
-          "id": 112,
-          "name": "Keira Deeney",
-          "classYear": "Fy."
-        },
-        {
-          "id": 113,
-          "name": "Taylor Merrifield",
-          "classYear": "Sr."
-        },
-        {
-          "id": 114,
-          "name": "Lola Railsback",
-          "classYear": "Fy."
-        },
-        {
-          "id": 115,
-          "name": "Jocelyn Bickford",
-          "classYear": "So."
-        },
-        {
-          "id": 116,
-          "name": "Natalie Huang",
-          "classYear": "Fy."
-        }
-      ]
+     "id": 4,
+     "name": "Jayden Fokuo",
+     "classYear": "Fy."
     },
     {
-      "id": 5,
-      "name": "Men's Cross Country",
-      "athletes": [
-        {
-          "id": 117,
-          "name": "Dax Arnold",
-          "classYear": "Sr."
-        },
-        {
-          "id": 118,
-          "name": "Josh Barzilai",
-          "classYear": "Jr."
-        },
-        {
-          "id": 119,
-          "name": "Brendan Capodanno",
-          "classYear": "Sr."
-        },
-        {
-          "id": 120,
-          "name": "Timothy Chase",
-          "classYear": "Fy."
-        },
-        {
-          "id": 121,
-          "name": "Wallace Dangora",
-          "classYear": "Fy."
-        },
-        {
-          "id": 122,
-          "name": "John Disturco",
-          "classYear": "So."
-        },
-        {
-          "id": 123,
-          "name": "Malcolm Frank-McKnight",
-          "classYear": "Jr."
-        },
-        {
-          "id": 124,
-          "name": "David Iacino",
-          "classYear": "Jr."
-        },
-        {
-          "id": 125,
-          "name": "Ellis Iurilli-Hough",
-          "classYear": "Sr."
-        },
-        {
-          "id": 126,
-          "name": "Max Jervey",
-          "classYear": "Jr."
-        },
-        {
-          "id": 127,
-          "name": "Liam Kemeza",
-          "classYear": "Fy."
-        },
-        {
-          "id": 128,
-          "name": "Leo Klint",
-          "classYear": "Fy."
-        },
-        {
-          "id": 129,
-          "name": "Tristen McDonough",
-          "classYear": "So."
-        },
-        {
-          "id": 130,
-          "name": "Gray McGuinness",
-          "classYear": "Fy."
-        },
-        {
-          "id": 131,
-          "name": "Parker Medlin",
-          "classYear": "Fy."
-        },
-        {
-          "id": 132,
-          "name": "Brady Morvay",
-          "classYear": "So."
-        },
-        {
-          "id": 133,
-          "name": "William Norris",
-          "classYear": "Fy."
-        },
-        {
-          "id": 134,
-          "name": "Alex Santos Acosta",
-          "classYear": "Jr."
-        },
-        {
-          "id": 135,
-          "name": "Avery Selber",
-          "classYear": "So."
-        },
-        {
-          "id": 136,
-          "name": "Soshant Shahbazi",
-          "classYear": "Fy."
-        },
-        {
-          "id": 137,
-          "name": "Ronan Staab",
-          "classYear": "Sr."
-        },
-        {
-          "id": 138,
-          "name": "Carter Stevenson",
-          "classYear": "Fy."
-        },
-        {
-          "id": 139,
-          "name": "Ryan Taylor",
-          "classYear": "Fy."
-        },
-        {
-          "id": 140,
-          "name": "Ozan Turner",
-          "classYear": "Sr."
-        },
-        {
-          "id": 141,
-          "name": "Emmitt Wilson",
-          "classYear": "So."
-        }
-      ]
+     "id": 5,
+     "name": "Dylan Hoke",
+     "classYear": "Jr."
     },
     {
-      "id": 6,
-      "name": "Women's Cross Country",
-      "athletes": [
-        {
-          "id": 142,
-          "name": "Kolka Alexander",
-          "classYear": "Fy."
-        },
-        {
-          "id": 143,
-          "name": "Asa Bruno",
-          "classYear": "Fy."
-        },
-        {
-          "id": 144,
-          "name": "Gracie Canon",
-          "classYear": "So."
-        },
-        {
-          "id": 145,
-          "name": "Julia Coyle",
-          "classYear": "Jr."
-        },
-        {
-          "id": 146,
-          "name": "Kiernan Crary-Gracz",
-          "classYear": "Fy."
-        },
-        {
-          "id": 147,
-          "name": "Molly Donovan",
-          "classYear": "Sr."
-        },
-        {
-          "id": 148,
-          "name": "Arfa Edhi",
-          "classYear": "Jr."
-        },
-        {
-          "id": 149,
-          "name": "Maddalena Figueroa-Starr",
-          "classYear": "Fy."
-        },
-        {
-          "id": 150,
-          "name": "Brooke Gilroy",
-          "classYear": "Fy."
-        },
-        {
-          "id": 151,
-          "name": "Caroline Graziani",
-          "classYear": "Sr."
-        },
-        {
-          "id": 152,
-          "name": "Chase Ireland",
-          "classYear": "Sr."
-        },
-        {
-          "id": 153,
-          "name": "Astrid Jones",
-          "classYear": "So."
-        },
-        {
-          "id": 154,
-          "name": "Cleo Kilpatrick",
-          "classYear": "Jr."
-        },
-        {
-          "id": 155,
-          "name": "Zuzanna Kwasniewski",
-          "classYear": "Fy."
-        },
-        {
-          "id": 156,
-          "name": "Brooke Law",
-          "classYear": "Jr."
-        },
-        {
-          "id": 157,
-          "name": "Mary Lonergan",
-          "classYear": "Sr."
-        },
-        {
-          "id": 158,
-          "name": "Violet Lowney",
-          "classYear": "So."
-        },
-        {
-          "id": 159,
-          "name": "Alyssa Lynch",
-          "classYear": "Fy."
-        },
-        {
-          "id": 160,
-          "name": "Molly Mazzaferro",
-          "classYear": "Fy."
-        },
-        {
-          "id": 161,
-          "name": "Gabbie Mogavero",
-          "classYear": "Jr."
-        },
-        {
-          "id": 162,
-          "name": "Kate Moroney",
-          "classYear": "Sr."
-        },
-        {
-          "id": 163,
-          "name": "Hannah Petersen",
-          "classYear": "Fy."
-        },
-        {
-          "id": 164,
-          "name": "Lillian Pope",
-          "classYear": "Fy."
-        },
-        {
-          "id": 165,
-          "name": "Lain Potter",
-          "classYear": "So."
-        },
-        {
-          "id": 166,
-          "name": "Juliet Provost",
-          "classYear": "So."
-        },
-        {
-          "id": 167,
-          "name": "April Schilling",
-          "classYear": "Sr."
-        },
-        {
-          "id": 168,
-          "name": "Greta Schmitt",
-          "classYear": "So."
-        },
-        {
-          "id": 169,
-          "name": "Kaya Schwenke",
-          "classYear": "Jr."
-        },
-        {
-          "id": 170,
-          "name": "Kiera Tallas",
-          "classYear": "Sr."
-        },
-        {
-          "id": 171,
-          "name": "Abby Williams",
-          "classYear": "Sr."
-        },
-        {
-          "id": 172,
-          "name": "Mia Wolpe",
-          "classYear": "Sr."
-        }
-      ]
+     "id": 6,
+     "name": "Freddie Taylor",
+     "classYear": "So."
     },
     {
-      "id": 7,
-      "name": "Men's Water Polo",
-      "athletes": [
-        {
-          "id": 173,
-          "name": "Artem Kyselov",
-          "classYear": "Jr."
-        },
-        {
-          "id": 174,
-          "name": "Graham Hege",
-          "classYear": "Fy."
-        },
-        {
-          "id": 175,
-          "name": "Baxter Bertozzi",
-          "classYear": "Fy."
-        },
-        {
-          "id": 176,
-          "name": "Cormac Stevens",
-          "classYear": "Sr."
-        },
-        {
-          "id": 177,
-          "name": "Paul Podrebarac",
-          "classYear": "Jr."
-        },
-        {
-          "id": 178,
-          "name": "Andrew Rose",
-          "classYear": "Fy."
-        },
-        {
-          "id": 179,
-          "name": "Benjamin Turner",
-          "classYear": "Fy."
-        },
-        {
-          "id": 180,
-          "name": "Kale Halfacre",
-          "classYear": "So."
-        },
-        {
-          "id": 181,
-          "name": "Keegan Kosiba",
-          "classYear": "Jr."
-        },
-        {
-          "id": 182,
-          "name": "Bruno Beznos",
-          "classYear": "Fy."
-        },
-        {
-          "id": 183,
-          "name": "Ethan Hipsky",
-          "classYear": "Sr."
-        },
-        {
-          "id": 184,
-          "name": "Jesse Ellis",
-          "classYear": "Sr."
-        },
-        {
-          "id": 185,
-          "name": "Laird Welch",
-          "classYear": "Fy."
-        },
-        {
-          "id": 186,
-          "name": "Connor McLean",
-          "classYear": "Fy."
-        },
-        {
-          "id": 187,
-          "name": "Jack Dillon",
-          "classYear": "Fy."
-        },
-        {
-          "id": 188,
-          "name": "Zach Dixon",
-          "classYear": "So."
-        }
-      ]
+     "id": 7,
+     "name": "Marco Perugini",
+     "classYear": "Sr."
     },
     {
-      "id": 8,
-      "name": "Sailing",
-      "athletes": [
-        {
-          "id": 189,
-          "name": "Ariel Belson",
-          "classYear": "Fy."
-        },
-        {
-          "id": 190,
-          "name": "Liam Boukris",
-          "classYear": "Jr."
-        },
-        {
-          "id": 191,
-          "name": "Leif Carlson",
-          "classYear": "Fy."
-        },
-        {
-          "id": 192,
-          "name": "Keegan Chatburn",
-          "classYear": "So."
-        },
-        {
-          "id": 193,
-          "name": "Wells Connor",
-          "classYear": "So."
-        },
-        {
-          "id": 194,
-          "name": "Alex Daigle",
-          "classYear": "So."
-        },
-        {
-          "id": 195,
-          "name": "Alexandra Demopoulos",
-          "classYear": "Fy."
-        },
-        {
-          "id": 196,
-          "name": "Jake Demos",
-          "classYear": "Sr."
-        },
-        {
-          "id": 197,
-          "name": "Natalie Fear",
-          "classYear": "Jr."
-        },
-        {
-          "id": 198,
-          "name": "Lily Fryling",
-          "classYear": "Jr."
-        },
-        {
-          "id": 199,
-          "name": "Tatem Gee",
-          "classYear": "Sr."
-        },
-        {
-          "id": 200,
-          "name": "Tattie Gibbs",
-          "classYear": "Jr."
-        },
-        {
-          "id": 201,
-          "name": "Nadia Goodman",
-          "classYear": "So."
-        },
-        {
-          "id": 202,
-          "name": "William Hurd",
-          "classYear": "Sr."
-        },
-        {
-          "id": 203,
-          "name": "Maddie Jarbeau",
-          "classYear": "Jr."
-        },
-        {
-          "id": 204,
-          "name": "Cy Johnston",
-          "classYear": "Sr."
-        },
-        {
-          "id": 205,
-          "name": "Isaac Kaldor",
-          "classYear": "So."
-        },
-        {
-          "id": 206,
-          "name": "Jeremiah McCarthy",
-          "classYear": "Fy."
-        },
-        {
-          "id": 207,
-          "name": "Caroline McClain",
-          "classYear": "So."
-        },
-        {
-          "id": 208,
-          "name": "Charlotte McDonald",
-          "classYear": "So."
-        },
-        {
-          "id": 209,
-          "name": "Lyra Monaco",
-          "classYear": "Fy."
-        },
-        {
-          "id": 210,
-          "name": "Rory Murray",
-          "classYear": "So."
-        },
-        {
-          "id": 211,
-          "name": "Grace Popp",
-          "classYear": "Jr."
-        },
-        {
-          "id": 212,
-          "name": "Finley Regan",
-          "classYear": "Sr."
-        },
-        {
-          "id": 213,
-          "name": "June Roe",
-          "classYear": "Jr."
-        },
-        {
-          "id": 214,
-          "name": "Lily Saffer",
-          "classYear": "Sr."
-        },
-        {
-          "id": 215,
-          "name": "Henry Scholz",
-          "classYear": "Sr."
-        },
-        {
-          "id": 216,
-          "name": "Julia Scipione",
-          "classYear": "So."
-        },
-        {
-          "id": 217,
-          "name": "Vivian Smith",
-          "classYear": "Sr."
-        },
-        {
-          "id": 218,
-          "name": "Oliver Sperry",
-          "classYear": "So."
-        },
-        {
-          "id": 219,
-          "name": "Griffin Stead",
-          "classYear": "Sr."
-        },
-        {
-          "id": 220,
-          "name": "Lily Stemhagen",
-          "classYear": "So."
-        },
-        {
-          "id": 221,
-          "name": "Madeline Synnestvedt",
-          "classYear": "Sr."
-        },
-        {
-          "id": 222,
-          "name": "Wyatt Tauber",
-          "classYear": "So."
-        },
-        {
-          "id": 223,
-          "name": "Stevie Thomsen",
-          "classYear": "Sr."
-        },
-        {
-          "id": 224,
-          "name": "Joseph Whelan",
-          "classYear": "So."
-        },
-        {
-          "id": 225,
-          "name": "Sienna Young",
-          "classYear": "So."
-        }
-      ]
+     "id": 8,
+     "name": "Callum Eager",
+     "classYear": "Fy."
     },
     {
-      "id": 9,
-      "name": "Men's Rowing",
-      "athletes": [
-        {
-          "id": 226,
-          "name": "Dean Aly",
-          "classYear": "Fy."
-        },
-        {
-          "id": 227,
-          "name": "Samuel Bailey",
-          "classYear": "Sr."
-        },
-        {
-          "id": 228,
-          "name": "Tyler Benjamin",
-          "classYear": "Jr."
-        },
-        {
-          "id": 229,
-          "name": "Alex Berman",
-          "classYear": "So."
-        },
-        {
-          "id": 230,
-          "name": "Ian Bone",
-          "classYear": "Fy."
-        },
-        {
-          "id": 231,
-          "name": "Cade Brekken",
-          "classYear": "So."
-        },
-        {
-          "id": 232,
-          "name": "Jake Cataldi",
-          "classYear": "Jr."
-        },
-        {
-          "id": 233,
-          "name": "Aidan Dean",
-          "classYear": "Fy."
-        },
-        {
-          "id": 234,
-          "name": "Matteo Feola",
-          "classYear": "So."
-        },
-        {
-          "id": 235,
-          "name": "Molly Goodwin",
-          "classYear": "So."
-        },
-        {
-          "id": 236,
-          "name": "Hugh Hewson",
-          "classYear": "Fy."
-        },
-        {
-          "id": 237,
-          "name": "Romi Iluz",
-          "classYear": "Fy."
-        },
-        {
-          "id": 238,
-          "name": "Julian Kash",
-          "classYear": "Fy."
-        },
-        {
-          "id": 239,
-          "name": "Ahren Klein",
-          "classYear": "So."
-        },
-        {
-          "id": 240,
-          "name": "Ben Levine",
-          "classYear": "Sr."
-        },
-        {
-          "id": 241,
-          "name": "Zack Martin",
-          "classYear": "Fy."
-        },
-        {
-          "id": 242,
-          "name": "Tenzin McCabe",
-          "classYear": "Fy."
-        },
-        {
-          "id": 243,
-          "name": "Bonaventure Nyankpani",
-          "classYear": "So."
-        },
-        {
-          "id": 244,
-          "name": "Simon Potoma",
-          "classYear": "So."
-        },
-        {
-          "id": 245,
-          "name": "Tony Reynoso",
-          "classYear": "Fy."
-        },
-        {
-          "id": 246,
-          "name": "Dixson Roe",
-          "classYear": "Fy."
-        },
-        {
-          "id": 247,
-          "name": "Colton Rooney",
-          "classYear": "So."
-        },
-        {
-          "id": 248,
-          "name": "Akiva Roschy",
-          "classYear": "Fy."
-        },
-        {
-          "id": 249,
-          "name": "Hugo Simonetti",
-          "classYear": "Fy."
-        },
-        {
-          "id": 250,
-          "name": "Ivy Smith",
-          "classYear": "Fy."
-        },
-        {
-          "id": 251,
-          "name": "Charlie Snoke",
-          "classYear": "Sr."
-        },
-        {
-          "id": 252,
-          "name": "Oliver Tineo Coppola",
-          "classYear": "Fy."
-        },
-        {
-          "id": 253,
-          "name": "Zane Tyszkowski",
-          "classYear": "Sr."
-        },
-        {
-          "id": 254,
-          "name": "Fletcher Wilson",
-          "classYear": "Fy."
-        }
-      ]
+     "id": 9,
+     "name": "Kimani Hopps",
+     "classYear": "So."
     },
     {
-      "id": 10,
-      "name": "Women's Rowing",
-      "athletes": [
-        {
-          "id": 255,
-          "name": "Keaton Arangua-Egbert",
-          "classYear": "So."
-        },
-        {
-          "id": 256,
-          "name": "Catie Baker",
-          "classYear": "Jr."
-        },
-        {
-          "id": 257,
-          "name": "Cynthia Bekele",
-          "classYear": "So."
-        },
-        {
-          "id": 258,
-          "name": "Clementine Borden",
-          "classYear": "Fy."
-        },
-        {
-          "id": 259,
-          "name": "Julia Brubaker",
-          "classYear": "Jr."
-        },
-        {
-          "id": 260,
-          "name": "Robin Bushley",
-          "classYear": "Fy."
-        },
-        {
-          "id": 261,
-          "name": "Sophie Costantini",
-          "classYear": "Jr."
-        },
-        {
-          "id": 262,
-          "name": "Nina Ellingson",
-          "classYear": "So."
-        },
-        {
-          "id": 263,
-          "name": "Brooke Goldstein",
-          "classYear": "So."
-        },
-        {
-          "id": 264,
-          "name": "Allie Grice",
-          "classYear": "Fy."
-        },
-        {
-          "id": 265,
-          "name": "Clara Haynes",
-          "classYear": "So."
-        },
-        {
-          "id": 266,
-          "name": "Helena Hewer",
-          "classYear": "Fy."
-        },
-        {
-          "id": 267,
-          "name": "Katherine Hicks",
-          "classYear": "Sr."
-        },
-        {
-          "id": 268,
-          "name": "Lauren Hudson",
-          "classYear": "So."
-        },
-        {
-          "id": 269,
-          "name": "Violet Huntsman",
-          "classYear": "Fy."
-        },
-        {
-          "id": 270,
-          "name": "Maeve Hurley",
-          "classYear": "Sr."
-        },
-        {
-          "id": 271,
-          "name": "Sasha Jansujwicz",
-          "classYear": "Sr."
-        },
-        {
-          "id": 272,
-          "name": "Sadie Joseph",
-          "classYear": "Jr."
-        },
-        {
-          "id": 273,
-          "name": "Saige Jurek",
-          "classYear": "Fy."
-        },
-        {
-          "id": 274,
-          "name": "Jocelyn Kessler",
-          "classYear": "Jr."
-        },
-        {
-          "id": 275,
-          "name": "Bronwyn Kyle",
-          "classYear": "So."
-        },
-        {
-          "id": 276,
-          "name": "Artemis Lisker",
-          "classYear": "Fy."
-        },
-        {
-          "id": 277,
-          "name": "Anna LoGiudice",
-          "classYear": "Sr."
-        },
-        {
-          "id": 278,
-          "name": "Elizabeth Madden",
-          "classYear": "Jr."
-        },
-        {
-          "id": 279,
-          "name": "Jessica Marks",
-          "classYear": "Sr."
-        },
-        {
-          "id": 280,
-          "name": "Bryn McAllister",
-          "classYear": "Sr."
-        },
-        {
-          "id": 281,
-          "name": "Lea Murphy",
-          "classYear": "Sr."
-        },
-        {
-          "id": 282,
-          "name": "Mimi Noe",
-          "classYear": "Sr."
-        },
-        {
-          "id": 283,
-          "name": "Julia Pistorino",
-          "classYear": "Jr."
-        },
-        {
-          "id": 284,
-          "name": "Marianne Sardella",
-          "classYear": "Fy."
-        },
-        {
-          "id": 285,
-          "name": "Ruth Schmidt",
-          "classYear": "Sr."
-        },
-        {
-          "id": 286,
-          "name": "Isabelle Steiner",
-          "classYear": "Jr."
-        },
-        {
-          "id": 287,
-          "name": "Lila Toulmin",
-          "classYear": "So."
-        },
-        {
-          "id": 288,
-          "name": "Pilar Young",
-          "classYear": "Jr."
-        },
-        {
-          "id": 289,
-          "name": "Taylor Youngblood",
-          "classYear": "Fy."
-        },
-        {
-          "id": 290,
-          "name": "Eldana Zhakypbaeva",
-          "classYear": "Sr."
-        }
-      ]
+     "id": 10,
+     "name": "Oliver Bantu",
+     "classYear": "So."
     },
     {
-      "id": 11,
-      "name": "Men's Tennis",
-      "athletes": [
-        {
-          "id": 291,
-          "name": "Nikhil Agarwal",
-          "classYear": "Sr."
-        },
-        {
-          "id": 292,
-          "name": "Liam Boone",
-          "classYear": "Rs."
-        },
-        {
-          "id": 293,
-          "name": "Kristian Brondmo",
-          "classYear": "So."
-        },
-        {
-          "id": 294,
-          "name": "Ben Catalano",
-          "classYear": "Fy."
-        },
-        {
-          "id": 295,
-          "name": "Tucker Catalano",
-          "classYear": "Jr."
-        },
-        {
-          "id": 296,
-          "name": "Anthony Chen",
-          "classYear": "Fy."
-        },
-        {
-          "id": 297,
-          "name": "Noa Hoshino",
-          "classYear": "So."
-        },
-        {
-          "id": 298,
-          "name": "Kalevi Kaukonen",
-          "classYear": "Sr."
-        },
-        {
-          "id": 299,
-          "name": "Edward Petersen",
-          "classYear": "So."
-        },
-        {
-          "id": 300,
-          "name": "Arjun Premkumar",
-          "classYear": "Sr."
-        },
-        {
-          "id": 301,
-          "name": "Wolf Sohlberg",
-          "classYear": "Jr."
-        }
-      ]
+     "id": 11,
+     "name": "Max Lee",
+     "classYear": "So."
     },
     {
-      "id": 12,
-      "name": "Women's Tennis",
-      "athletes": [
-        {
-          "id": 302,
-          "name": "Nicolette Baksay",
-          "classYear": "So."
-        },
-        {
-          "id": 303,
-          "name": "Andrea Bilic",
-          "classYear": "Fy."
-        },
-        {
-          "id": 304,
-          "name": "Sydney Concepcion",
-          "classYear": "So."
-        },
-        {
-          "id": 305,
-          "name": "Evin Cosar",
-          "classYear": "Jr."
-        },
-        {
-          "id": 306,
-          "name": "Asahi Goods",
-          "classYear": "Jr."
-        },
-        {
-          "id": 307,
-          "name": "Marcella Hamm",
-          "classYear": "Fy."
-        },
-        {
-          "id": 308,
-          "name": "Maya Kowalska",
-          "classYear": "Sr."
-        },
-        {
-          "id": 309,
-          "name": "Taylor Mastrogiovanni",
-          "classYear": "Jr."
-        },
-        {
-          "id": 310,
-          "name": "Mary Ella Prendergast",
-          "classYear": "Sr."
-        },
-        {
-          "id": 311,
-          "name": "Marylove Reynolds",
-          "classYear": "Jr."
-        },
-        {
-          "id": 312,
-          "name": "Teagan Skulley",
-          "classYear": "Jr."
-        },
-        {
-          "id": 313,
-          "name": "Chloe Steinfeld",
-          "classYear": "Sr."
-        }
-      ]
+     "id": 12,
+     "name": "Gavin Mpiana",
+     "classYear": "Sr."
     },
     {
-      "id": 13,
-      "name": "Men's Basketball",
-      "athletes": [
-        {
-          "id": 314,
-          "name": "Alden Doran",
-          "classYear": "Jr."
-        },
-        {
-          "id": 315,
-          "name": "Dylan Watson",
-          "classYear": "Sr."
-        },
-        {
-          "id": 316,
-          "name": "Malcolm Albert",
-          "classYear": "So."
-        },
-        {
-          "id": 317,
-          "name": "Henry Simon",
-          "classYear": "Fy."
-        },
-        {
-          "id": 318,
-          "name": "Jon Nalty",
-          "classYear": "So."
-        },
-        {
-          "id": 319,
-          "name": "Toshi Mahtani",
-          "classYear": "Fy."
-        },
-        {
-          "id": 320,
-          "name": "Finn Brennan",
-          "classYear": "Fy."
-        },
-        {
-          "id": 321,
-          "name": "Greg Cantwell",
-          "classYear": "Sr."
-        },
-        {
-          "id": 322,
-          "name": "Gabriel D'Alessandro",
-          "classYear": "Fy."
-        },
-        {
-          "id": 323,
-          "name": "Bo Moody",
-          "classYear": "Jr."
-        },
-        {
-          "id": 324,
-          "name": "Sam Clachko",
-          "classYear": "Fy."
-        },
-        {
-          "id": 325,
-          "name": "Julius Powell",
-          "classYear": "Sr."
-        },
-        {
-          "id": 326,
-          "name": "Max Portnoy",
-          "classYear": "Jr."
-        },
-        {
-          "id": 327,
-          "name": "Garrett Clar",
-          "classYear": "Jr."
-        },
-        {
-          "id": 328,
-          "name": "Will Phillips",
-          "classYear": "So."
-        }
-      ]
+     "id": 13,
+     "name": "Daniel Woodward",
+     "classYear": "So."
     },
     {
-      "id": 14,
-      "name": "Women's Basketball",
-      "athletes": [
-        {
-          "id": 329,
-          "name": "Keaton Arangua-Egbert",
-          "classYear": "So."
-        },
-        {
-          "id": 330,
-          "name": "Anique St. Laurent",
-          "classYear": "Sr."
-        },
-        {
-          "id": 331,
-          "name": "Mia Xerras",
-          "classYear": "Sr."
-        },
-        {
-          "id": 332,
-          "name": "Paige Raynor",
-          "classYear": "Jr."
-        },
-        {
-          "id": 333,
-          "name": "Addi Hunter",
-          "classYear": "Sr."
-        },
-        {
-          "id": 334,
-          "name": "Valeria Santiago Ded\u00f3s",
-          "classYear": "Jr."
-        },
-        {
-          "id": 335,
-          "name": "Clara Haynes",
-          "classYear": "So."
-        },
-        {
-          "id": 336,
-          "name": "Sydney Marshall",
-          "classYear": "Jr."
-        },
-        {
-          "id": 337,
-          "name": "Francesca Mazzini",
-          "classYear": "Fy."
-        },
-        {
-          "id": 338,
-          "name": "Coco Rourke",
-          "classYear": "Sr."
-        },
-        {
-          "id": 339,
-          "name": "Lily Funk",
-          "classYear": "Sr."
-        },
-        {
-          "id": 340,
-          "name": "Hayle Thompson",
-          "classYear": "Sr."
-        },
-        {
-          "id": 341,
-          "name": "Catie Hurley",
-          "classYear": "Sr."
-        }
-      ]
+     "id": 14,
+     "name": "Max Haberman",
+     "classYear": "Sr."
     },
     {
-      "id": 15,
-      "name": "Men's Ice Hockey",
-      "athletes": [
-        {
-          "id": 342,
-          "name": "George Cote",
-          "classYear": "Fy."
-        },
-        {
-          "id": 343,
-          "name": "Saxen Robertson",
-          "classYear": "So."
-        },
-        {
-          "id": 344,
-          "name": "Matthew Itzkovitz",
-          "classYear": "Fy."
-        },
-        {
-          "id": 345,
-          "name": "Hayden Vonk",
-          "classYear": "Fy."
-        },
-        {
-          "id": 346,
-          "name": "Tiernan O'Rourke",
-          "classYear": "Fy."
-        },
-        {
-          "id": 347,
-          "name": "Will Murphy",
-          "classYear": "Jr."
-        },
-        {
-          "id": 348,
-          "name": "Ryan McKenna",
-          "classYear": "So."
-        },
-        {
-          "id": 349,
-          "name": "Shawn Leary",
-          "classYear": "Fy."
-        },
-        {
-          "id": 350,
-          "name": "Arty Mirante",
-          "classYear": "So."
-        },
-        {
-          "id": 351,
-          "name": "Luc Lampert",
-          "classYear": "Fy."
-        },
-        {
-          "id": 352,
-          "name": "Alexios Georgaklis",
-          "classYear": "Fy."
-        },
-        {
-          "id": 353,
-          "name": "Max Treppo",
-          "classYear": "So."
-        },
-        {
-          "id": 354,
-          "name": "Reece Cordray",
-          "classYear": "So."
-        },
-        {
-          "id": 355,
-          "name": "Ryan Mottau",
-          "classYear": "Fy."
-        },
-        {
-          "id": 356,
-          "name": "Michael Stenberg",
-          "classYear": "So."
-        },
-        {
-          "id": 357,
-          "name": "Matt Lewis",
-          "classYear": "Jr."
-        },
-        {
-          "id": 358,
-          "name": "Jon Barker",
-          "classYear": "Sr."
-        },
-        {
-          "id": 359,
-          "name": "Logan Cleary",
-          "classYear": "Sr."
-        },
-        {
-          "id": 360,
-          "name": "Shane Zarcone",
-          "classYear": "Sr."
-        },
-        {
-          "id": 361,
-          "name": "Pete Stanger",
-          "classYear": "Sr."
-        },
-        {
-          "id": 362,
-          "name": "Jack Houser",
-          "classYear": "Jr."
-        },
-        {
-          "id": 363,
-          "name": "Wade Volo",
-          "classYear": "Sr."
-        },
-        {
-          "id": 364,
-          "name": "Ivan Zelenov",
-          "classYear": "Fy."
-        },
-        {
-          "id": 365,
-          "name": "Andrew Schmidt",
-          "classYear": "Fy."
-        },
-        {
-          "id": 366,
-          "name": "Jimmy Lyver",
-          "classYear": "So."
-        },
-        {
-          "id": 367,
-          "name": "Quinn Kennedy",
-          "classYear": "Sr."
-        },
-        {
-          "id": 368,
-          "name": "Constantin Humer",
-          "classYear": "Fy."
-        },
-        {
-          "id": 369,
-          "name": "Primo Baldassarre",
-          "classYear": "Jr."
-        },
-        {
-          "id": 370,
-          "name": "Hunter Marshall",
-          "classYear": "Fy."
-        },
-        {
-          "id": 371,
-          "name": "Vinny Ipri",
-          "classYear": "Fy."
-        },
-        {
-          "id": 372,
-          "name": "Will Lawrence",
-          "classYear": "Jr."
-        }
-      ]
+     "id": 15,
+     "name": "Ebenezer Lamptey",
+     "classYear": "So."
     },
     {
-      "id": 16,
-      "name": "Women's Ice Hockey",
-      "athletes": [
-        {
-          "id": 373,
-          "name": "Eva Mai Whyte",
-          "classYear": "Fy."
-        },
-        {
-          "id": 374,
-          "name": "Lily Stern",
-          "classYear": "Jr."
-        },
-        {
-          "id": 375,
-          "name": "Olivia Fagan",
-          "classYear": "So."
-        },
-        {
-          "id": 376,
-          "name": "Christy Chan",
-          "classYear": "Fy."
-        },
-        {
-          "id": 377,
-          "name": "Christine Oar",
-          "classYear": "Sr."
-        },
-        {
-          "id": 378,
-          "name": "Eva Mayo",
-          "classYear": "So."
-        },
-        {
-          "id": 379,
-          "name": "Sydney Ferguson",
-          "classYear": "Fy."
-        },
-        {
-          "id": 380,
-          "name": "Lily Thomas",
-          "classYear": "Fy."
-        },
-        {
-          "id": 381,
-          "name": "Jess Pistorino",
-          "classYear": "Sr."
-        },
-        {
-          "id": 382,
-          "name": "Meghan Loeber",
-          "classYear": "Jr."
-        },
-        {
-          "id": 383,
-          "name": "Caitlyn O'Donnell",
-          "classYear": "So."
-        },
-        {
-          "id": 384,
-          "name": "Eliza Farwell",
-          "classYear": "Fy."
-        },
-        {
-          "id": 385,
-          "name": "Olivia Montembeault",
-          "classYear": "Sr."
-        },
-        {
-          "id": 386,
-          "name": "Sofia Donnelly",
-          "classYear": "Jr."
-        },
-        {
-          "id": 387,
-          "name": "Morgan Barbossa",
-          "classYear": "Fy."
-        },
-        {
-          "id": 388,
-          "name": "Maya Lileika",
-          "classYear": "So."
-        },
-        {
-          "id": 389,
-          "name": "Ashley Engle",
-          "classYear": "Sr."
-        },
-        {
-          "id": 390,
-          "name": "Emma Peterson",
-          "classYear": "So."
-        },
-        {
-          "id": 391,
-          "name": "Sofia Polizzi",
-          "classYear": "So."
-        },
-        {
-          "id": 392,
-          "name": "Helena Hewer",
-          "classYear": "Fy."
-        },
-        {
-          "id": 393,
-          "name": "Elizabeth Bonner",
-          "classYear": "Jr."
-        },
-        {
-          "id": 394,
-          "name": "Caitlin Pierce",
-          "classYear": "Jr."
-        },
-        {
-          "id": 395,
-          "name": "Katelyn Barcza",
-          "classYear": "So."
-        },
-        {
-          "id": 396,
-          "name": "Brooke McLaughlin",
-          "classYear": "Fy."
-        },
-        {
-          "id": 397,
-          "name": "Sasha Goldberg",
-          "classYear": "Jr."
-        },
-        {
-          "id": 398,
-          "name": "Jane Pelletier",
-          "classYear": "Fy."
-        },
-        {
-          "id": 399,
-          "name": "Alex Erdman",
-          "classYear": "Jr."
-        },
-        {
-          "id": 400,
-          "name": "Avery Olson",
-          "classYear": "So."
-        }
-      ]
+     "id": 16,
+     "name": "Devin Kellan",
+     "classYear": "Fy."
     },
     {
-      "id": 17,
-      "name": "Men's Swimming & Diving",
-      "athletes": [
-        {
-          "id": 401,
-          "name": "Cam Bizjak",
-          "classYear": "Sr."
-        },
-        {
-          "id": 402,
-          "name": "Cole Canaday",
-          "classYear": "Fy."
-        },
-        {
-          "id": 403,
-          "name": "Julian Carlson",
-          "classYear": "So."
-        },
-        {
-          "id": 404,
-          "name": "Ryan Choi",
-          "classYear": "Fy."
-        },
-        {
-          "id": 405,
-          "name": "Vrishak Duriseti",
-          "classYear": "Sr."
-        },
-        {
-          "id": 406,
-          "name": "Brendan Guiliano",
-          "classYear": "Sr."
-        },
-        {
-          "id": 407,
-          "name": "Patrick Henry",
-          "classYear": "Sr."
-        },
-        {
-          "id": 408,
-          "name": "Nicholas Holovacs",
-          "classYear": "Jr."
-        },
-        {
-          "id": 409,
-          "name": "Stepan Ignatiev",
-          "classYear": "Jr."
-        },
-        {
-          "id": 410,
-          "name": "Lelan Jacheo",
-          "classYear": "So."
-        },
-        {
-          "id": 411,
-          "name": "Rowan Karaca",
-          "classYear": "So."
-        },
-        {
-          "id": 412,
-          "name": "Ryan Karaca",
-          "classYear": "Sr."
-        },
-        {
-          "id": 413,
-          "name": "Landon Luzak",
-          "classYear": "Jr."
-        },
-        {
-          "id": 414,
-          "name": "Evan Lyons",
-          "classYear": "Sr."
-        },
-        {
-          "id": 415,
-          "name": "Oliver Mann",
-          "classYear": "So."
-        },
-        {
-          "id": 416,
-          "name": "Jack Mattison-Gulotta",
-          "classYear": "Jr."
-        },
-        {
-          "id": 417,
-          "name": "William Moulson",
-          "classYear": "Jr."
-        },
-        {
-          "id": 418,
-          "name": "Campbell Noel",
-          "classYear": "So."
-        },
-        {
-          "id": 419,
-          "name": "Alex Pahlevanpour",
-          "classYear": "Fy."
-        },
-        {
-          "id": 420,
-          "name": "Alex Pesek",
-          "classYear": "So."
-        },
-        {
-          "id": 421,
-          "name": "Ibrahim Rashid",
-          "classYear": "Jr."
-        },
-        {
-          "id": 422,
-          "name": "Dawson Rice",
-          "classYear": "So."
-        },
-        {
-          "id": 423,
-          "name": "Jasper Schnieders-Smith",
-          "classYear": "Jr."
-        },
-        {
-          "id": 424,
-          "name": "David Slowinski",
-          "classYear": "Jr."
-        },
-        {
-          "id": 425,
-          "name": "Aiden St. Hilaire",
-          "classYear": "Fy."
-        },
-        {
-          "id": 426,
-          "name": "Zachary Trenczer",
-          "classYear": "Fy."
-        },
-        {
-          "id": 427,
-          "name": "Cooper Voss",
-          "classYear": "Sr."
-        }
-      ]
+     "id": 17,
+     "name": "Sean Fernandez-Davila",
+     "classYear": "Jr."
     },
     {
-      "id": 18,
-      "name": "Women's Swimming & Diving",
-      "athletes": [
-        {
-          "id": 428,
-          "name": "Rowan Albertson",
-          "classYear": "Fy."
-        },
-        {
-          "id": 429,
-          "name": "Campbell Baumgartner",
-          "classYear": "Jr."
-        },
-        {
-          "id": 430,
-          "name": "Ella Behling",
-          "classYear": "Sr."
-        },
-        {
-          "id": 431,
-          "name": "Abby Bertolette",
-          "classYear": "Jr."
-        },
-        {
-          "id": 432,
-          "name": "Ava Castillo",
-          "classYear": "So."
-        },
-        {
-          "id": 433,
-          "name": "Finnley Chambers",
-          "classYear": "Fy."
-        },
-        {
-          "id": 434,
-          "name": "Kate Doucette",
-          "classYear": "Sr."
-        },
-        {
-          "id": 435,
-          "name": "Lucy Doyle-Kusy",
-          "classYear": "Fy."
-        },
-        {
-          "id": 436,
-          "name": "Sada Fleischaker",
-          "classYear": "Jr."
-        },
-        {
-          "id": 437,
-          "name": "Chloe Frandsen",
-          "classYear": "Jr."
-        },
-        {
-          "id": 438,
-          "name": "Tessa Gordon",
-          "classYear": "Jr."
-        },
-        {
-          "id": 439,
-          "name": "Hope Lane",
-          "classYear": "Sr."
-        },
-        {
-          "id": 440,
-          "name": "Emma Lent",
-          "classYear": "Sr."
-        },
-        {
-          "id": 441,
-          "name": "Lauren Multari",
-          "classYear": "Sr."
-        },
-        {
-          "id": 442,
-          "name": "Anabelle Orth",
-          "classYear": "So."
-        },
-        {
-          "id": 443,
-          "name": "Caleigh Parent",
-          "classYear": "Fy."
-        },
-        {
-          "id": 444,
-          "name": "Natalie Rassiger",
-          "classYear": "Sr."
-        },
-        {
-          "id": 445,
-          "name": "Stephanie Shawaryn",
-          "classYear": "Sr."
-        },
-        {
-          "id": 446,
-          "name": "Cassie Toler",
-          "classYear": "Sr."
-        },
-        {
-          "id": 447,
-          "name": "Chloe Ursu",
-          "classYear": "Fy."
-        },
-        {
-          "id": 448,
-          "name": "Lily Werges",
-          "classYear": "Sr."
-        },
-        {
-          "id": 449,
-          "name": "Elle Yarborough",
-          "classYear": "Jr."
-        },
-        {
-          "id": 450,
-          "name": "Morganne Young",
-          "classYear": "Jr."
-        }
-      ]
+     "id": 18,
+     "name": "Nicholas Warren",
+     "classYear": "Fy."
     },
     {
-      "id": 19,
-      "name": "Men's Squash",
-      "athletes": [
-        {
-          "id": 451,
-          "name": "Adam Elkaliuoby",
-          "classYear": "Jr."
-        },
-        {
-          "id": 452,
-          "name": "Ward McGill",
-          "classYear": "So."
-        },
-        {
-          "id": 453,
-          "name": "Dior Mitchell",
-          "classYear": "Fy."
-        },
-        {
-          "id": 454,
-          "name": "Andrew Nemphos",
-          "classYear": "Jr."
-        },
-        {
-          "id": 455,
-          "name": "Osiris Perez",
-          "classYear": "So."
-        },
-        {
-          "id": 456,
-          "name": "Sid Rewari",
-          "classYear": "Jr."
-        },
-        {
-          "id": 457,
-          "name": "Solomon Rossi",
-          "classYear": "Fy."
-        },
-        {
-          "id": 458,
-          "name": "Walter Savage",
-          "classYear": "Fy."
-        },
-        {
-          "id": 459,
-          "name": "Anthony Valladares",
-          "classYear": "Sr."
-        }
-      ]
+     "id": 19,
+     "name": "Charlie Emery",
+     "classYear": "Sr."
     },
     {
-      "id": 20,
-      "name": "Women's Squash",
-      "athletes": [
-        {
-          "id": 460,
-          "name": "Natalie Drew",
-          "classYear": "Jr."
-        },
-        {
-          "id": 461,
-          "name": "Sienna Maloney",
-          "classYear": "So."
-        },
-        {
-          "id": 462,
-          "name": "Anna Martin",
-          "classYear": "Fy."
-        },
-        {
-          "id": 463,
-          "name": "Ariana Michaca",
-          "classYear": "So."
-        },
-        {
-          "id": 464,
-          "name": "Kendry Navas",
-          "classYear": "So."
-        },
-        {
-          "id": 465,
-          "name": "Ava Payne",
-          "classYear": "Fy."
-        },
-        {
-          "id": 466,
-          "name": "Gwyneth Perez",
-          "classYear": "Sr."
-        },
-        {
-          "id": 467,
-          "name": "Aarushi Reddy",
-          "classYear": "So."
-        },
-        {
-          "id": 468,
-          "name": "Magnolia Strouse",
-          "classYear": "Sr."
-        }
-      ]
+     "id": 20,
+     "name": "Charlie Riegel",
+     "classYear": "Jr."
     },
     {
-      "id": 21,
-      "name": "Track & Field",
-      "athletes": [
-        {
-          "id": 469,
-          "name": "Errol Apostolopoulos",
-          "classYear": "Sr."
-        },
-        {
-          "id": 470,
-          "name": "Dax Arnold",
-          "classYear": "Sr."
-        },
-        {
-          "id": 471,
-          "name": "Jamal Bakar",
-          "classYear": "Jr."
-        },
-        {
-          "id": 472,
-          "name": "Josh Barzilai",
-          "classYear": "Jr."
-        },
-        {
-          "id": 473,
-          "name": "Cameron Bayusik",
-          "classYear": "Jr."
-        },
-        {
-          "id": 474,
-          "name": "Maximilian Bennett",
-          "classYear": "Jr."
-        },
-        {
-          "id": 475,
-          "name": "Alec Brisendine",
-          "classYear": "Fy."
-        },
-        {
-          "id": 476,
-          "name": "Brendan Capodanno",
-          "classYear": "Sr."
-        },
-        {
-          "id": 477,
-          "name": "Timothy Chase",
-          "classYear": "Fy."
-        },
-        {
-          "id": 478,
-          "name": "Dean Chigounis",
-          "classYear": "Fy."
-        },
-        {
-          "id": 479,
-          "name": "Matt Cromack",
-          "classYear": "So."
-        },
-        {
-          "id": 480,
-          "name": "Wallace Dangora",
-          "classYear": "Fy."
-        },
-        {
-          "id": 481,
-          "name": "John Disturco",
-          "classYear": "So."
-        },
-        {
-          "id": 482,
-          "name": "Lucas Doben",
-          "classYear": "So."
-        },
-        {
-          "id": 483,
-          "name": "Ty Dorow",
-          "classYear": "Sr."
-        },
-        {
-          "id": 484,
-          "name": "Malcolm Frank-McKnight",
-          "classYear": "Jr."
-        },
-        {
-          "id": 485,
-          "name": "Bruce Graddy",
-          "classYear": "Fy."
-        },
-        {
-          "id": 486,
-          "name": "Jaiden Gumiran",
-          "classYear": "Fy."
-        },
-        {
-          "id": 487,
-          "name": "David Iacino",
-          "classYear": "Jr."
-        },
-        {
-          "id": 488,
-          "name": "Ellis Iurilli-Hough",
-          "classYear": "Sr."
-        },
-        {
-          "id": 489,
-          "name": "Max Jervey",
-          "classYear": "Jr."
-        },
-        {
-          "id": 490,
-          "name": "JJ Jordan",
-          "classYear": "Fy."
-        },
-        {
-          "id": 491,
-          "name": "Liam Kemeza",
-          "classYear": "Fy."
-        },
-        {
-          "id": 492,
-          "name": "Leo Klint",
-          "classYear": "Fy."
-        },
-        {
-          "id": 493,
-          "name": "Declan Leclair",
-          "classYear": "Sr."
-        },
-        {
-          "id": 494,
-          "name": "Evan Lyons",
-          "classYear": "Sr."
-        },
-        {
-          "id": 495,
-          "name": "Tristen McDonough",
-          "classYear": "So."
-        },
-        {
-          "id": 496,
-          "name": "Gray McGuinness",
-          "classYear": "Fy."
-        },
-        {
-          "id": 497,
-          "name": "Parker Medlin",
-          "classYear": "Fy."
-        },
-        {
-          "id": 498,
-          "name": "Brady Morvay",
-          "classYear": "So."
-        },
-        {
-          "id": 499,
-          "name": "William Norris",
-          "classYear": "Fy."
-        },
-        {
-          "id": 500,
-          "name": "Abi Perez",
-          "classYear": "Jr."
-        },
-        {
-          "id": 501,
-          "name": "Henry Pfeifer",
-          "classYear": "Jr."
-        },
-        {
-          "id": 502,
-          "name": "Aidan Polston",
-          "classYear": "Fy."
-        },
-        {
-          "id": 503,
-          "name": "Amil Poyau",
-          "classYear": "Fy."
-        },
-        {
-          "id": 504,
-          "name": "Evan Rawlings",
-          "classYear": "Sr."
-        },
-        {
-          "id": 505,
-          "name": "Finn Reiter",
-          "classYear": "Jr."
-        },
-        {
-          "id": 506,
-          "name": "Joseph Rosw-Provey",
-          "classYear": "Jr."
-        },
-        {
-          "id": 507,
-          "name": "Alex Santos Acosta",
-          "classYear": "Jr."
-        },
-        {
-          "id": 508,
-          "name": "Wesley Schreiber",
-          "classYear": "Sr."
-        },
-        {
-          "id": 509,
-          "name": "Avery Selber",
-          "classYear": "So."
-        },
-        {
-          "id": 510,
-          "name": "Soshant Shahbazi",
-          "classYear": "Fy."
-        },
-        {
-          "id": 511,
-          "name": "Ronan Staab",
-          "classYear": "Sr."
-        },
-        {
-          "id": 512,
-          "name": "Carter Stevenson",
-          "classYear": "Fy."
-        },
-        {
-          "id": 513,
-          "name": "Ryan Taylor",
-          "classYear": "Fy."
-        },
-        {
-          "id": 514,
-          "name": "Will Tulloch",
-          "classYear": "Fy."
-        },
-        {
-          "id": 515,
-          "name": "Ozan Turner",
-          "classYear": "Sr."
-        },
-        {
-          "id": 516,
-          "name": "Emmitt Wilson",
-          "classYear": "So."
-        },
-        {
-          "id": 517,
-          "name": "John Wilson-Sowah",
-          "classYear": "Fy."
-        },
-        {
-          "id": 518,
-          "name": "Lea Adelmann",
-          "classYear": "Jr."
-        },
-        {
-          "id": 519,
-          "name": "Kolka Alexander",
-          "classYear": "Fy."
-        },
-        {
-          "id": 520,
-          "name": "Morgan Barbossa",
-          "classYear": "Fy."
-        },
-        {
-          "id": 521,
-          "name": "Abby Bertolette",
-          "classYear": "Jr."
-        },
-        {
-          "id": 522,
-          "name": "Naomi Brightman",
-          "classYear": "Sr."
-        },
-        {
-          "id": 523,
-          "name": "Brie Bruetsch",
-          "classYear": "So."
-        },
-        {
-          "id": 524,
-          "name": "Asa Bruno",
-          "classYear": "Fy."
-        },
-        {
-          "id": 525,
-          "name": "Gracie Canon",
-          "classYear": "So."
-        },
-        {
-          "id": 526,
-          "name": "Anna Clauson",
-          "classYear": "So."
-        },
-        {
-          "id": 527,
-          "name": "Julia Coyle",
-          "classYear": "Jr."
-        },
-        {
-          "id": 528,
-          "name": "Kiernan Crary-Gracz",
-          "classYear": "Fy."
-        },
-        {
-          "id": 529,
-          "name": "Molly Donovan",
-          "classYear": "Sr."
-        },
-        {
-          "id": 530,
-          "name": "Ana Drugas",
-          "classYear": "Fy."
-        },
-        {
-          "id": 531,
-          "name": "Arfa Edhi",
-          "classYear": "Jr."
-        },
-        {
-          "id": 532,
-          "name": "Maddalena Figueroa-Starr",
-          "classYear": "Fy."
-        },
-        {
-          "id": 533,
-          "name": "Kailin Fuller",
-          "classYear": "Sr."
-        },
-        {
-          "id": 534,
-          "name": "Sienna Geiman",
-          "classYear": "Fy."
-        },
-        {
-          "id": 535,
-          "name": "Brooke Gilroy",
-          "classYear": "Fy."
-        },
-        {
-          "id": 536,
-          "name": "Caroline Graziani",
-          "classYear": "Sr."
-        },
-        {
-          "id": 537,
-          "name": "Chase Ireland",
-          "classYear": "Sr."
-        },
-        {
-          "id": 538,
-          "name": "Astrid Jones",
-          "classYear": "So."
-        },
-        {
-          "id": 539,
-          "name": "Emma Kanyi",
-          "classYear": "Fy."
-        },
-        {
-          "id": 540,
-          "name": "Marly Jane Kasdon",
-          "classYear": "Jr."
-        },
-        {
-          "id": 541,
-          "name": "Audrey Kessinger",
-          "classYear": "Fy."
-        },
-        {
-          "id": 542,
-          "name": "Sindi Khumalo",
-          "classYear": "So."
-        },
-        {
-          "id": 543,
-          "name": "Blessing Kieh",
-          "classYear": "Jr."
-        },
-        {
-          "id": 544,
-          "name": "Cleo Kilpatrick",
-          "classYear": "Jr."
-        },
-        {
-          "id": 545,
-          "name": "Zuzanna Kwasniewski",
-          "classYear": "Fy."
-        },
-        {
-          "id": 546,
-          "name": "Brooke Law",
-          "classYear": "Jr."
-        },
-        {
-          "id": 547,
-          "name": "Mary Lonergan",
-          "classYear": "Sr."
-        },
-        {
-          "id": 548,
-          "name": "Violet Lowney",
-          "classYear": "So."
-        },
-        {
-          "id": 549,
-          "name": "Alyssa Lynch",
-          "classYear": "Fy."
-        },
-        {
-          "id": 550,
-          "name": "Molly Mazzaferro",
-          "classYear": "Fy."
-        },
-        {
-          "id": 551,
-          "name": "Alexis Melvin",
-          "classYear": "Jr."
-        },
-        {
-          "id": 552,
-          "name": "Sadie Michelson",
-          "classYear": "Jr."
-        },
-        {
-          "id": 553,
-          "name": "Gabbie Mogavero",
-          "classYear": "Jr."
-        },
-        {
-          "id": 554,
-          "name": "Haylee Mogavero",
-          "classYear": "Fy."
-        },
-        {
-          "id": 555,
-          "name": "Kate Moroney",
-          "classYear": "Sr."
-        },
-        {
-          "id": 556,
-          "name": "Alina Newman",
-          "classYear": "Sr."
-        },
-        {
-          "id": 557,
-          "name": "Anabelle Orth",
-          "classYear": "So."
-        },
-        {
-          "id": 558,
-          "name": "Lina Pepe",
-          "classYear": "Jr."
-        },
-        {
-          "id": 559,
-          "name": "Hannah Petersen",
-          "classYear": "Fy."
-        },
-        {
-          "id": 560,
-          "name": "Maddy Plotnick",
-          "classYear": "Jr."
-        },
-        {
-          "id": 561,
-          "name": "Lillian Pope",
-          "classYear": "Fy."
-        },
-        {
-          "id": 562,
-          "name": "Lain Potter",
-          "classYear": "So."
-        },
-        {
-          "id": 563,
-          "name": "Juliet Provost",
-          "classYear": "So."
-        },
-        {
-          "id": 564,
-          "name": "Angelise Ramirez Palomino",
-          "classYear": "Jr."
-        },
-        {
-          "id": 565,
-          "name": "Isabella Rishworth",
-          "classYear": "So."
-        },
-        {
-          "id": 566,
-          "name": "Leah Saahene",
-          "classYear": "Fy."
-        },
-        {
-          "id": 567,
-          "name": "April Schilling",
-          "classYear": "Sr."
-        },
-        {
-          "id": 568,
-          "name": "Greta Schmitt",
-          "classYear": "So."
-        },
-        {
-          "id": 569,
-          "name": "Brooke Schulze",
-          "classYear": "So."
-        },
-        {
-          "id": 570,
-          "name": "Kaya Schwenke",
-          "classYear": "Jr."
-        },
-        {
-          "id": 571,
-          "name": "Bridgit Stevens",
-          "classYear": "Fy."
-        },
-        {
-          "id": 572,
-          "name": "Kate Stone",
-          "classYear": "Sr."
-        },
-        {
-          "id": 573,
-          "name": "Kiera Tallas",
-          "classYear": "Sr."
-        },
-        {
-          "id": 574,
-          "name": "Maddy Thaxton",
-          "classYear": "Jr."
-        },
-        {
-          "id": 575,
-          "name": "Lilla Kate Tucker",
-          "classYear": "Sr."
-        },
-        {
-          "id": 576,
-          "name": "Chloe Ursu",
-          "classYear": "Fy."
-        },
-        {
-          "id": 577,
-          "name": "Abby Williams",
-          "classYear": "Sr."
-        },
-        {
-          "id": 578,
-          "name": "Mia Wolpe",
-          "classYear": "Sr."
-        }
-      ]
+     "id": 21,
+     "name": "Shinya Frank",
+     "classYear": "So."
     },
     {
-      "id": 22,
-      "name": "Men's Lacrosse",
-      "athletes": [
-        {
-          "id": 579,
-          "name": "Emile (EJ) Allain",
-          "classYear": "Fy."
-        },
-        {
-          "id": 580,
-          "name": "Jack Anglim",
-          "classYear": "Jr."
-        },
-        {
-          "id": 581,
-          "name": "Evan Bekos",
-          "classYear": "Fy."
-        },
-        {
-          "id": 582,
-          "name": "Grady Brandstatter",
-          "classYear": "Jr."
-        },
-        {
-          "id": 583,
-          "name": "Kevin Brennan",
-          "classYear": "Fy."
-        },
-        {
-          "id": 584,
-          "name": "Colin Byam",
-          "classYear": "Fy."
-        },
-        {
-          "id": 585,
-          "name": "Tyler Callander",
-          "classYear": "Fy."
-        },
-        {
-          "id": 586,
-          "name": "James (Jimmy) Carlin",
-          "classYear": "So."
-        },
-        {
-          "id": 587,
-          "name": "Hayden Carpenter",
-          "classYear": "Jr."
-        },
-        {
-          "id": 588,
-          "name": "Jack Colman",
-          "classYear": "Fy."
-        },
-        {
-          "id": 589,
-          "name": "Cam Danchak",
-          "classYear": "Fy."
-        },
-        {
-          "id": 590,
-          "name": "Joseph DeMarzo",
-          "classYear": "Jr."
-        },
-        {
-          "id": 591,
-          "name": "Liam Doyle",
-          "classYear": "So."
-        },
-        {
-          "id": 592,
-          "name": "Ryan Driscoll",
-          "classYear": "Fy."
-        },
-        {
-          "id": 593,
-          "name": "Henry Dumler",
-          "classYear": "So."
-        },
-        {
-          "id": 594,
-          "name": "Liam Fallon",
-          "classYear": "Fy."
-        },
-        {
-          "id": 595,
-          "name": "Max Garro",
-          "classYear": "Fy."
-        },
-        {
-          "id": 596,
-          "name": "Hugh Gates",
-          "classYear": "Fy."
-        },
-        {
-          "id": 597,
-          "name": "Peyton Gray",
-          "classYear": "So."
-        },
-        {
-          "id": 598,
-          "name": "Cooper Growney",
-          "classYear": "Jr."
-        },
-        {
-          "id": 599,
-          "name": "Tucker Growney",
-          "classYear": "Fy."
-        },
-        {
-          "id": 600,
-          "name": "Josh Haarmann",
-          "classYear": "Fy."
-        },
-        {
-          "id": 601,
-          "name": "Jack Halpin",
-          "classYear": "So."
-        },
-        {
-          "id": 602,
-          "name": "Sam Harley",
-          "classYear": "Jr."
-        },
-        {
-          "id": 603,
-          "name": "Jack Hauck",
-          "classYear": "Fy."
-        },
-        {
-          "id": 604,
-          "name": "Jeff Hernandez",
-          "classYear": "Fy."
-        },
-        {
-          "id": 605,
-          "name": "Patrick Hogan",
-          "classYear": "So."
-        },
-        {
-          "id": 606,
-          "name": "Sean Horkan",
-          "classYear": "So."
-        },
-        {
-          "id": 607,
-          "name": "Luke Johnson",
-          "classYear": "Fy."
-        },
-        {
-          "id": 608,
-          "name": "Isaiah Kozub",
-          "classYear": "Jr."
-        },
-        {
-          "id": 609,
-          "name": "Garrett Lian",
-          "classYear": "Fy."
-        },
-        {
-          "id": 610,
-          "name": "Noah Macielag",
-          "classYear": "So."
-        },
-        {
-          "id": 611,
-          "name": "Danny Magoon",
-          "classYear": "Fy."
-        },
-        {
-          "id": 612,
-          "name": "Joseph (Joe) Mainente",
-          "classYear": "Fy."
-        },
-        {
-          "id": 613,
-          "name": "Sean McCarthy",
-          "classYear": "So."
-        },
-        {
-          "id": 614,
-          "name": "Dylan McGuirk",
-          "classYear": "Jr."
-        },
-        {
-          "id": 615,
-          "name": "Sam Mojica",
-          "classYear": "Fy."
-        },
-        {
-          "id": 616,
-          "name": "Austin Moore",
-          "classYear": "Jr."
-        },
-        {
-          "id": 617,
-          "name": "Bryan Moore",
-          "classYear": "Fy."
-        },
-        {
-          "id": 618,
-          "name": "Jack Muscarella",
-          "classYear": "Fy."
-        },
-        {
-          "id": 619,
-          "name": "Jon Muscarella",
-          "classYear": "Fy."
-        },
-        {
-          "id": 620,
-          "name": "Isaac Nickell",
-          "classYear": "Fy."
-        },
-        {
-          "id": 621,
-          "name": "Becan O'Brien",
-          "classYear": "Jr."
-        },
-        {
-          "id": 622,
-          "name": "Trevor Perkins",
-          "classYear": "So."
-        },
-        {
-          "id": 623,
-          "name": "Trevor Potenti",
-          "classYear": "Fy."
-        },
-        {
-          "id": 624,
-          "name": "Andrew Rainville",
-          "classYear": "So."
-        },
-        {
-          "id": 625,
-          "name": "Dino Rajamani",
-          "classYear": "Fy."
-        },
-        {
-          "id": 626,
-          "name": "Owen Raymond",
-          "classYear": "Fy."
-        },
-        {
-          "id": 627,
-          "name": "Ardem Sarajian",
-          "classYear": "Fy."
-        },
-        {
-          "id": 628,
-          "name": "Braeden Saunders",
-          "classYear": "So."
-        },
-        {
-          "id": 629,
-          "name": "Nick Schiliro",
-          "classYear": "Fy."
-        },
-        {
-          "id": 630,
-          "name": "Liam Schwartz",
-          "classYear": "Jr."
-        },
-        {
-          "id": 631,
-          "name": "Finn Schweizer",
-          "classYear": "Fy."
-        },
-        {
-          "id": 632,
-          "name": "Carter Scott",
-          "classYear": "Fy."
-        },
-        {
-          "id": 633,
-          "name": "Kiran Singh-Andrews",
-          "classYear": "So."
-        },
-        {
-          "id": 634,
-          "name": "Chris Travers",
-          "classYear": "Jr."
-        },
-        {
-          "id": 635,
-          "name": "Aidan Valeiko",
-          "classYear": "Jr."
-        },
-        {
-          "id": 636,
-          "name": "Quinn Walenta",
-          "classYear": "Fy."
-        },
-        {
-          "id": 637,
-          "name": "Tatum Walker",
-          "classYear": "Fy."
-        },
-        {
-          "id": 638,
-          "name": "John (Jack) Walker",
-          "classYear": "Fy."
-        },
-        {
-          "id": 639,
-          "name": "Brayden Warde",
-          "classYear": "Jr."
-        },
-        {
-          "id": 640,
-          "name": "Laird Welch",
-          "classYear": "Fy."
-        },
-        {
-          "id": 641,
-          "name": "Jacob Yakatan",
-          "classYear": "Fy."
-        },
-        {
-          "id": 642,
-          "name": "William Zaslow",
-          "classYear": "Jr."
-        },
-        {
-          "id": 643,
-          "name": "Tyler Zilinski",
-          "classYear": "Fy."
-        },
-        {
-          "id": 644,
-          "name": "Harrison Zmijewski",
-          "classYear": "Fy."
-        }
-      ]
+     "id": 22,
+     "name": "Kimball Bryant",
+     "classYear": "So."
     },
     {
-      "id": 23,
-      "name": "Women's Lacrosse",
-      "athletes": [
-        {
-          "id": 645,
-          "name": "Ruby Acharya",
-          "classYear": "Fy."
-        },
-        {
-          "id": 646,
-          "name": "Maddie Bazinet",
-          "classYear": "So."
-        },
-        {
-          "id": 647,
-          "name": "Kaelen Beardsley",
-          "classYear": "Fy."
-        },
-        {
-          "id": 648,
-          "name": "Elizabeth Chandler",
-          "classYear": "Fy."
-        },
-        {
-          "id": 649,
-          "name": "Mia Dahlman",
-          "classYear": "Fy."
-        },
-        {
-          "id": 650,
-          "name": "Victoria Evans",
-          "classYear": "Fy."
-        },
-        {
-          "id": 651,
-          "name": "Kaya Farnsworth",
-          "classYear": "Fy."
-        },
-        {
-          "id": 652,
-          "name": "Briella Fiacco",
-          "classYear": "Fy."
-        },
-        {
-          "id": 653,
-          "name": "Ava Gershon",
-          "classYear": "Jr."
-        },
-        {
-          "id": 654,
-          "name": "Hadley Levendusky",
-          "classYear": "Jr."
-        },
-        {
-          "id": 655,
-          "name": "Caroline Lukasik",
-          "classYear": "Fy."
-        },
-        {
-          "id": 656,
-          "name": "Julia Macheca",
-          "classYear": "Fy."
-        },
-        {
-          "id": 657,
-          "name": "Brooke McLaughlin",
-          "classYear": "Fy."
-        },
-        {
-          "id": 658,
-          "name": "Talia Metz-Topodas",
-          "classYear": "Fy."
-        },
-        {
-          "id": 659,
-          "name": "Georgia Perkins",
-          "classYear": "Fy."
-        },
-        {
-          "id": 660,
-          "name": "Hannah Prescott",
-          "classYear": "Jr."
-        },
-        {
-          "id": 661,
-          "name": "Kate Rocchio",
-          "classYear": "Fy."
-        },
-        {
-          "id": 662,
-          "name": "Kendall Rogers",
-          "classYear": "Fy."
-        },
-        {
-          "id": 663,
-          "name": "Madelyn 'Maddie' Ruzzo",
-          "classYear": "Fy."
-        },
-        {
-          "id": 664,
-          "name": "Anna Sawyer",
-          "classYear": "So."
-        },
-        {
-          "id": 665,
-          "name": "Kate Sullivan",
-          "classYear": "Fy."
-        },
-        {
-          "id": 666,
-          "name": "Caroline Villarin",
-          "classYear": "Fy."
-        },
-        {
-          "id": 667,
-          "name": "Ava Virga",
-          "classYear": "Jr."
-        },
-        {
-          "id": 668,
-          "name": "Sophia Virgilio",
-          "classYear": "Fy."
-        }
-      ]
+     "id": 23,
+     "name": "Cole Turner",
+     "classYear": "Fy."
     },
     {
-      "id": 24,
-      "name": "Women's Water Polo",
-      "athletes": [
-        {
-          "id": 669,
-          "name": "Juno Aselton",
-          "classYear": "Fy."
-        },
-        {
-          "id": 670,
-          "name": "Madeline Baybeck",
-          "classYear": "Jr."
-        },
-        {
-          "id": 671,
-          "name": "Catrina Dumas",
-          "classYear": "So."
-        },
-        {
-          "id": 672,
-          "name": "Kendall Halfacre",
-          "classYear": "Fy."
-        },
-        {
-          "id": 673,
-          "name": "Grace Isola",
-          "classYear": "Jr."
-        },
-        {
-          "id": 674,
-          "name": "Viviette Jones",
-          "classYear": "Fy."
-        },
-        {
-          "id": 675,
-          "name": "Jada Keen",
-          "classYear": "Jr."
-        },
-        {
-          "id": 676,
-          "name": "Audrey Kessinger",
-          "classYear": "Fy."
-        },
-        {
-          "id": 677,
-          "name": "Sarah Nagel",
-          "classYear": "So."
-        },
-        {
-          "id": 678,
-          "name": "Chelsea Phillips",
-          "classYear": "Fy."
-        },
-        {
-          "id": 679,
-          "name": "Carly Schneider",
-          "classYear": "So."
-        }
-      ]
+     "id": 24,
+     "name": "Chase Corcoran",
+     "classYear": "So."
     },
     {
-      "id": 25,
-      "name": "Women's Weightlifting Club",
-      "athletes": []
+     "id": 25,
+     "name": "Axel Nilsen",
+     "classYear": "So."
+    },
+    {
+     "id": 26,
+     "name": "Charlie Miles",
+     "classYear": "Sr."
+    },
+    {
+     "id": 27,
+     "name": "Rafael Moro",
+     "classYear": "Jr."
+    },
+    {
+     "id": 28,
+     "name": "Anish Reid",
+     "classYear": "Sr."
+    },
+    {
+     "id": 29,
+     "name": "Quintus Simmons",
+     "classYear": "Fy."
+    },
+    {
+     "id": 30,
+     "name": "Connor Taylor",
+     "classYear": "Fy."
+    },
+    {
+     "id": 31,
+     "name": "Mateo Cosentino",
+     "classYear": "Fy."
+    },
+    {
+     "id": 32,
+     "name": "Matt Walloff",
+     "classYear": "Fy."
+    },
+    {
+     "id": 33,
+     "name": "Boston Childers",
+     "classYear": "Fy."
+    },
+    {
+     "id": 34,
+     "name": "Kevin Hwong",
+     "classYear": "Sr."
+    },
+    {
+     "id": 35,
+     "name": "Max Weiss",
+     "classYear": "Sr."
+    },
+    {
+     "id": 36,
+     "name": "Henry Lester",
+     "classYear": "Jr."
+    },
+    {
+     "id": 37,
+     "name": "Andrew Lowenhar",
+     "classYear": "So."
     }
-  ],
-  "submissions": []
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Women's Soccer",
+   "athletes": [
+    {
+     "id": 38,
+     "name": "Maia Kafer",
+     "classYear": "Jr."
+    },
+    {
+     "id": 39,
+     "name": "Lucy Parker",
+     "classYear": "Jr."
+    },
+    {
+     "id": 40,
+     "name": "Danica Zicha",
+     "classYear": "Fy."
+    },
+    {
+     "id": 41,
+     "name": "Chloe Koubel",
+     "classYear": "Jr."
+    },
+    {
+     "id": 42,
+     "name": "Lilla Kate Tucker",
+     "classYear": "Sr."
+    },
+    {
+     "id": 43,
+     "name": "Lila Cervino",
+     "classYear": "Fy."
+    },
+    {
+     "id": 44,
+     "name": "Saylor Redfearn",
+     "classYear": "Jr."
+    },
+    {
+     "id": 45,
+     "name": "Maya Griffin",
+     "classYear": "Sr."
+    },
+    {
+     "id": 46,
+     "name": "Myla Berrien",
+     "classYear": "Fy."
+    },
+    {
+     "id": 47,
+     "name": "Blessing Kieh",
+     "classYear": "Jr."
+    },
+    {
+     "id": 48,
+     "name": "Rian Goertz",
+     "classYear": "Jr."
+    },
+    {
+     "id": 49,
+     "name": "Lucy Hurlbut",
+     "classYear": "So."
+    },
+    {
+     "id": 50,
+     "name": "Piper Rothman",
+     "classYear": "Fy."
+    },
+    {
+     "id": 51,
+     "name": "Zola Alcaro",
+     "classYear": "Sr."
+    },
+    {
+     "id": 52,
+     "name": "Talia Metz-Topodas",
+     "classYear": "So."
+    },
+    {
+     "id": 53,
+     "name": "Anna Kalapatapu",
+     "classYear": "Sr."
+    },
+    {
+     "id": 54,
+     "name": "Claire Chace",
+     "classYear": "So."
+    },
+    {
+     "id": 55,
+     "name": "Mae Mastrullo",
+     "classYear": "Jr."
+    },
+    {
+     "id": 56,
+     "name": "Evan Millard",
+     "classYear": "Fy."
+    },
+    {
+     "id": 57,
+     "name": "Paige Maffei",
+     "classYear": "Sr."
+    },
+    {
+     "id": 58,
+     "name": "Hailey Stern",
+     "classYear": "Fy."
+    },
+    {
+     "id": 59,
+     "name": "Emma Ward",
+     "classYear": "Sr."
+    },
+    {
+     "id": 60,
+     "name": "Juliana Grontzos",
+     "classYear": "Jr."
+    },
+    {
+     "id": 61,
+     "name": "Victoria Barakat",
+     "classYear": "Jr."
+    },
+    {
+     "id": 62,
+     "name": "Juliet Gardner",
+     "classYear": "Fy."
+    },
+    {
+     "id": 63,
+     "name": "Olivia Smith",
+     "classYear": "Sr."
+    },
+    {
+     "id": 64,
+     "name": "Una McCorry",
+     "classYear": "Sr."
+    },
+    {
+     "id": 65,
+     "name": "Morgan Lovell",
+     "classYear": "Fy."
+    },
+    {
+     "id": 66,
+     "name": "Eleanore Hickman",
+     "classYear": "So."
+    },
+    {
+     "id": 67,
+     "name": "Gwyneth Dygean",
+     "classYear": "Fy."
+    },
+    {
+     "id": 68,
+     "name": "Colette Iwakoshi",
+     "classYear": "Fy."
+    },
+    {
+     "id": 69,
+     "name": "Virginia Head",
+     "classYear": "Jr."
+    },
+    {
+     "id": 70,
+     "name": "Jasmine Graham",
+     "classYear": "Fy."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Field Hockey",
+   "athletes": [
+    {
+     "id": 71,
+     "name": "Ella Fowler",
+     "classYear": "Fy."
+    },
+    {
+     "id": 72,
+     "name": "Megan Pons",
+     "classYear": "Sr."
+    },
+    {
+     "id": 73,
+     "name": "Meredith du Four",
+     "classYear": "Jr."
+    },
+    {
+     "id": 74,
+     "name": "Eloise Montagano",
+     "classYear": "Fy."
+    },
+    {
+     "id": 75,
+     "name": "Alex Flynn",
+     "classYear": "So."
+    },
+    {
+     "id": 76,
+     "name": "Serena Moore",
+     "classYear": "Jr."
+    },
+    {
+     "id": 77,
+     "name": "Reese Ziegler",
+     "classYear": "Jr."
+    },
+    {
+     "id": 78,
+     "name": "Maddie Mason",
+     "classYear": "Sr."
+    },
+    {
+     "id": 79,
+     "name": "Jamie Culbreth",
+     "classYear": "Fy."
+    },
+    {
+     "id": 80,
+     "name": "Lola Gallo",
+     "classYear": "Fy."
+    },
+    {
+     "id": 81,
+     "name": "Alexa Blaeser",
+     "classYear": "Fy."
+    },
+    {
+     "id": 82,
+     "name": "Frances Brisbane",
+     "classYear": "Sr."
+    },
+    {
+     "id": 83,
+     "name": "Isabelle Steiner",
+     "classYear": "Jr."
+    },
+    {
+     "id": 84,
+     "name": "Ashley Henderson",
+     "classYear": "Fy."
+    },
+    {
+     "id": 85,
+     "name": "Abbie Cotter",
+     "classYear": "Fy."
+    },
+    {
+     "id": 86,
+     "name": "Regan Walke",
+     "classYear": "Fy."
+    },
+    {
+     "id": 87,
+     "name": "Kellyn Scheel",
+     "classYear": "Sr."
+    },
+    {
+     "id": 88,
+     "name": "Eliza Farwell",
+     "classYear": "Fy."
+    },
+    {
+     "id": 89,
+     "name": "Sadie Gearan",
+     "classYear": "Sr."
+    },
+    {
+     "id": 90,
+     "name": "Elizabeth Bonner",
+     "classYear": "Jr."
+    },
+    {
+     "id": 91,
+     "name": "Julia O'Neil",
+     "classYear": "Fy."
+    },
+    {
+     "id": 92,
+     "name": "Katie Dickson",
+     "classYear": "Fy."
+    },
+    {
+     "id": 93,
+     "name": "Isabella Carnall",
+     "classYear": "So."
+    },
+    {
+     "id": 94,
+     "name": "Ellie Costanza",
+     "classYear": "So."
+    },
+    {
+     "id": 95,
+     "name": "Emily Kulpa",
+     "classYear": "Jr."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Women's Volleyball",
+   "athletes": [
+    {
+     "id": 96,
+     "name": "Caroline Festersen",
+     "classYear": "Sr."
+    },
+    {
+     "id": 97,
+     "name": "Reagan Pace",
+     "classYear": "So."
+    },
+    {
+     "id": 98,
+     "name": "Sienna McCormack",
+     "classYear": "Jr."
+    },
+    {
+     "id": 99,
+     "name": "Evie Lockwood Mullaney",
+     "classYear": "Sr."
+    },
+    {
+     "id": 100,
+     "name": "Sarah Woodhouse",
+     "classYear": "Jr."
+    },
+    {
+     "id": 101,
+     "name": "Emma Hoffmann",
+     "classYear": "Jr."
+    },
+    {
+     "id": 102,
+     "name": "Lexi Rosenblatt",
+     "classYear": "Fy."
+    },
+    {
+     "id": 103,
+     "name": "Vibha Sheth",
+     "classYear": "So."
+    },
+    {
+     "id": 104,
+     "name": "Dylan Kokkinos",
+     "classYear": "So."
+    },
+    {
+     "id": 105,
+     "name": "Taylor Chatigny",
+     "classYear": "So."
+    },
+    {
+     "id": 106,
+     "name": "Tilde Keatley",
+     "classYear": "So."
+    },
+    {
+     "id": 107,
+     "name": "Josie Kelly",
+     "classYear": "Jr."
+    },
+    {
+     "id": 108,
+     "name": "Rae Wartelle",
+     "classYear": "Sr."
+    },
+    {
+     "id": 109,
+     "name": "Aubrie Letourneau",
+     "classYear": "So."
+    },
+    {
+     "id": 110,
+     "name": "Emilie Ferdinand",
+     "classYear": "Fy."
+    },
+    {
+     "id": 111,
+     "name": "Audrey Hoffman",
+     "classYear": "Fy."
+    },
+    {
+     "id": 112,
+     "name": "Keira Deeney",
+     "classYear": "Fy."
+    },
+    {
+     "id": 113,
+     "name": "Taylor Merrifield",
+     "classYear": "Sr."
+    },
+    {
+     "id": 114,
+     "name": "Lola Railsback",
+     "classYear": "Fy."
+    },
+    {
+     "id": 115,
+     "name": "Jocelyn Bickford",
+     "classYear": "So."
+    },
+    {
+     "id": 116,
+     "name": "Natalie Huang",
+     "classYear": "Fy."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Men's Cross Country",
+   "athletes": [
+    {
+     "id": 117,
+     "name": "Dax Arnold",
+     "classYear": "Sr."
+    },
+    {
+     "id": 118,
+     "name": "Josh Barzilai",
+     "classYear": "Jr."
+    },
+    {
+     "id": 119,
+     "name": "Brendan Capodanno",
+     "classYear": "Sr."
+    },
+    {
+     "id": 120,
+     "name": "Timothy Chase",
+     "classYear": "Fy."
+    },
+    {
+     "id": 121,
+     "name": "Wallace Dangora",
+     "classYear": "Fy."
+    },
+    {
+     "id": 122,
+     "name": "John Disturco",
+     "classYear": "So."
+    },
+    {
+     "id": 123,
+     "name": "Malcolm Frank-McKnight",
+     "classYear": "Jr."
+    },
+    {
+     "id": 124,
+     "name": "David Iacino",
+     "classYear": "Jr."
+    },
+    {
+     "id": 125,
+     "name": "Ellis Iurilli-Hough",
+     "classYear": "Sr."
+    },
+    {
+     "id": 126,
+     "name": "Max Jervey",
+     "classYear": "Jr."
+    },
+    {
+     "id": 127,
+     "name": "Liam Kemeza",
+     "classYear": "Fy."
+    },
+    {
+     "id": 128,
+     "name": "Leo Klint",
+     "classYear": "Fy."
+    },
+    {
+     "id": 129,
+     "name": "Tristen McDonough",
+     "classYear": "So."
+    },
+    {
+     "id": 130,
+     "name": "Gray McGuinness",
+     "classYear": "Fy."
+    },
+    {
+     "id": 131,
+     "name": "Parker Medlin",
+     "classYear": "Fy."
+    },
+    {
+     "id": 132,
+     "name": "Brady Morvay",
+     "classYear": "So."
+    },
+    {
+     "id": 133,
+     "name": "William Norris",
+     "classYear": "Fy."
+    },
+    {
+     "id": 134,
+     "name": "Alex Santos Acosta",
+     "classYear": "Jr."
+    },
+    {
+     "id": 135,
+     "name": "Avery Selber",
+     "classYear": "So."
+    },
+    {
+     "id": 136,
+     "name": "Soshant Shahbazi",
+     "classYear": "Fy."
+    },
+    {
+     "id": 137,
+     "name": "Ronan Staab",
+     "classYear": "Sr."
+    },
+    {
+     "id": 138,
+     "name": "Carter Stevenson",
+     "classYear": "Fy."
+    },
+    {
+     "id": 139,
+     "name": "Ryan Taylor",
+     "classYear": "Fy."
+    },
+    {
+     "id": 140,
+     "name": "Ozan Turner",
+     "classYear": "Sr."
+    },
+    {
+     "id": 141,
+     "name": "Emmitt Wilson",
+     "classYear": "So."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Women's Cross Country",
+   "athletes": [
+    {
+     "id": 142,
+     "name": "Kolka Alexander",
+     "classYear": "Fy."
+    },
+    {
+     "id": 143,
+     "name": "Asa Bruno",
+     "classYear": "Fy."
+    },
+    {
+     "id": 144,
+     "name": "Gracie Canon",
+     "classYear": "So."
+    },
+    {
+     "id": 145,
+     "name": "Julia Coyle",
+     "classYear": "Jr."
+    },
+    {
+     "id": 146,
+     "name": "Kiernan Crary-Gracz",
+     "classYear": "Fy."
+    },
+    {
+     "id": 147,
+     "name": "Molly Donovan",
+     "classYear": "Sr."
+    },
+    {
+     "id": 148,
+     "name": "Arfa Edhi",
+     "classYear": "Jr."
+    },
+    {
+     "id": 149,
+     "name": "Maddalena Figueroa-Starr",
+     "classYear": "Fy."
+    },
+    {
+     "id": 150,
+     "name": "Brooke Gilroy",
+     "classYear": "Fy."
+    },
+    {
+     "id": 151,
+     "name": "Caroline Graziani",
+     "classYear": "Sr."
+    },
+    {
+     "id": 152,
+     "name": "Chase Ireland",
+     "classYear": "Sr."
+    },
+    {
+     "id": 153,
+     "name": "Astrid Jones",
+     "classYear": "So."
+    },
+    {
+     "id": 154,
+     "name": "Cleo Kilpatrick",
+     "classYear": "Jr."
+    },
+    {
+     "id": 155,
+     "name": "Zuzanna Kwasniewski",
+     "classYear": "Fy."
+    },
+    {
+     "id": 156,
+     "name": "Brooke Law",
+     "classYear": "Jr."
+    },
+    {
+     "id": 157,
+     "name": "Mary Lonergan",
+     "classYear": "Sr."
+    },
+    {
+     "id": 158,
+     "name": "Violet Lowney",
+     "classYear": "So."
+    },
+    {
+     "id": 159,
+     "name": "Alyssa Lynch",
+     "classYear": "Fy."
+    },
+    {
+     "id": 160,
+     "name": "Molly Mazzaferro",
+     "classYear": "Fy."
+    },
+    {
+     "id": 161,
+     "name": "Gabbie Mogavero",
+     "classYear": "Jr."
+    },
+    {
+     "id": 162,
+     "name": "Kate Moroney",
+     "classYear": "Sr."
+    },
+    {
+     "id": 163,
+     "name": "Hannah Petersen",
+     "classYear": "Fy."
+    },
+    {
+     "id": 164,
+     "name": "Lillian Pope",
+     "classYear": "Fy."
+    },
+    {
+     "id": 165,
+     "name": "Lain Potter",
+     "classYear": "So."
+    },
+    {
+     "id": 166,
+     "name": "Juliet Provost",
+     "classYear": "So."
+    },
+    {
+     "id": 167,
+     "name": "April Schilling",
+     "classYear": "Sr."
+    },
+    {
+     "id": 168,
+     "name": "Greta Schmitt",
+     "classYear": "So."
+    },
+    {
+     "id": 169,
+     "name": "Kaya Schwenke",
+     "classYear": "Jr."
+    },
+    {
+     "id": 170,
+     "name": "Kiera Tallas",
+     "classYear": "Sr."
+    },
+    {
+     "id": 171,
+     "name": "Abby Williams",
+     "classYear": "Sr."
+    },
+    {
+     "id": 172,
+     "name": "Mia Wolpe",
+     "classYear": "Sr."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Men's Water Polo",
+   "athletes": [
+    {
+     "id": 173,
+     "name": "Artem Kyselov",
+     "classYear": "Jr."
+    },
+    {
+     "id": 174,
+     "name": "Graham Hege",
+     "classYear": "Fy."
+    },
+    {
+     "id": 175,
+     "name": "Baxter Bertozzi",
+     "classYear": "Fy."
+    },
+    {
+     "id": 176,
+     "name": "Cormac Stevens",
+     "classYear": "Sr."
+    },
+    {
+     "id": 177,
+     "name": "Paul Podrebarac",
+     "classYear": "Jr."
+    },
+    {
+     "id": 178,
+     "name": "Andrew Rose",
+     "classYear": "Fy."
+    },
+    {
+     "id": 179,
+     "name": "Benjamin Turner",
+     "classYear": "Fy."
+    },
+    {
+     "id": 180,
+     "name": "Kale Halfacre",
+     "classYear": "So."
+    },
+    {
+     "id": 181,
+     "name": "Keegan Kosiba",
+     "classYear": "Jr."
+    },
+    {
+     "id": 182,
+     "name": "Bruno Beznos",
+     "classYear": "Fy."
+    },
+    {
+     "id": 183,
+     "name": "Ethan Hipsky",
+     "classYear": "Sr."
+    },
+    {
+     "id": 184,
+     "name": "Jesse Ellis",
+     "classYear": "Sr."
+    },
+    {
+     "id": 185,
+     "name": "Laird Welch",
+     "classYear": "Fy."
+    },
+    {
+     "id": 186,
+     "name": "Connor McLean",
+     "classYear": "Fy."
+    },
+    {
+     "id": 187,
+     "name": "Jack Dillon",
+     "classYear": "Fy."
+    },
+    {
+     "id": 188,
+     "name": "Zach Dixon",
+     "classYear": "So."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Sailing",
+   "athletes": [
+    {
+     "id": 189,
+     "name": "Ariel Belson",
+     "classYear": "Fy."
+    },
+    {
+     "id": 190,
+     "name": "Liam Boukris",
+     "classYear": "Jr."
+    },
+    {
+     "id": 191,
+     "name": "Leif Carlson",
+     "classYear": "Fy."
+    },
+    {
+     "id": 192,
+     "name": "Keegan Chatburn",
+     "classYear": "So."
+    },
+    {
+     "id": 193,
+     "name": "Wells Connor",
+     "classYear": "So."
+    },
+    {
+     "id": 194,
+     "name": "Alex Daigle",
+     "classYear": "So."
+    },
+    {
+     "id": 195,
+     "name": "Alexandra Demopoulos",
+     "classYear": "Fy."
+    },
+    {
+     "id": 196,
+     "name": "Jake Demos",
+     "classYear": "Sr."
+    },
+    {
+     "id": 197,
+     "name": "Natalie Fear",
+     "classYear": "Jr."
+    },
+    {
+     "id": 198,
+     "name": "Lily Fryling",
+     "classYear": "Jr."
+    },
+    {
+     "id": 199,
+     "name": "Tatem Gee",
+     "classYear": "Sr."
+    },
+    {
+     "id": 200,
+     "name": "Tattie Gibbs",
+     "classYear": "Jr."
+    },
+    {
+     "id": 201,
+     "name": "Nadia Goodman",
+     "classYear": "So."
+    },
+    {
+     "id": 202,
+     "name": "William Hurd",
+     "classYear": "Sr."
+    },
+    {
+     "id": 203,
+     "name": "Maddie Jarbeau",
+     "classYear": "Jr."
+    },
+    {
+     "id": 204,
+     "name": "Cy Johnston",
+     "classYear": "Sr."
+    },
+    {
+     "id": 205,
+     "name": "Isaac Kaldor",
+     "classYear": "So."
+    },
+    {
+     "id": 206,
+     "name": "Jeremiah McCarthy",
+     "classYear": "Fy."
+    },
+    {
+     "id": 207,
+     "name": "Caroline McClain",
+     "classYear": "So."
+    },
+    {
+     "id": 208,
+     "name": "Charlotte McDonald",
+     "classYear": "So."
+    },
+    {
+     "id": 209,
+     "name": "Lyra Monaco",
+     "classYear": "Fy."
+    },
+    {
+     "id": 210,
+     "name": "Rory Murray",
+     "classYear": "So."
+    },
+    {
+     "id": 211,
+     "name": "Grace Popp",
+     "classYear": "Jr."
+    },
+    {
+     "id": 212,
+     "name": "Finley Regan",
+     "classYear": "Sr."
+    },
+    {
+     "id": 213,
+     "name": "June Roe",
+     "classYear": "Jr."
+    },
+    {
+     "id": 214,
+     "name": "Lily Saffer",
+     "classYear": "Sr."
+    },
+    {
+     "id": 215,
+     "name": "Henry Scholz",
+     "classYear": "Sr."
+    },
+    {
+     "id": 216,
+     "name": "Julia Scipione",
+     "classYear": "So."
+    },
+    {
+     "id": 217,
+     "name": "Vivian Smith",
+     "classYear": "Sr."
+    },
+    {
+     "id": 218,
+     "name": "Oliver Sperry",
+     "classYear": "So."
+    },
+    {
+     "id": 219,
+     "name": "Griffin Stead",
+     "classYear": "Sr."
+    },
+    {
+     "id": 220,
+     "name": "Lily Stemhagen",
+     "classYear": "So."
+    },
+    {
+     "id": 221,
+     "name": "Madeline Synnestvedt",
+     "classYear": "Sr."
+    },
+    {
+     "id": 222,
+     "name": "Wyatt Tauber",
+     "classYear": "So."
+    },
+    {
+     "id": 223,
+     "name": "Stevie Thomsen",
+     "classYear": "Sr."
+    },
+    {
+     "id": 224,
+     "name": "Joseph Whelan",
+     "classYear": "So."
+    },
+    {
+     "id": 225,
+     "name": "Sienna Young",
+     "classYear": "So."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Men's Rowing",
+   "athletes": [
+    {
+     "id": 226,
+     "name": "Dean Aly",
+     "classYear": "Fy."
+    },
+    {
+     "id": 227,
+     "name": "Samuel Bailey",
+     "classYear": "Sr."
+    },
+    {
+     "id": 228,
+     "name": "Tyler Benjamin",
+     "classYear": "Jr."
+    },
+    {
+     "id": 229,
+     "name": "Alex Berman",
+     "classYear": "So."
+    },
+    {
+     "id": 230,
+     "name": "Ian Bone",
+     "classYear": "Fy."
+    },
+    {
+     "id": 231,
+     "name": "Cade Brekken",
+     "classYear": "So."
+    },
+    {
+     "id": 232,
+     "name": "Jake Cataldi",
+     "classYear": "Jr."
+    },
+    {
+     "id": 233,
+     "name": "Aidan Dean",
+     "classYear": "Fy."
+    },
+    {
+     "id": 234,
+     "name": "Matteo Feola",
+     "classYear": "So."
+    },
+    {
+     "id": 235,
+     "name": "Molly Goodwin",
+     "classYear": "So."
+    },
+    {
+     "id": 236,
+     "name": "Hugh Hewson",
+     "classYear": "Fy."
+    },
+    {
+     "id": 237,
+     "name": "Romi Iluz",
+     "classYear": "Fy."
+    },
+    {
+     "id": 238,
+     "name": "Julian Kash",
+     "classYear": "Fy."
+    },
+    {
+     "id": 239,
+     "name": "Ahren Klein",
+     "classYear": "So."
+    },
+    {
+     "id": 240,
+     "name": "Ben Levine",
+     "classYear": "Sr."
+    },
+    {
+     "id": 241,
+     "name": "Zack Martin",
+     "classYear": "Fy."
+    },
+    {
+     "id": 242,
+     "name": "Tenzin McCabe",
+     "classYear": "Fy."
+    },
+    {
+     "id": 243,
+     "name": "Bonaventure Nyankpani",
+     "classYear": "So."
+    },
+    {
+     "id": 244,
+     "name": "Simon Potoma",
+     "classYear": "So."
+    },
+    {
+     "id": 245,
+     "name": "Tony Reynoso",
+     "classYear": "Fy."
+    },
+    {
+     "id": 246,
+     "name": "Dixson Roe",
+     "classYear": "Fy."
+    },
+    {
+     "id": 247,
+     "name": "Colton Rooney",
+     "classYear": "So."
+    },
+    {
+     "id": 248,
+     "name": "Akiva Roschy",
+     "classYear": "Fy."
+    },
+    {
+     "id": 249,
+     "name": "Hugo Simonetti",
+     "classYear": "Fy."
+    },
+    {
+     "id": 250,
+     "name": "Ivy Smith",
+     "classYear": "Fy."
+    },
+    {
+     "id": 251,
+     "name": "Charlie Snoke",
+     "classYear": "Sr."
+    },
+    {
+     "id": 252,
+     "name": "Oliver Tineo Coppola",
+     "classYear": "Fy."
+    },
+    {
+     "id": 253,
+     "name": "Zane Tyszkowski",
+     "classYear": "Sr."
+    },
+    {
+     "id": 254,
+     "name": "Fletcher Wilson",
+     "classYear": "Fy."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Women's Rowing",
+   "athletes": [
+    {
+     "id": 255,
+     "name": "Keaton Arangua-Egbert",
+     "classYear": "So."
+    },
+    {
+     "id": 256,
+     "name": "Catie Baker",
+     "classYear": "Jr."
+    },
+    {
+     "id": 257,
+     "name": "Cynthia Bekele",
+     "classYear": "So."
+    },
+    {
+     "id": 258,
+     "name": "Clementine Borden",
+     "classYear": "Fy."
+    },
+    {
+     "id": 259,
+     "name": "Julia Brubaker",
+     "classYear": "Jr."
+    },
+    {
+     "id": 260,
+     "name": "Robin Bushley",
+     "classYear": "Fy."
+    },
+    {
+     "id": 261,
+     "name": "Sophie Costantini",
+     "classYear": "Jr."
+    },
+    {
+     "id": 262,
+     "name": "Nina Ellingson",
+     "classYear": "So."
+    },
+    {
+     "id": 263,
+     "name": "Brooke Goldstein",
+     "classYear": "So."
+    },
+    {
+     "id": 264,
+     "name": "Allie Grice",
+     "classYear": "Fy."
+    },
+    {
+     "id": 265,
+     "name": "Clara Haynes",
+     "classYear": "So."
+    },
+    {
+     "id": 266,
+     "name": "Helena Hewer",
+     "classYear": "Fy."
+    },
+    {
+     "id": 267,
+     "name": "Katherine Hicks",
+     "classYear": "Sr."
+    },
+    {
+     "id": 268,
+     "name": "Lauren Hudson",
+     "classYear": "So."
+    },
+    {
+     "id": 269,
+     "name": "Violet Huntsman",
+     "classYear": "Fy."
+    },
+    {
+     "id": 270,
+     "name": "Maeve Hurley",
+     "classYear": "Sr."
+    },
+    {
+     "id": 271,
+     "name": "Sasha Jansujwicz",
+     "classYear": "Sr."
+    },
+    {
+     "id": 272,
+     "name": "Sadie Joseph",
+     "classYear": "Jr."
+    },
+    {
+     "id": 273,
+     "name": "Saige Jurek",
+     "classYear": "Fy."
+    },
+    {
+     "id": 274,
+     "name": "Jocelyn Kessler",
+     "classYear": "Jr."
+    },
+    {
+     "id": 275,
+     "name": "Bronwyn Kyle",
+     "classYear": "So."
+    },
+    {
+     "id": 276,
+     "name": "Artemis Lisker",
+     "classYear": "Fy."
+    },
+    {
+     "id": 277,
+     "name": "Anna LoGiudice",
+     "classYear": "Sr."
+    },
+    {
+     "id": 278,
+     "name": "Elizabeth Madden",
+     "classYear": "Jr."
+    },
+    {
+     "id": 279,
+     "name": "Jessica Marks",
+     "classYear": "Sr."
+    },
+    {
+     "id": 280,
+     "name": "Bryn McAllister",
+     "classYear": "Sr."
+    },
+    {
+     "id": 281,
+     "name": "Lea Murphy",
+     "classYear": "Sr."
+    },
+    {
+     "id": 282,
+     "name": "Mimi Noe",
+     "classYear": "Sr."
+    },
+    {
+     "id": 283,
+     "name": "Julia Pistorino",
+     "classYear": "Jr."
+    },
+    {
+     "id": 284,
+     "name": "Marianne Sardella",
+     "classYear": "Fy."
+    },
+    {
+     "id": 285,
+     "name": "Ruth Schmidt",
+     "classYear": "Sr."
+    },
+    {
+     "id": 286,
+     "name": "Isabelle Steiner",
+     "classYear": "Jr."
+    },
+    {
+     "id": 287,
+     "name": "Lila Toulmin",
+     "classYear": "So."
+    },
+    {
+     "id": 288,
+     "name": "Pilar Young",
+     "classYear": "Jr."
+    },
+    {
+     "id": 289,
+     "name": "Taylor Youngblood",
+     "classYear": "Fy."
+    },
+    {
+     "id": 290,
+     "name": "Eldana Zhakypbaeva",
+     "classYear": "Sr."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Men's Tennis",
+   "athletes": [
+    {
+     "id": 291,
+     "name": "Nikhil Agarwal",
+     "classYear": "Sr."
+    },
+    {
+     "id": 292,
+     "name": "Liam Boone",
+     "classYear": "Rs."
+    },
+    {
+     "id": 293,
+     "name": "Kristian Brondmo",
+     "classYear": "So."
+    },
+    {
+     "id": 294,
+     "name": "Ben Catalano",
+     "classYear": "Fy."
+    },
+    {
+     "id": 295,
+     "name": "Tucker Catalano",
+     "classYear": "Jr."
+    },
+    {
+     "id": 296,
+     "name": "Anthony Chen",
+     "classYear": "Fy."
+    },
+    {
+     "id": 297,
+     "name": "Noa Hoshino",
+     "classYear": "So."
+    },
+    {
+     "id": 298,
+     "name": "Kalevi Kaukonen",
+     "classYear": "Sr."
+    },
+    {
+     "id": 299,
+     "name": "Edward Petersen",
+     "classYear": "So."
+    },
+    {
+     "id": 300,
+     "name": "Arjun Premkumar",
+     "classYear": "Sr."
+    },
+    {
+     "id": 301,
+     "name": "Wolf Sohlberg",
+     "classYear": "Jr."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Women's Tennis",
+   "athletes": [
+    {
+     "id": 302,
+     "name": "Nicolette Baksay",
+     "classYear": "So."
+    },
+    {
+     "id": 303,
+     "name": "Andrea Bilic",
+     "classYear": "Fy."
+    },
+    {
+     "id": 304,
+     "name": "Sydney Concepcion",
+     "classYear": "So."
+    },
+    {
+     "id": 305,
+     "name": "Evin Cosar",
+     "classYear": "Jr."
+    },
+    {
+     "id": 306,
+     "name": "Asahi Goods",
+     "classYear": "Jr."
+    },
+    {
+     "id": 307,
+     "name": "Marcella Hamm",
+     "classYear": "Fy."
+    },
+    {
+     "id": 308,
+     "name": "Maya Kowalska",
+     "classYear": "Sr."
+    },
+    {
+     "id": 309,
+     "name": "Taylor Mastrogiovanni",
+     "classYear": "Jr."
+    },
+    {
+     "id": 310,
+     "name": "Mary Ella Prendergast",
+     "classYear": "Sr."
+    },
+    {
+     "id": 311,
+     "name": "Marylove Reynolds",
+     "classYear": "Jr."
+    },
+    {
+     "id": 312,
+     "name": "Teagan Skulley",
+     "classYear": "Jr."
+    },
+    {
+     "id": 313,
+     "name": "Chloe Steinfeld",
+     "classYear": "Sr."
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Men's Basketball",
+   "athletes": [
+    {
+     "id": 314,
+     "name": "Alden Doran",
+     "classYear": "Jr."
+    },
+    {
+     "id": 315,
+     "name": "Dylan Watson",
+     "classYear": "Sr."
+    },
+    {
+     "id": 316,
+     "name": "Malcolm Albert",
+     "classYear": "So."
+    },
+    {
+     "id": 317,
+     "name": "Henry Simon",
+     "classYear": "Fy."
+    },
+    {
+     "id": 318,
+     "name": "Jon Nalty",
+     "classYear": "So."
+    },
+    {
+     "id": 319,
+     "name": "Toshi Mahtani",
+     "classYear": "Fy."
+    },
+    {
+     "id": 320,
+     "name": "Finn Brennan",
+     "classYear": "Fy."
+    },
+    {
+     "id": 321,
+     "name": "Greg Cantwell",
+     "classYear": "Sr."
+    },
+    {
+     "id": 322,
+     "name": "Gabriel D'Alessandro",
+     "classYear": "Fy."
+    },
+    {
+     "id": 323,
+     "name": "Bo Moody",
+     "classYear": "Jr."
+    },
+    {
+     "id": 324,
+     "name": "Sam Clachko",
+     "classYear": "Fy."
+    },
+    {
+     "id": 325,
+     "name": "Julius Powell",
+     "classYear": "Sr."
+    },
+    {
+     "id": 326,
+     "name": "Max Portnoy",
+     "classYear": "Jr."
+    },
+    {
+     "id": 327,
+     "name": "Garrett Clar",
+     "classYear": "Jr."
+    },
+    {
+     "id": 328,
+     "name": "Will Phillips",
+     "classYear": "So."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Women's Basketball",
+   "athletes": [
+    {
+     "id": 329,
+     "name": "Keaton Arangua-Egbert",
+     "classYear": "So."
+    },
+    {
+     "id": 330,
+     "name": "Anique St. Laurent",
+     "classYear": "Sr."
+    },
+    {
+     "id": 331,
+     "name": "Mia Xerras",
+     "classYear": "Sr."
+    },
+    {
+     "id": 332,
+     "name": "Paige Raynor",
+     "classYear": "Jr."
+    },
+    {
+     "id": 333,
+     "name": "Addi Hunter",
+     "classYear": "Sr."
+    },
+    {
+     "id": 334,
+     "name": "Valeria Santiago Ded\u00f3s",
+     "classYear": "Jr."
+    },
+    {
+     "id": 335,
+     "name": "Clara Haynes",
+     "classYear": "So."
+    },
+    {
+     "id": 336,
+     "name": "Sydney Marshall",
+     "classYear": "Jr."
+    },
+    {
+     "id": 337,
+     "name": "Francesca Mazzini",
+     "classYear": "Fy."
+    },
+    {
+     "id": 338,
+     "name": "Coco Rourke",
+     "classYear": "Sr."
+    },
+    {
+     "id": 339,
+     "name": "Lily Funk",
+     "classYear": "Sr."
+    },
+    {
+     "id": 340,
+     "name": "Hayle Thompson",
+     "classYear": "Sr."
+    },
+    {
+     "id": 341,
+     "name": "Catie Hurley",
+     "classYear": "Sr."
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Men's Ice Hockey",
+   "athletes": [
+    {
+     "id": 342,
+     "name": "George Cote",
+     "classYear": "Fy."
+    },
+    {
+     "id": 343,
+     "name": "Saxen Robertson",
+     "classYear": "So."
+    },
+    {
+     "id": 344,
+     "name": "Matthew Itzkovitz",
+     "classYear": "Fy."
+    },
+    {
+     "id": 345,
+     "name": "Hayden Vonk",
+     "classYear": "Fy."
+    },
+    {
+     "id": 346,
+     "name": "Tiernan O'Rourke",
+     "classYear": "Fy."
+    },
+    {
+     "id": 347,
+     "name": "Will Murphy",
+     "classYear": "Jr."
+    },
+    {
+     "id": 348,
+     "name": "Ryan McKenna",
+     "classYear": "So."
+    },
+    {
+     "id": 349,
+     "name": "Shawn Leary",
+     "classYear": "Fy."
+    },
+    {
+     "id": 350,
+     "name": "Arty Mirante",
+     "classYear": "So."
+    },
+    {
+     "id": 351,
+     "name": "Luc Lampert",
+     "classYear": "Fy."
+    },
+    {
+     "id": 352,
+     "name": "Alexios Georgaklis",
+     "classYear": "Fy."
+    },
+    {
+     "id": 353,
+     "name": "Max Treppo",
+     "classYear": "So."
+    },
+    {
+     "id": 354,
+     "name": "Reece Cordray",
+     "classYear": "So."
+    },
+    {
+     "id": 355,
+     "name": "Ryan Mottau",
+     "classYear": "Fy."
+    },
+    {
+     "id": 356,
+     "name": "Michael Stenberg",
+     "classYear": "So."
+    },
+    {
+     "id": 357,
+     "name": "Matt Lewis",
+     "classYear": "Jr."
+    },
+    {
+     "id": 358,
+     "name": "Jon Barker",
+     "classYear": "Sr."
+    },
+    {
+     "id": 359,
+     "name": "Logan Cleary",
+     "classYear": "Sr."
+    },
+    {
+     "id": 360,
+     "name": "Shane Zarcone",
+     "classYear": "Sr."
+    },
+    {
+     "id": 361,
+     "name": "Pete Stanger",
+     "classYear": "Sr."
+    },
+    {
+     "id": 362,
+     "name": "Jack Houser",
+     "classYear": "Jr."
+    },
+    {
+     "id": 363,
+     "name": "Wade Volo",
+     "classYear": "Sr."
+    },
+    {
+     "id": 364,
+     "name": "Ivan Zelenov",
+     "classYear": "Fy."
+    },
+    {
+     "id": 365,
+     "name": "Andrew Schmidt",
+     "classYear": "Fy."
+    },
+    {
+     "id": 366,
+     "name": "Jimmy Lyver",
+     "classYear": "So."
+    },
+    {
+     "id": 367,
+     "name": "Quinn Kennedy",
+     "classYear": "Sr."
+    },
+    {
+     "id": 368,
+     "name": "Constantin Humer",
+     "classYear": "Fy."
+    },
+    {
+     "id": 369,
+     "name": "Primo Baldassarre",
+     "classYear": "Jr."
+    },
+    {
+     "id": 370,
+     "name": "Hunter Marshall",
+     "classYear": "Fy."
+    },
+    {
+     "id": 371,
+     "name": "Vinny Ipri",
+     "classYear": "Fy."
+    },
+    {
+     "id": 372,
+     "name": "Will Lawrence",
+     "classYear": "Jr."
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Women's Ice Hockey",
+   "athletes": [
+    {
+     "id": 373,
+     "name": "Eva Mai Whyte",
+     "classYear": "Fy."
+    },
+    {
+     "id": 374,
+     "name": "Lily Stern",
+     "classYear": "Jr."
+    },
+    {
+     "id": 375,
+     "name": "Olivia Fagan",
+     "classYear": "So."
+    },
+    {
+     "id": 376,
+     "name": "Christy Chan",
+     "classYear": "Fy."
+    },
+    {
+     "id": 377,
+     "name": "Christine Oar",
+     "classYear": "Sr."
+    },
+    {
+     "id": 378,
+     "name": "Eva Mayo",
+     "classYear": "So."
+    },
+    {
+     "id": 379,
+     "name": "Sydney Ferguson",
+     "classYear": "Fy."
+    },
+    {
+     "id": 380,
+     "name": "Lily Thomas",
+     "classYear": "Fy."
+    },
+    {
+     "id": 381,
+     "name": "Jess Pistorino",
+     "classYear": "Sr."
+    },
+    {
+     "id": 382,
+     "name": "Meghan Loeber",
+     "classYear": "Jr."
+    },
+    {
+     "id": 383,
+     "name": "Caitlyn O'Donnell",
+     "classYear": "So."
+    },
+    {
+     "id": 384,
+     "name": "Eliza Farwell",
+     "classYear": "Fy."
+    },
+    {
+     "id": 385,
+     "name": "Olivia Montembeault",
+     "classYear": "Sr."
+    },
+    {
+     "id": 386,
+     "name": "Sofia Donnelly",
+     "classYear": "Jr."
+    },
+    {
+     "id": 387,
+     "name": "Morgan Barbossa",
+     "classYear": "Fy."
+    },
+    {
+     "id": 388,
+     "name": "Maya Lileika",
+     "classYear": "So."
+    },
+    {
+     "id": 389,
+     "name": "Ashley Engle",
+     "classYear": "Sr."
+    },
+    {
+     "id": 390,
+     "name": "Emma Peterson",
+     "classYear": "So."
+    },
+    {
+     "id": 391,
+     "name": "Sofia Polizzi",
+     "classYear": "So."
+    },
+    {
+     "id": 392,
+     "name": "Helena Hewer",
+     "classYear": "Fy."
+    },
+    {
+     "id": 393,
+     "name": "Elizabeth Bonner",
+     "classYear": "Jr."
+    },
+    {
+     "id": 394,
+     "name": "Caitlin Pierce",
+     "classYear": "Jr."
+    },
+    {
+     "id": 395,
+     "name": "Katelyn Barcza",
+     "classYear": "So."
+    },
+    {
+     "id": 396,
+     "name": "Brooke McLaughlin",
+     "classYear": "Fy."
+    },
+    {
+     "id": 397,
+     "name": "Sasha Goldberg",
+     "classYear": "Jr."
+    },
+    {
+     "id": 398,
+     "name": "Jane Pelletier",
+     "classYear": "Fy."
+    },
+    {
+     "id": 399,
+     "name": "Alex Erdman",
+     "classYear": "Jr."
+    },
+    {
+     "id": 400,
+     "name": "Avery Olson",
+     "classYear": "So."
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Men's Swimming & Diving",
+   "athletes": [
+    {
+     "id": 401,
+     "name": "Cam Bizjak",
+     "classYear": "Sr."
+    },
+    {
+     "id": 402,
+     "name": "Cole Canaday",
+     "classYear": "Fy."
+    },
+    {
+     "id": 403,
+     "name": "Julian Carlson",
+     "classYear": "So."
+    },
+    {
+     "id": 404,
+     "name": "Ryan Choi",
+     "classYear": "Fy."
+    },
+    {
+     "id": 405,
+     "name": "Vrishak Duriseti",
+     "classYear": "Sr."
+    },
+    {
+     "id": 406,
+     "name": "Brendan Guiliano",
+     "classYear": "Sr."
+    },
+    {
+     "id": 407,
+     "name": "Patrick Henry",
+     "classYear": "Sr."
+    },
+    {
+     "id": 408,
+     "name": "Nicholas Holovacs",
+     "classYear": "Jr."
+    },
+    {
+     "id": 409,
+     "name": "Stepan Ignatiev",
+     "classYear": "Jr."
+    },
+    {
+     "id": 410,
+     "name": "Lelan Jacheo",
+     "classYear": "So."
+    },
+    {
+     "id": 411,
+     "name": "Rowan Karaca",
+     "classYear": "So."
+    },
+    {
+     "id": 412,
+     "name": "Ryan Karaca",
+     "classYear": "Sr."
+    },
+    {
+     "id": 413,
+     "name": "Landon Luzak",
+     "classYear": "Jr."
+    },
+    {
+     "id": 414,
+     "name": "Evan Lyons",
+     "classYear": "Sr."
+    },
+    {
+     "id": 415,
+     "name": "Oliver Mann",
+     "classYear": "So."
+    },
+    {
+     "id": 416,
+     "name": "Jack Mattison-Gulotta",
+     "classYear": "Jr."
+    },
+    {
+     "id": 417,
+     "name": "William Moulson",
+     "classYear": "Jr."
+    },
+    {
+     "id": 418,
+     "name": "Campbell Noel",
+     "classYear": "So."
+    },
+    {
+     "id": 419,
+     "name": "Alex Pahlevanpour",
+     "classYear": "Fy."
+    },
+    {
+     "id": 420,
+     "name": "Alex Pesek",
+     "classYear": "So."
+    },
+    {
+     "id": 421,
+     "name": "Ibrahim Rashid",
+     "classYear": "Jr."
+    },
+    {
+     "id": 422,
+     "name": "Dawson Rice",
+     "classYear": "So."
+    },
+    {
+     "id": 423,
+     "name": "Jasper Schnieders-Smith",
+     "classYear": "Jr."
+    },
+    {
+     "id": 424,
+     "name": "David Slowinski",
+     "classYear": "Jr."
+    },
+    {
+     "id": 425,
+     "name": "Aiden St. Hilaire",
+     "classYear": "Fy."
+    },
+    {
+     "id": 426,
+     "name": "Zachary Trenczer",
+     "classYear": "Fy."
+    },
+    {
+     "id": 427,
+     "name": "Cooper Voss",
+     "classYear": "Sr."
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "name": "Women's Swimming & Diving",
+   "athletes": [
+    {
+     "id": 428,
+     "name": "Rowan Albertson",
+     "classYear": "Fy."
+    },
+    {
+     "id": 429,
+     "name": "Campbell Baumgartner",
+     "classYear": "Jr."
+    },
+    {
+     "id": 430,
+     "name": "Ella Behling",
+     "classYear": "Sr."
+    },
+    {
+     "id": 431,
+     "name": "Abby Bertolette",
+     "classYear": "Jr."
+    },
+    {
+     "id": 432,
+     "name": "Ava Castillo",
+     "classYear": "So."
+    },
+    {
+     "id": 433,
+     "name": "Finnley Chambers",
+     "classYear": "Fy."
+    },
+    {
+     "id": 434,
+     "name": "Kate Doucette",
+     "classYear": "Sr."
+    },
+    {
+     "id": 435,
+     "name": "Lucy Doyle-Kusy",
+     "classYear": "Fy."
+    },
+    {
+     "id": 436,
+     "name": "Sada Fleischaker",
+     "classYear": "Jr."
+    },
+    {
+     "id": 437,
+     "name": "Chloe Frandsen",
+     "classYear": "Jr."
+    },
+    {
+     "id": 438,
+     "name": "Tessa Gordon",
+     "classYear": "Jr."
+    },
+    {
+     "id": 439,
+     "name": "Hope Lane",
+     "classYear": "Sr."
+    },
+    {
+     "id": 440,
+     "name": "Emma Lent",
+     "classYear": "Sr."
+    },
+    {
+     "id": 441,
+     "name": "Lauren Multari",
+     "classYear": "Sr."
+    },
+    {
+     "id": 442,
+     "name": "Anabelle Orth",
+     "classYear": "So."
+    },
+    {
+     "id": 443,
+     "name": "Caleigh Parent",
+     "classYear": "Fy."
+    },
+    {
+     "id": 444,
+     "name": "Natalie Rassiger",
+     "classYear": "Sr."
+    },
+    {
+     "id": 445,
+     "name": "Stephanie Shawaryn",
+     "classYear": "Sr."
+    },
+    {
+     "id": 446,
+     "name": "Cassie Toler",
+     "classYear": "Sr."
+    },
+    {
+     "id": 447,
+     "name": "Chloe Ursu",
+     "classYear": "Fy."
+    },
+    {
+     "id": 448,
+     "name": "Lily Werges",
+     "classYear": "Sr."
+    },
+    {
+     "id": 449,
+     "name": "Elle Yarborough",
+     "classYear": "Jr."
+    },
+    {
+     "id": 450,
+     "name": "Morganne Young",
+     "classYear": "Jr."
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Men's Squash",
+   "athletes": [
+    {
+     "id": 451,
+     "name": "Adam Elkaliuoby",
+     "classYear": "Jr."
+    },
+    {
+     "id": 452,
+     "name": "Ward McGill",
+     "classYear": "So."
+    },
+    {
+     "id": 453,
+     "name": "Dior Mitchell",
+     "classYear": "Fy."
+    },
+    {
+     "id": 454,
+     "name": "Andrew Nemphos",
+     "classYear": "Jr."
+    },
+    {
+     "id": 455,
+     "name": "Osiris Perez",
+     "classYear": "So."
+    },
+    {
+     "id": 456,
+     "name": "Sid Rewari",
+     "classYear": "Jr."
+    },
+    {
+     "id": 457,
+     "name": "Solomon Rossi",
+     "classYear": "Fy."
+    },
+    {
+     "id": 458,
+     "name": "Walter Savage",
+     "classYear": "Fy."
+    },
+    {
+     "id": 459,
+     "name": "Anthony Valladares",
+     "classYear": "Sr."
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "name": "Women's Squash",
+   "athletes": [
+    {
+     "id": 460,
+     "name": "Natalie Drew",
+     "classYear": "Jr."
+    },
+    {
+     "id": 461,
+     "name": "Sienna Maloney",
+     "classYear": "So."
+    },
+    {
+     "id": 462,
+     "name": "Anna Martin",
+     "classYear": "Fy."
+    },
+    {
+     "id": 463,
+     "name": "Ariana Michaca",
+     "classYear": "So."
+    },
+    {
+     "id": 464,
+     "name": "Kendry Navas",
+     "classYear": "So."
+    },
+    {
+     "id": 465,
+     "name": "Ava Payne",
+     "classYear": "Fy."
+    },
+    {
+     "id": 466,
+     "name": "Gwyneth Perez",
+     "classYear": "Sr."
+    },
+    {
+     "id": 467,
+     "name": "Aarushi Reddy",
+     "classYear": "So."
+    },
+    {
+     "id": 468,
+     "name": "Magnolia Strouse",
+     "classYear": "Sr."
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Track & Field",
+   "athletes": [
+    {
+     "id": 469,
+     "name": "Errol Apostolopoulos",
+     "classYear": "Sr."
+    },
+    {
+     "id": 470,
+     "name": "Dax Arnold",
+     "classYear": "Sr."
+    },
+    {
+     "id": 471,
+     "name": "Jamal Bakar",
+     "classYear": "Jr."
+    },
+    {
+     "id": 472,
+     "name": "Josh Barzilai",
+     "classYear": "Jr."
+    },
+    {
+     "id": 473,
+     "name": "Cameron Bayusik",
+     "classYear": "Jr."
+    },
+    {
+     "id": 474,
+     "name": "Maximilian Bennett",
+     "classYear": "Jr."
+    },
+    {
+     "id": 475,
+     "name": "Alec Brisendine",
+     "classYear": "Fy."
+    },
+    {
+     "id": 476,
+     "name": "Brendan Capodanno",
+     "classYear": "Sr."
+    },
+    {
+     "id": 477,
+     "name": "Timothy Chase",
+     "classYear": "Fy."
+    },
+    {
+     "id": 478,
+     "name": "Dean Chigounis",
+     "classYear": "Fy."
+    },
+    {
+     "id": 479,
+     "name": "Matt Cromack",
+     "classYear": "So."
+    },
+    {
+     "id": 480,
+     "name": "Wallace Dangora",
+     "classYear": "Fy."
+    },
+    {
+     "id": 481,
+     "name": "John Disturco",
+     "classYear": "So."
+    },
+    {
+     "id": 482,
+     "name": "Lucas Doben",
+     "classYear": "So."
+    },
+    {
+     "id": 483,
+     "name": "Ty Dorow",
+     "classYear": "Sr."
+    },
+    {
+     "id": 484,
+     "name": "Malcolm Frank-McKnight",
+     "classYear": "Jr."
+    },
+    {
+     "id": 485,
+     "name": "Bruce Graddy",
+     "classYear": "Fy."
+    },
+    {
+     "id": 486,
+     "name": "Jaiden Gumiran",
+     "classYear": "Fy."
+    },
+    {
+     "id": 487,
+     "name": "David Iacino",
+     "classYear": "Jr."
+    },
+    {
+     "id": 488,
+     "name": "Ellis Iurilli-Hough",
+     "classYear": "Sr."
+    },
+    {
+     "id": 489,
+     "name": "Max Jervey",
+     "classYear": "Jr."
+    },
+    {
+     "id": 490,
+     "name": "JJ Jordan",
+     "classYear": "Fy."
+    },
+    {
+     "id": 491,
+     "name": "Liam Kemeza",
+     "classYear": "Fy."
+    },
+    {
+     "id": 492,
+     "name": "Leo Klint",
+     "classYear": "Fy."
+    },
+    {
+     "id": 493,
+     "name": "Declan Leclair",
+     "classYear": "Sr."
+    },
+    {
+     "id": 494,
+     "name": "Evan Lyons",
+     "classYear": "Sr."
+    },
+    {
+     "id": 495,
+     "name": "Tristen McDonough",
+     "classYear": "So."
+    },
+    {
+     "id": 496,
+     "name": "Gray McGuinness",
+     "classYear": "Fy."
+    },
+    {
+     "id": 497,
+     "name": "Parker Medlin",
+     "classYear": "Fy."
+    },
+    {
+     "id": 498,
+     "name": "Brady Morvay",
+     "classYear": "So."
+    },
+    {
+     "id": 499,
+     "name": "William Norris",
+     "classYear": "Fy."
+    },
+    {
+     "id": 500,
+     "name": "Abi Perez",
+     "classYear": "Jr."
+    },
+    {
+     "id": 501,
+     "name": "Henry Pfeifer",
+     "classYear": "Jr."
+    },
+    {
+     "id": 502,
+     "name": "Aidan Polston",
+     "classYear": "Fy."
+    },
+    {
+     "id": 503,
+     "name": "Amil Poyau",
+     "classYear": "Fy."
+    },
+    {
+     "id": 504,
+     "name": "Evan Rawlings",
+     "classYear": "Sr."
+    },
+    {
+     "id": 505,
+     "name": "Finn Reiter",
+     "classYear": "Jr."
+    },
+    {
+     "id": 506,
+     "name": "Joseph Rosw-Provey",
+     "classYear": "Jr."
+    },
+    {
+     "id": 507,
+     "name": "Alex Santos Acosta",
+     "classYear": "Jr."
+    },
+    {
+     "id": 508,
+     "name": "Wesley Schreiber",
+     "classYear": "Sr."
+    },
+    {
+     "id": 509,
+     "name": "Avery Selber",
+     "classYear": "So."
+    },
+    {
+     "id": 510,
+     "name": "Soshant Shahbazi",
+     "classYear": "Fy."
+    },
+    {
+     "id": 511,
+     "name": "Ronan Staab",
+     "classYear": "Sr."
+    },
+    {
+     "id": 512,
+     "name": "Carter Stevenson",
+     "classYear": "Fy."
+    },
+    {
+     "id": 513,
+     "name": "Ryan Taylor",
+     "classYear": "Fy."
+    },
+    {
+     "id": 514,
+     "name": "Will Tulloch",
+     "classYear": "Fy."
+    },
+    {
+     "id": 515,
+     "name": "Ozan Turner",
+     "classYear": "Sr."
+    },
+    {
+     "id": 516,
+     "name": "Emmitt Wilson",
+     "classYear": "So."
+    },
+    {
+     "id": 517,
+     "name": "John Wilson-Sowah",
+     "classYear": "Fy."
+    },
+    {
+     "id": 518,
+     "name": "Lea Adelmann",
+     "classYear": "Jr."
+    },
+    {
+     "id": 519,
+     "name": "Kolka Alexander",
+     "classYear": "Fy."
+    },
+    {
+     "id": 520,
+     "name": "Morgan Barbossa",
+     "classYear": "Fy."
+    },
+    {
+     "id": 521,
+     "name": "Abby Bertolette",
+     "classYear": "Jr."
+    },
+    {
+     "id": 522,
+     "name": "Naomi Brightman",
+     "classYear": "Sr."
+    },
+    {
+     "id": 523,
+     "name": "Brie Bruetsch",
+     "classYear": "So."
+    },
+    {
+     "id": 524,
+     "name": "Asa Bruno",
+     "classYear": "Fy."
+    },
+    {
+     "id": 525,
+     "name": "Gracie Canon",
+     "classYear": "So."
+    },
+    {
+     "id": 526,
+     "name": "Anna Clauson",
+     "classYear": "So."
+    },
+    {
+     "id": 527,
+     "name": "Julia Coyle",
+     "classYear": "Jr."
+    },
+    {
+     "id": 528,
+     "name": "Kiernan Crary-Gracz",
+     "classYear": "Fy."
+    },
+    {
+     "id": 529,
+     "name": "Molly Donovan",
+     "classYear": "Sr."
+    },
+    {
+     "id": 530,
+     "name": "Ana Drugas",
+     "classYear": "Fy."
+    },
+    {
+     "id": 531,
+     "name": "Arfa Edhi",
+     "classYear": "Jr."
+    },
+    {
+     "id": 532,
+     "name": "Maddalena Figueroa-Starr",
+     "classYear": "Fy."
+    },
+    {
+     "id": 533,
+     "name": "Kailin Fuller",
+     "classYear": "Sr."
+    },
+    {
+     "id": 534,
+     "name": "Sienna Geiman",
+     "classYear": "Fy."
+    },
+    {
+     "id": 535,
+     "name": "Brooke Gilroy",
+     "classYear": "Fy."
+    },
+    {
+     "id": 536,
+     "name": "Caroline Graziani",
+     "classYear": "Sr."
+    },
+    {
+     "id": 537,
+     "name": "Chase Ireland",
+     "classYear": "Sr."
+    },
+    {
+     "id": 538,
+     "name": "Astrid Jones",
+     "classYear": "So."
+    },
+    {
+     "id": 539,
+     "name": "Emma Kanyi",
+     "classYear": "Fy."
+    },
+    {
+     "id": 540,
+     "name": "Marly Jane Kasdon",
+     "classYear": "Jr."
+    },
+    {
+     "id": 541,
+     "name": "Audrey Kessinger",
+     "classYear": "Fy."
+    },
+    {
+     "id": 542,
+     "name": "Sindi Khumalo",
+     "classYear": "So."
+    },
+    {
+     "id": 543,
+     "name": "Blessing Kieh",
+     "classYear": "Jr."
+    },
+    {
+     "id": 544,
+     "name": "Cleo Kilpatrick",
+     "classYear": "Jr."
+    },
+    {
+     "id": 545,
+     "name": "Zuzanna Kwasniewski",
+     "classYear": "Fy."
+    },
+    {
+     "id": 546,
+     "name": "Brooke Law",
+     "classYear": "Jr."
+    },
+    {
+     "id": 547,
+     "name": "Mary Lonergan",
+     "classYear": "Sr."
+    },
+    {
+     "id": 548,
+     "name": "Violet Lowney",
+     "classYear": "So."
+    },
+    {
+     "id": 549,
+     "name": "Alyssa Lynch",
+     "classYear": "Fy."
+    },
+    {
+     "id": 550,
+     "name": "Molly Mazzaferro",
+     "classYear": "Fy."
+    },
+    {
+     "id": 551,
+     "name": "Alexis Melvin",
+     "classYear": "Jr."
+    },
+    {
+     "id": 552,
+     "name": "Sadie Michelson",
+     "classYear": "Jr."
+    },
+    {
+     "id": 553,
+     "name": "Gabbie Mogavero",
+     "classYear": "Jr."
+    },
+    {
+     "id": 554,
+     "name": "Haylee Mogavero",
+     "classYear": "Fy."
+    },
+    {
+     "id": 555,
+     "name": "Kate Moroney",
+     "classYear": "Sr."
+    },
+    {
+     "id": 556,
+     "name": "Alina Newman",
+     "classYear": "Sr."
+    },
+    {
+     "id": 557,
+     "name": "Anabelle Orth",
+     "classYear": "So."
+    },
+    {
+     "id": 558,
+     "name": "Lina Pepe",
+     "classYear": "Jr."
+    },
+    {
+     "id": 559,
+     "name": "Hannah Petersen",
+     "classYear": "Fy."
+    },
+    {
+     "id": 560,
+     "name": "Maddy Plotnick",
+     "classYear": "Jr."
+    },
+    {
+     "id": 561,
+     "name": "Lillian Pope",
+     "classYear": "Fy."
+    },
+    {
+     "id": 562,
+     "name": "Lain Potter",
+     "classYear": "So."
+    },
+    {
+     "id": 563,
+     "name": "Juliet Provost",
+     "classYear": "So."
+    },
+    {
+     "id": 564,
+     "name": "Angelise Ramirez Palomino",
+     "classYear": "Jr."
+    },
+    {
+     "id": 565,
+     "name": "Isabella Rishworth",
+     "classYear": "So."
+    },
+    {
+     "id": 566,
+     "name": "Leah Saahene",
+     "classYear": "Fy."
+    },
+    {
+     "id": 567,
+     "name": "April Schilling",
+     "classYear": "Sr."
+    },
+    {
+     "id": 568,
+     "name": "Greta Schmitt",
+     "classYear": "So."
+    },
+    {
+     "id": 569,
+     "name": "Brooke Schulze",
+     "classYear": "So."
+    },
+    {
+     "id": 570,
+     "name": "Kaya Schwenke",
+     "classYear": "Jr."
+    },
+    {
+     "id": 571,
+     "name": "Bridgit Stevens",
+     "classYear": "Fy."
+    },
+    {
+     "id": 572,
+     "name": "Kate Stone",
+     "classYear": "Sr."
+    },
+    {
+     "id": 573,
+     "name": "Kiera Tallas",
+     "classYear": "Sr."
+    },
+    {
+     "id": 574,
+     "name": "Maddy Thaxton",
+     "classYear": "Jr."
+    },
+    {
+     "id": 575,
+     "name": "Lilla Kate Tucker",
+     "classYear": "Sr."
+    },
+    {
+     "id": 576,
+     "name": "Chloe Ursu",
+     "classYear": "Fy."
+    },
+    {
+     "id": 577,
+     "name": "Abby Williams",
+     "classYear": "Sr."
+    },
+    {
+     "id": 578,
+     "name": "Mia Wolpe",
+     "classYear": "Sr."
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Men's Lacrosse",
+   "athletes": [
+    {
+     "id": 579,
+     "name": "Emile (EJ) Allain",
+     "classYear": "Fy."
+    },
+    {
+     "id": 580,
+     "name": "Jack Anglim",
+     "classYear": "Sr."
+    },
+    {
+     "id": 581,
+     "name": "Evan Bekos",
+     "classYear": "Fy."
+    },
+    {
+     "id": 582,
+     "name": "Grady Brandstatter",
+     "classYear": "Sr."
+    },
+    {
+     "id": 583,
+     "name": "Kevin Brennan",
+     "classYear": "Fy."
+    },
+    {
+     "id": 584,
+     "name": "Colin Byam",
+     "classYear": "Fy."
+    },
+    {
+     "id": 585,
+     "name": "Tyler Callander",
+     "classYear": "Fy."
+    },
+    {
+     "id": 586,
+     "name": "James (Jimmy) Carlin",
+     "classYear": "Jr."
+    },
+    {
+     "id": 587,
+     "name": "Hayden Carpenter",
+     "classYear": "Sr."
+    },
+    {
+     "id": 588,
+     "name": "Jack Colman",
+     "classYear": "So."
+    },
+    {
+     "id": 589,
+     "name": "Cam Danchak",
+     "classYear": "Fy."
+    },
+    {
+     "id": 590,
+     "name": "Joseph DeMarzo",
+     "classYear": "Sr."
+    },
+    {
+     "id": 591,
+     "name": "Liam Doyle",
+     "classYear": "Jr."
+    },
+    {
+     "id": 592,
+     "name": "Ryan Driscoll",
+     "classYear": "Fy."
+    },
+    {
+     "id": 593,
+     "name": "Henry Dumler",
+     "classYear": "Jr."
+    },
+    {
+     "id": 594,
+     "name": "Liam Fallon",
+     "classYear": "Fy."
+    },
+    {
+     "id": 595,
+     "name": "Max Garro",
+     "classYear": "So."
+    },
+    {
+     "id": 596,
+     "name": "Hugh Gates",
+     "classYear": "So."
+    },
+    {
+     "id": 597,
+     "name": "Peyton Gray",
+     "classYear": "Jr."
+    },
+    {
+     "id": 598,
+     "name": "Cooper Growney",
+     "classYear": "Sr."
+    },
+    {
+     "id": 599,
+     "name": "Tucker Growney",
+     "classYear": "Fy."
+    },
+    {
+     "id": 600,
+     "name": "Josh Haarmann",
+     "classYear": "So."
+    },
+    {
+     "id": 601,
+     "name": "Jack Halpin",
+     "classYear": "Jr."
+    },
+    {
+     "id": 602,
+     "name": "Sam Harley",
+     "classYear": "Sr."
+    },
+    {
+     "id": 603,
+     "name": "Jack Hauck",
+     "classYear": "Fy."
+    },
+    {
+     "id": 604,
+     "name": "Jeff Hernandez",
+     "classYear": "So."
+    },
+    {
+     "id": 605,
+     "name": "Patrick Hogan",
+     "classYear": "Jr."
+    },
+    {
+     "id": 606,
+     "name": "Sean Horkan",
+     "classYear": "Jr."
+    },
+    {
+     "id": 607,
+     "name": "Luke Johnson",
+     "classYear": "Fy."
+    },
+    {
+     "id": 608,
+     "name": "Isaiah Kozub",
+     "classYear": "Sr."
+    },
+    {
+     "id": 609,
+     "name": "Garrett Lian",
+     "classYear": "Fy."
+    },
+    {
+     "id": 610,
+     "name": "Noah Macielag",
+     "classYear": "Jr."
+    },
+    {
+     "id": 611,
+     "name": "Danny Magoon",
+     "classYear": "So."
+    },
+    {
+     "id": 612,
+     "name": "Joseph (Joe) Mainente",
+     "classYear": "So."
+    },
+    {
+     "id": 613,
+     "name": "Sean McCarthy",
+     "classYear": "Jr."
+    },
+    {
+     "id": 614,
+     "name": "Dylan McGuirk",
+     "classYear": "Sr."
+    },
+    {
+     "id": 615,
+     "name": "Sam Mojica",
+     "classYear": "Fy."
+    },
+    {
+     "id": 616,
+     "name": "Austin Moore",
+     "classYear": "Sr."
+    },
+    {
+     "id": 617,
+     "name": "Bryan Moore",
+     "classYear": "Fy."
+    },
+    {
+     "id": 618,
+     "name": "Jack Muscarella",
+     "classYear": "Fy."
+    },
+    {
+     "id": 619,
+     "name": "Jon Muscarella",
+     "classYear": "Fy."
+    },
+    {
+     "id": 620,
+     "name": "Isaac Nickell",
+     "classYear": "Fy."
+    },
+    {
+     "id": 621,
+     "name": "Becan O'Brien",
+     "classYear": "Sr."
+    },
+    {
+     "id": 622,
+     "name": "Trevor Perkins",
+     "classYear": "Jr."
+    },
+    {
+     "id": 623,
+     "name": "Trevor Potenti",
+     "classYear": "So."
+    },
+    {
+     "id": 624,
+     "name": "Andrew Rainville",
+     "classYear": "Jr."
+    },
+    {
+     "id": 625,
+     "name": "Dino Rajamani",
+     "classYear": "Fy."
+    },
+    {
+     "id": 626,
+     "name": "Owen Raymond",
+     "classYear": "Fy."
+    },
+    {
+     "id": 627,
+     "name": "Ardem Sarajian",
+     "classYear": "So."
+    },
+    {
+     "id": 628,
+     "name": "Braeden Saunders",
+     "classYear": "Jr."
+    },
+    {
+     "id": 629,
+     "name": "Nick Schiliro",
+     "classYear": "So."
+    },
+    {
+     "id": 630,
+     "name": "Liam Schwartz",
+     "classYear": "Sr."
+    },
+    {
+     "id": 631,
+     "name": "Finn Schweizer",
+     "classYear": "Fy."
+    },
+    {
+     "id": 632,
+     "name": "Carter Scott",
+     "classYear": "Fy."
+    },
+    {
+     "id": 633,
+     "name": "Kiran Singh-Andrews",
+     "classYear": "Jr."
+    },
+    {
+     "id": 634,
+     "name": "Chris Travers",
+     "classYear": "Sr."
+    },
+    {
+     "id": 635,
+     "name": "Aidan Valeiko",
+     "classYear": "Sr."
+    },
+    {
+     "id": 636,
+     "name": "Quinn Walenta",
+     "classYear": "So."
+    },
+    {
+     "id": 637,
+     "name": "Tatum Walker",
+     "classYear": "So."
+    },
+    {
+     "id": 638,
+     "name": "John (Jack) Walker",
+     "classYear": "So."
+    },
+    {
+     "id": 639,
+     "name": "Brayden Warde",
+     "classYear": "Sr."
+    },
+    {
+     "id": 640,
+     "name": "Laird Welch",
+     "classYear": "Fy."
+    },
+    {
+     "id": 641,
+     "name": "Jacob Yakatan",
+     "classYear": "So."
+    },
+    {
+     "id": 642,
+     "name": "William Zaslow",
+     "classYear": "Sr."
+    },
+    {
+     "id": 643,
+     "name": "Tyler Zilinski",
+     "classYear": "So."
+    },
+    {
+     "id": 644,
+     "name": "Harrison Zmijewski",
+     "classYear": "So."
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Women's Lacrosse",
+   "athletes": [
+    {
+     "id": 645,
+     "name": "Ruby Acharya",
+     "classYear": "Fy."
+    },
+    {
+     "id": 646,
+     "name": "Maddie Bazinet",
+     "classYear": "Jr."
+    },
+    {
+     "id": 647,
+     "name": "Kaelen Beardsley",
+     "classYear": "Fy."
+    },
+    {
+     "id": 648,
+     "name": "Elizabeth Chandler",
+     "classYear": "So."
+    },
+    {
+     "id": 649,
+     "name": "Mia Dahlman",
+     "classYear": "Fy."
+    },
+    {
+     "id": 650,
+     "name": "Victoria Evans",
+     "classYear": "So."
+    },
+    {
+     "id": 651,
+     "name": "Kaya Farnsworth",
+     "classYear": "Fy."
+    },
+    {
+     "id": 652,
+     "name": "Briella Fiacco",
+     "classYear": "Fy."
+    },
+    {
+     "id": 653,
+     "name": "Ava Gershon",
+     "classYear": "Sr."
+    },
+    {
+     "id": 654,
+     "name": "Hadley Levendusky",
+     "classYear": "Sr."
+    },
+    {
+     "id": 655,
+     "name": "Caroline Lukasik",
+     "classYear": "So."
+    },
+    {
+     "id": 656,
+     "name": "Julia Macheca",
+     "classYear": "Fy."
+    },
+    {
+     "id": 657,
+     "name": "Brooke McLaughlin",
+     "classYear": "Fy."
+    },
+    {
+     "id": 658,
+     "name": "Talia Metz-Topodas",
+     "classYear": "So."
+    },
+    {
+     "id": 659,
+     "name": "Georgia Perkins",
+     "classYear": "Fy."
+    },
+    {
+     "id": 660,
+     "name": "Hannah Prescott",
+     "classYear": "Sr."
+    },
+    {
+     "id": 661,
+     "name": "Kate Rocchio",
+     "classYear": "Fy."
+    },
+    {
+     "id": 662,
+     "name": "Kendall Rogers",
+     "classYear": "So."
+    },
+    {
+     "id": 663,
+     "name": "Madelyn 'Maddie' Ruzzo",
+     "classYear": "Fy."
+    },
+    {
+     "id": 664,
+     "name": "Anna Sawyer",
+     "classYear": "Jr."
+    },
+    {
+     "id": 665,
+     "name": "Kate Sullivan",
+     "classYear": "So."
+    },
+    {
+     "id": 666,
+     "name": "Caroline Villarin",
+     "classYear": "So."
+    },
+    {
+     "id": 667,
+     "name": "Ava Virga",
+     "classYear": "Sr."
+    },
+    {
+     "id": 668,
+     "name": "Sophia Virgilio",
+     "classYear": "So."
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Women's Water Polo",
+   "athletes": [
+    {
+     "id": 669,
+     "name": "Juno Aselton",
+     "classYear": "So."
+    },
+    {
+     "id": 670,
+     "name": "Madeline Baybeck",
+     "classYear": "Sr."
+    },
+    {
+     "id": 671,
+     "name": "Catrina Dumas",
+     "classYear": "Jr."
+    },
+    {
+     "id": 672,
+     "name": "Kendall Halfacre",
+     "classYear": "So."
+    },
+    {
+     "id": 673,
+     "name": "Grace Isola",
+     "classYear": "Sr."
+    },
+    {
+     "id": 674,
+     "name": "Viviette Jones",
+     "classYear": "Fy."
+    },
+    {
+     "id": 675,
+     "name": "Jada Keen",
+     "classYear": "Sr."
+    },
+    {
+     "id": 676,
+     "name": "Audrey Kessinger",
+     "classYear": "Fy."
+    },
+    {
+     "id": 677,
+     "name": "Sarah Nagel",
+     "classYear": "Jr."
+    },
+    {
+     "id": 678,
+     "name": "Chelsea Phillips",
+     "classYear": "Fy."
+    },
+    {
+     "id": 679,
+     "name": "Carly Schneider",
+     "classYear": "Jr."
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Women's Weightlifting Club",
+   "athletes": []
+  }
+ ],
+ "submissions": [
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Boston Childers",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0800"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m50-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m50-1025"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-02T19:46:42.716Z"
+  }
+ ]
 }
