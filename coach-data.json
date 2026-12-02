@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T20:21:52.312832Z",
+ "generatedAt": "2026-12-02T22:16:14.325953Z",
  "teams": [
   {
    "id": 1,
@@ -1591,14 +1591,14 @@
      "classYear": "Sr."
     },
     {
-     "id": 291,
-     "name": "Nikhil Agarwal",
-     "classYear": "Sr."
-    },
-    {
      "id": 302,
      "name": "Nicolette Baksay",
      "classYear": "So."
+    },
+    {
+     "id": 291,
+     "name": "Nikhil Agarwal",
+     "classYear": "Sr."
     },
     {
      "id": 297,
@@ -3535,6 +3535,166 @@
   }
  ],
  "submissions": [
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Connor Smith",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Thu",
+     "blockId": "m75-1315"
+    }
+   ],
+   "notes": "FAKE HEATMAP TEST",
+   "createdAt": "2026-12-02T22:12:51.625Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Devin Kellan",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Fri",
+     "blockId": "m50-1150"
+    }
+   ],
+   "notes": "FAKE HEATMAP TEST",
+   "createdAt": "2026-12-02T22:12:51.603Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Cole Turner",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Tue",
+     "blockId": "m50-1025"
+    }
+   ],
+   "notes": "FAKE HEATMAP TEST",
+   "createdAt": "2026-12-02T22:12:51.572Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Charlie Riegel",
+   "classYear": "Jr.",
+   "blocks": [
+    {
+     "day": "Wed",
+     "blockId": "m50-1445"
+    }
+   ],
+   "notes": "FAKE HEATMAP TEST",
+   "createdAt": "2026-12-02T22:12:51.538Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Chase Corcoran",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Fri",
+     "blockId": "m75-0900"
+    }
+   ],
+   "notes": "FAKE HEATMAP TEST",
+   "createdAt": "2026-12-02T22:12:51.506Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Connor Taylor",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "aft-1615-50"
+    }
+   ],
+   "notes": "FAKE HEATMAP TEST",
+   "createdAt": "2026-12-02T22:11:55.527Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Daniel Woodward",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Tue",
+     "blockId": "lab-0900"
+    }
+   ],
+   "notes": "FAKE HEATMAP TEST",
+   "createdAt": "2026-12-02T22:11:55.492Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Callum Eager",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "lab-1315"
+    }
+   ],
+   "notes": "FAKE HEATMAP TEST",
+   "createdAt": "2026-12-02T22:11:47.152Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Axel Nilsen",
+   "classYear": "So.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0800"
+    }
+   ],
+   "notes": "FAKE HEATMAP TEST",
+   "createdAt": "2026-12-02T22:11:47.124Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Boston Childers",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1150"
+    }
+   ],
+   "notes": "FAKE HEATMAP TEST",
+   "createdAt": "2026-12-02T22:11:47.094Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Andrew Lowenhar",
+   "classYear": "So.",
+   "blocks": [],
+   "notes": "FAKE HEATMAP TEST",
+   "createdAt": "2026-12-02T22:11:47.037Z"
+  },
   {
    "semester": "Spring 2027",
    "teamId": 1,
