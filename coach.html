@@ -336,6 +336,22 @@ var BLOCKS = {
   "aft-1615": blk(975,1050,"4:15–5:30 PM block"),
   "aft-1615-50": blk(975,1025,"4:15–5:05 PM block")
 };
+/* Normalise day-prefixed IDs: m=Mon, t=Tue, w=Wed, r=Thu, f=Fri — every
+   day-prefixed 50-minute ID shares the f50 times and every day-prefixed
+   75-minute ID shares the m75 times. Lab and afternoon IDs are unchanged. */
+(function(){
+  var dayPrefixes=["m","t","w","r","f"];
+  var base50={}, base75={}, k, p, i;
+  for (k in BLOCKS){
+    if (k.indexOf("f50-")===0) base50[k.slice(4)]=BLOCKS[k];
+    if (k.indexOf("m75-")===0) base75[k.slice(4)]=BLOCKS[k];
+  }
+  for (i=0;i<dayPrefixes.length;i++){
+    p=dayPrefixes[i];
+    for (k in base50) BLOCKS[p+"50-"+k]=base50[k];
+    for (k in base75) BLOCKS[p+"75-"+k]=base75[k];
+  }
+})();
 /* Hourly lift slots 6:00 AM – 5:00 PM */
 var SLOTS = [];
 for (var h = 6; h < 17; h++) SLOTS.push({start:h*60, end:(h+1)*60});
