@@ -392,12 +392,14 @@
         var ph = document.createElement("option");
         ph.value = ""; ph.textContent = "Choose your name…";
         nameSel.appendChild(ph);
-        roster.forEach(function (a, i) {
-          var opt = document.createElement("option");
-          opt.value = String(i);
-          opt.textContent = a[0] + " (" + a[1] + ")";
-          nameSel.appendChild(opt);
-        });
+        roster.map(function (a, i) { return { a: a, i: i }; })
+          .sort(function (x, y) { return x.a[0].localeCompare(y.a[0]); })
+          .forEach(function (it) {
+            var opt = document.createElement("option");
+            opt.value = String(it.i);
+            opt.textContent = it.a[0] + " (" + it.a[1] + ")";
+            nameSel.appendChild(opt);
+          });
         var other = document.createElement("option");
         other.value = "__other__";
         other.textContent = "My name isn’t listed";
