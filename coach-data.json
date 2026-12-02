@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T22:30:13.098829+00:00",
+ "generatedAt": "2026-12-02T22:38:49.087533+00:00",
  "teams": [
   {
    "id": 1,
@@ -3534,5 +3534,29 @@
    "athletes": []
   }
  ],
- "submissions": []
+ "submissions": [
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Boston Childers",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-0800"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m50-0900"
+    },
+    {
+     "day": "Mon",
+     "blockId": "m50-1025"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-02T22:31:46.903Z"
+  }
+ ]
 }
