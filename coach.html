@@ -47,6 +47,11 @@
   .topbar .sub{margin:6px 0 0;color:var(--sky);font-size:15px;font-weight:500}
   .freshness{max-width:1180px;margin:0 auto;padding:10px 20px 0;font-size:13.5px;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
   .freshness strong{color:var(--ink)}
+  .refresh-btn{margin-left:auto;display:inline-flex;align-items:center;gap:7px}
+  .refresh-btn svg{width:16px;height:16px;flex:none}
+  .refresh-btn.spinning svg{animation:spin 0.9s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion: reduce){.refresh-btn.spinning svg{animation:none}}
   .wrap{max-width:1180px;margin:0 auto;padding:14px 20px 56px}
 
   .controls{background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);padding:16px;margin-top:8px}
@@ -171,8 +176,12 @@
     <p class="sub">Connecticut College · Strength and Conditioning — submissions, headcounts, heat map &amp; roster manager</p>
   </div>
 </header>
-<div class="freshness" id="freshness" role="status">
-  <span>Loading the latest data…</span>
+<div class="freshness" role="status">
+  <span id="freshnessText">Loading the latest data…</span>
+  <button type="button" class="btn small refresh-btn" id="refreshBtn" title="Pull the newest published data right now">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+    <span id="refreshBtnLabel">Sync now</span>
+  </button>
 </div>
 
 <main class="wrap">
@@ -196,7 +205,7 @@
         <a href="https://lj-debug133.github.io/conncoll-schedule-form/coach-data.json" target="_blank" rel="noopener">Live data file this page reads</a>
         <a href="https://docs.google.com/forms/d/e/1FAIpQLSczyc0AZxRDsn5U7UCobf231HbBBYnD30TC4FeDRzUVW51Hlw/viewform" target="_blank" rel="noopener">Coach actions form (backup)</a>
       </div>
-      <p class="sync-note" style="margin-top:12px">This page reads the live data file, which the sync refreshes <strong>hourly</strong>. The buttons on this page do <strong>not</strong> save instantly — each one sends the change to the sync, which applies it <strong>within the hour</strong>. You will get a “received” confirmation for every action; the change appears here after the next sync.</p>
+      <p class="sync-note" style="margin-top:12px">This page reads the live data file, which the sync refreshes <strong>hourly</strong>. While this page is open it <strong>re-checks for new data every 15 minutes</strong> on its own — and the <strong>Sync now</strong> button at the top pulls the newest published copy immediately, no waiting. The action buttons on this page do <strong>not</strong> save instantly — each one sends the change to the sync, which applies it <strong>within about 15 minutes</strong>. You will get a “received” confirmation for every action; the change appears here after the next sync.</p>
     </div>
 
     <div class="stats" id="stats" aria-label="Team headcount summary"></div>
@@ -241,7 +250,7 @@
       <h2 id="h-subs">Submissions</h2>
       <p class="panel-sub">Every class-schedule submission for this team and semester, newest first.</p>
       <div id="subList"></div>
-      <p class="sync-note"><strong>Deleting a submission:</strong> the Delete button sends a <strong>DELETE_SUBMISSION</strong> request to the sync. It is <strong>not instant</strong> — the submission is removed <strong>within the hour</strong>, and this page updates after the next sync.</p>
+      <p class="sync-note"><strong>Deleting a submission:</strong> the Delete button sends a <strong>DELETE_SUBMISSION</strong> request to the sync. It is <strong>not instant</strong> — the submission is removed <strong>within about 15 minutes</strong>, and this page updates after the next sync.</p>
     </section>
 
     <section class="panel" aria-labelledby="h-roster">
@@ -261,7 +270,7 @@
         </div>
         <button type="submit" class="btn primary" id="addBtn">Add athlete</button>
       </form>
-      <p class="sync-note" style="margin:-4px 0 14px"><strong>Add / edit / remove:</strong> each button sends the change (<strong>ADD_ATHLETE / EDIT_ATHLETE / REMOVE_ATHLETE</strong>) to the sync. It is <strong>not saved instantly by this page</strong> — it is applied <strong>within the hour</strong> and shows here after the next sync. You can also edit the Rosters tab in the “Team Scheduling — Links &amp; Submissions Backup” workbook; both feed the same sync.</p>
+      <p class="sync-note" style="margin:-4px 0 14px"><strong>Add / edit / remove:</strong> each button sends the change (<strong>ADD_ATHLETE / EDIT_ATHLETE / REMOVE_ATHLETE</strong>) to the sync. It is <strong>not saved instantly by this page</strong> — it is applied <strong>within about 15 minutes</strong> and shows here after the next sync. You can also edit the Rosters tab in the “Team Scheduling — Links &amp; Submissions Backup” workbook; both feed the same sync.</p>
       <div id="rosterList"></div>
     </section>
   </div>
@@ -271,13 +280,13 @@
 </main>
 
 <footer>
-  Connecticut College Strength and Conditioning · Data refreshes hourly via the sync · Class times are exact; travel is 15 minutes each way between academic buildings and training.
+  Connecticut College Strength and Conditioning · Data refreshes hourly via the sync; this page re-checks every 15 minutes and on demand with Sync now · Class times are exact; travel is 15 minutes each way between academic buildings and training.
 </footer>
 
 <dialog id="confirmDlg" aria-labelledby="dlgTitle">
   <h3 id="dlgTitle">Confirm</h3>
   <p id="dlgBody"></p>
-  <p style="font-size:13.5px;color:var(--ink-soft)">This is sent to the sync and applied <strong>within the hour</strong> — it is not instant, and this page updates after the next sync.</p>
+  <p style="font-size:13.5px;color:var(--ink-soft)">This is sent to the sync and applied <strong>within about 15 minutes</strong> — it is not instant, and this page updates after the next sync.</p>
   <div class="dlg-actions">
     <button type="button" class="btn danger" id="dlgConfirm">Yes, send it</button>
     <button type="button" class="btn" id="dlgCancel">Cancel</button>
@@ -535,7 +544,7 @@ function askConfirm(title, body, onYes){
 function sendAction(fields, successMsg, btn){
   if (btn) btn.disabled=true;
   postAction(fields).then(function(){
-    showBanner(successMsg+" — received, will be applied within the hour. This page updates after the next sync.", true);
+    showBanner(successMsg+" — received, will be applied within about 15 minutes. This page updates after the next sync.", true);
   }).catch(function(){
     showBanner("Could not send that just now — check your connection and try again. Nothing was changed.", false);
   }).then(function(){ if (btn) btn.disabled=false; });
@@ -687,7 +696,7 @@ function renderLists(team, an){
 function renderSubmissions(team, an){
   var el=$("subList");
   if (!an.subs.length){
-    el.innerHTML='<div class="empty">No submissions yet for '+esc(team.name)+' — '+esc(state.semester)+'. They will appear here as athletes submit on the student schedule form (data refreshes hourly).</div>';
+    el.innerHTML='<div class="empty">No submissions yet for '+esc(team.name)+' — '+esc(state.semester)+'. They will appear here as athletes submit on the student schedule form — tap Sync now at the top to check for the newest published data.</div>';
     return;
   }
   el.innerHTML=an.subs.map(function(s, idx){
@@ -696,7 +705,7 @@ function renderSubmissions(team, an){
       '<div class="blocks">'+blockSummary(s)+'</div>'+
       (s.notes?'<div class="notes">“'+esc(s.notes)+'”</div>':"")+
       '<div class="row-actions"><button type="button" class="btn danger small" data-del="'+idx+'">Delete submission</button>'+
-      '<span class="hint">Sends DELETE_SUBMISSION to the sync — removed within the hour, not instantly.</span></div></article>';
+      '<span class="hint">Sends DELETE_SUBMISSION to the sync — removed within about 15 minutes, not instantly.</span></div></article>';
   }).join("");
   var btns=el.querySelectorAll("[data-del]");
   for (var i=0;i<btns.length;i++){
@@ -740,7 +749,7 @@ function renderRoster(team, an){
         '<select aria-label="New class year">'+yearOpts+'</select>'+
         '<button type="button" class="btn primary small" data-save="1">Send edit</button>'+
         '<button type="button" class="btn small" data-cancel="1">Cancel</button>'+
-        '<span class="hint" style="font-size:12.5px;color:var(--ink-soft)">Sends EDIT_ATHLETE to the sync — applied within the hour.</span>';
+        '<span class="hint" style="font-size:12.5px;color:var(--ink-soft)">Sends EDIT_ATHLETE to the sync — applied within about 15 minutes.</span>';
       row.querySelector("[data-cancel]").addEventListener("click", function(){ renderRoster(team, an); });
       row.querySelector("[data-save]").addEventListener("click", function(){
         var newName=row.querySelector("input").value.trim();
@@ -752,6 +761,63 @@ function renderRoster(team, an){
           "Edit for "+athlete.name+" sent", saveBtn);
       });
     });
+  });
+}
+
+/* ============ Data loading & refresh ============ */
+var lastLoadAt = 0;
+var loadInFlight = false;
+function fmtClock(d){
+  return new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit",second:"2-digit"}).format(d);
+}
+function updateFreshness(){
+  var gen=DATA && DATA.generatedAt?fmtDateTime(DATA.generatedAt):"unknown";
+  $("freshnessText").innerHTML='<span>Data updated <strong>'+esc(gen)+'</strong></span>'+
+    (lastLoadAt?' <span>· Last checked <strong>'+esc(fmtClock(new Date(lastLoadAt)))+' ET</strong></span>':"")+
+    ' <span>· Source: live coach data file (sync publishes hourly; this page re-checks every 15 min)</span>'+
+    ' <span>· Showing <strong>'+esc(state.semester)+'</strong> — use the semester switch to change</span>';
+}
+function loadData(manual){
+  if (loadInFlight) return;
+  loadInFlight = true;
+  var btn=$("refreshBtn"), label=$("refreshBtnLabel");
+  if (manual && btn){ btn.disabled=true; btn.classList.add("spinning"); if (label) label.textContent="Syncing…"; }
+  /* cache-busting query so Sync now always gets the newest published file, never a cached copy */
+  fetch(DATA_URL+"?t="+Date.now(), {cache:"no-store"}).then(function(r){
+    if (!r.ok) throw new Error("HTTP "+r.status);
+    return r.json();
+  }).then(function(json){
+    var prevTeam = DATA ? state.teamId : null;
+    DATA=json;
+    var teams=(DATA.teams||[]).slice().sort(function(a,b){ return a.name<b.name?-1:1; });
+    if (!teams.length) throw new Error("empty");
+    DATA.teams.forEach(function(t){ (t.athletes||[]).sort(byFirstName); });
+    var sel=$("teamSelect");
+    sel.innerHTML=teams.map(function(t){
+      return '<option value="'+esc(t.id)+'">'+esc(t.name)+' ('+(t.athletes||[]).length+')</option>';
+    }).join("");
+    var keep = prevTeam && teams.some(function(t){ return String(t.id)===String(prevTeam); });
+    state.teamId = keep ? String(prevTeam) : String(teams[0].id);
+    sel.value=state.teamId;
+    lastLoadAt = Date.now();
+    $("loading").hidden=true;
+    $("fatal").hidden=true;
+    $("app").hidden=false;
+    updateFreshness();
+    render();
+    if (manual) showBanner("Synced — you're looking at the newest published data (updated "+(DATA.generatedAt?fmtDateTime(DATA.generatedAt):"unknown")+"). New form submissions and any pending actions appear after the next hourly sync publishes them.", true);
+  }).catch(function(){
+    if (!DATA){
+      $("loading").hidden=true;
+      var f=$("fatal"); f.hidden=false;
+      f.innerHTML="Couldn't load the live data file just now. Check your connection and reload this page. If the student form is also down, use the Coach Actions form link after reloading. No changes were made.";
+      $("freshnessText").innerHTML="<span>Data file could not be loaded.</span>";
+    } else if (manual) {
+      showBanner("Couldn't reach the data file just now — you're still looking at the last copy this page loaded. Check your connection and tap Sync now again.", false);
+    }
+  }).then(function(){
+    loadInFlight = false;
+    if (btn){ btn.disabled=false; btn.classList.remove("spinning"); if (label) label.textContent="Sync now"; }
   });
 }
 
@@ -778,33 +844,15 @@ function init(){
       "Add request for "+name+" ("+year+") to "+team.name+" sent", $("addBtn"));
     $("addName").value="";
   });
+  $("refreshBtn").addEventListener("click", function(){ loadData(true); });
 
-  fetch(DATA_URL, {cache:"no-store"}).then(function(r){
-    if (!r.ok) throw new Error("HTTP "+r.status);
-    return r.json();
-  }).then(function(json){
-    DATA=json;
-    var teams=(DATA.teams||[]).slice().sort(function(a,b){ return a.name<b.name?-1:1; });
-    if (!teams.length) throw new Error("empty");
-    /* keep athletes sorted A-Z by first name everywhere */
-    DATA.teams.forEach(function(t){ (t.athletes||[]).sort(byFirstName); });
-    var sel=$("teamSelect");
-    sel.innerHTML=teams.map(function(t){
-      return '<option value="'+esc(t.id)+'">'+esc(t.name)+' ('+(t.athletes||[]).length+')</option>';
-    }).join("");
-    state.teamId=String(teams[0].id);
-    sel.value=state.teamId;
-    var gen=DATA.generatedAt?fmtDateTime(DATA.generatedAt):"unknown";
-    $("freshness").innerHTML='<span>Data updated <strong>'+esc(gen)+'</strong></span><span>Source: live coach data file · refreshes hourly</span><span>Showing <strong>'+esc(state.semester)+'</strong> — use the semester switch to change</span>';
-    $("loading").hidden=true;
-    $("app").hidden=false;
-    setSemester(state.semester, true);
-    render();
-  }).catch(function(){
-    $("loading").hidden=true;
-    var f=$("fatal"); f.hidden=false;
-    f.innerHTML="Couldn't load the live data file just now. Check your connection and reload this page. If the student form is also down, use the Coach Actions form link after reloading. No changes were made.";
-    $("freshness").innerHTML="<span>Data file could not be loaded.</span>";
+  setSemester(state.semester, true);
+  loadData(false);
+  /* Re-check for newly published data every 15 minutes while the page is open */
+  setInterval(function(){ if (!document.hidden) loadData(false); }, 15*60*1000);
+  /* …and catch up immediately when returning to a tab left open a while */
+  document.addEventListener("visibilitychange", function(){
+    if (!document.hidden && lastLoadAt && Date.now()-lastLoadAt >= 15*60*1000) loadData(false);
   });
 }
 function setSemester(sem, skipRender){
@@ -812,6 +860,7 @@ function setSemester(sem, skipRender){
   $("semFall").setAttribute("aria-pressed", sem==="Fall 2026"?"true":"false");
   $("semSpring").setAttribute("aria-pressed", sem==="Spring 2027"?"true":"false");
   state.selectedCell=null;
+  if (DATA) updateFreshness();
   if (!skipRender && DATA) render();
 }
 document.addEventListener("DOMContentLoaded", init);
