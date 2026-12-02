@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T22:16:14.325953Z",
+ "generatedAt": "2026-12-02T22:30:13.098829+00:00",
  "teams": [
   {
    "id": 1,
@@ -985,7 +985,7 @@
   },
   {
    "id": 8,
-   "name": "Sailing",
+   "name": "M/W Sailing",
    "athletes": [
     {
      "id": 194,
@@ -1513,7 +1513,7 @@
   },
   {
    "id": 11,
-   "name": "Tennis",
+   "name": "M/W Tennis",
    "athletes": [
     {
      "id": 303,
@@ -2355,7 +2355,7 @@
   },
   {
    "id": 19,
-   "name": "Squash",
+   "name": "M/W Squash",
    "athletes": [
     {
      "id": 467,
@@ -3534,189 +3534,5 @@
    "athletes": []
   }
  ],
- "submissions": [
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteName": "Connor Smith",
-   "classYear": "So.",
-   "blocks": [
-    {
-     "day": "Thu",
-     "blockId": "m75-1315"
-    }
-   ],
-   "notes": "FAKE HEATMAP TEST",
-   "createdAt": "2026-12-02T22:12:51.625Z"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteName": "Devin Kellan",
-   "classYear": "Fy.",
-   "blocks": [
-    {
-     "day": "Fri",
-     "blockId": "m50-1150"
-    }
-   ],
-   "notes": "FAKE HEATMAP TEST",
-   "createdAt": "2026-12-02T22:12:51.603Z"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteName": "Cole Turner",
-   "classYear": "Fy.",
-   "blocks": [
-    {
-     "day": "Tue",
-     "blockId": "m50-1025"
-    }
-   ],
-   "notes": "FAKE HEATMAP TEST",
-   "createdAt": "2026-12-02T22:12:51.572Z"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteName": "Charlie Riegel",
-   "classYear": "Jr.",
-   "blocks": [
-    {
-     "day": "Wed",
-     "blockId": "m50-1445"
-    }
-   ],
-   "notes": "FAKE HEATMAP TEST",
-   "createdAt": "2026-12-02T22:12:51.538Z"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteName": "Chase Corcoran",
-   "classYear": "So.",
-   "blocks": [
-    {
-     "day": "Fri",
-     "blockId": "m75-0900"
-    }
-   ],
-   "notes": "FAKE HEATMAP TEST",
-   "createdAt": "2026-12-02T22:12:51.506Z"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteName": "Connor Taylor",
-   "classYear": "Fy.",
-   "blocks": [
-    {
-     "day": "Mon",
-     "blockId": "aft-1615-50"
-    }
-   ],
-   "notes": "FAKE HEATMAP TEST",
-   "createdAt": "2026-12-02T22:11:55.527Z"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteName": "Daniel Woodward",
-   "classYear": "So.",
-   "blocks": [
-    {
-     "day": "Tue",
-     "blockId": "lab-0900"
-    }
-   ],
-   "notes": "FAKE HEATMAP TEST",
-   "createdAt": "2026-12-02T22:11:55.492Z"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteName": "Callum Eager",
-   "classYear": "Fy.",
-   "blocks": [
-    {
-     "day": "Mon",
-     "blockId": "lab-1315"
-    }
-   ],
-   "notes": "FAKE HEATMAP TEST",
-   "createdAt": "2026-12-02T22:11:47.152Z"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteName": "Axel Nilsen",
-   "classYear": "So.",
-   "blocks": [
-    {
-     "day": "Mon",
-     "blockId": "m50-0800"
-    }
-   ],
-   "notes": "FAKE HEATMAP TEST",
-   "createdAt": "2026-12-02T22:11:47.124Z"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteName": "Boston Childers",
-   "classYear": "Fy.",
-   "blocks": [
-    {
-     "day": "Mon",
-     "blockId": "m75-1150"
-    }
-   ],
-   "notes": "FAKE HEATMAP TEST",
-   "createdAt": "2026-12-02T22:11:47.094Z"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteName": "Andrew Lowenhar",
-   "classYear": "So.",
-   "blocks": [],
-   "notes": "FAKE HEATMAP TEST",
-   "createdAt": "2026-12-02T22:11:47.037Z"
-  },
-  {
-   "semester": "Spring 2027",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteName": "Boston Childers",
-   "classYear": "Fy.",
-   "blocks": [
-    {
-     "day": "Mon",
-     "blockId": "m50-0800"
-    },
-    {
-     "day": "Mon",
-     "blockId": "m50-0900"
-    },
-    {
-     "day": "Mon",
-     "blockId": "m50-1025"
-    }
-   ],
-   "notes": "",
-   "createdAt": "2026-12-02T19:46:42.716Z"
-  }
- ]
+ "submissions": []
 }
