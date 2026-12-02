@@ -205,7 +205,7 @@
         <a href="https://lj-debug133.github.io/conncoll-schedule-form/coach-data.json" target="_blank" rel="noopener">Live data file this page reads</a>
         <a href="https://docs.google.com/forms/d/e/1FAIpQLSczyc0AZxRDsn5U7UCobf231HbBBYnD30TC4FeDRzUVW51Hlw/viewform" target="_blank" rel="noopener">Coach actions form (backup)</a>
       </div>
-      <p class="sync-note" style="margin-top:12px">This page reads the live data file, which the sync refreshes <strong>every 15 minutes</strong>. While this page is open it <strong>re-checks for new data every 15 minutes</strong> on its own. The <strong>Sync now</strong> button at the top does more than refresh the view: it <strong>requests a real sync run</strong> — a watcher picks the request up within about a minute — pulls the newest published copy right away, and <strong>re-checks again about 3 minutes later</strong>, when new submissions and pending changes should be in. The action buttons on this page do <strong>not</strong> save instantly — each one sends the change to the sync, which applies it <strong>within about 15 minutes</strong>. You will get a “received” confirmation for every action; the change appears here after the next sync.</p>
+      <p class="sync-note" style="margin-top:12px">This page reads the live data file, which the sync refreshes <strong>every 15 minutes</strong>. While this page is open it <strong>re-checks for new data every 15 minutes</strong> on its own. The <strong>Sync now</strong> button at the top does more than refresh the view: it <strong>requests a real sync run</strong> — a watcher picks the request up within about a minute — pulls the newest published copy right away, and <strong>re-checks again after about 30 seconds, after about 90 seconds, and again about 3 minutes later</strong>, when new submissions and pending changes should be in. When you delete a submission or change the roster, <strong>the change shows on this page right away</strong> and the app data and Sheet backup catch up <strong>within a few minutes</strong>.</p>
     </div>
 
     <div class="stats" id="stats" aria-label="Team headcount summary"></div>
@@ -250,7 +250,7 @@
       <h2 id="h-subs">Submissions</h2>
       <p class="panel-sub">Every class-schedule submission for this team and semester, newest first.</p>
       <div id="subList"></div>
-      <p class="sync-note"><strong>Deleting a submission:</strong> the Delete button sends a <strong>DELETE_SUBMISSION</strong> request to the sync. It is <strong>not instant</strong> — the submission is removed <strong>within about 15 minutes</strong>, and this page updates after the next sync.</p>
+      <p class="sync-note"><strong>Deleting a submission:</strong> the Delete button sends a <strong>DELETE_SUBMISSION</strong> request to the sync. The submission is <strong>removed on this page right away</strong> and the app data and Sheet backup catch up <strong>within a few minutes</strong>.</p>
     </section>
 
     <section class="panel" aria-labelledby="h-roster">
@@ -270,7 +270,7 @@
         </div>
         <button type="submit" class="btn primary" id="addBtn">Add athlete</button>
       </form>
-      <p class="sync-note" style="margin:-4px 0 14px"><strong>Add / edit / remove:</strong> each button sends the change (<strong>ADD_ATHLETE / EDIT_ATHLETE / REMOVE_ATHLETE</strong>) to the sync. It is <strong>not saved instantly by this page</strong> — it is applied <strong>within about 15 minutes</strong> and shows here after the next sync. You can also edit the Rosters tab in the “Team Scheduling — Links &amp; Submissions Backup” workbook; both feed the same sync.</p>
+      <p class="sync-note" style="margin:-4px 0 14px"><strong>Add / edit / remove:</strong> each button sends the change (<strong>ADD_ATHLETE / EDIT_ATHLETE / REMOVE_ATHLETE</strong>) to the sync. The change <strong>shows on this page right away</strong> and the app data and Sheet backup catch up <strong>within a few minutes</strong>. You can also edit the Rosters tab in the “Team Scheduling — Links &amp; Submissions Backup” workbook; both feed the same sync.</p>
       <div id="rosterList"></div>
     </section>
   </div>
@@ -280,13 +280,13 @@
 </main>
 
 <footer>
-  Connecticut College Strength and Conditioning · Data refreshes every 15 minutes via the sync; this page re-checks every 15 minutes, and Sync now requests a real sync run with an automatic re-check about 3 minutes later · Class times are exact; travel is 15 minutes each way between academic buildings and training.
+  Connecticut College Strength and Conditioning · Changes you make show on this page right away and the app data and Sheet backup catch up within a few minutes; data refreshes every 15 minutes via the sync, this page re-checks every 15 minutes, and Sync now requests a real sync run with automatic re-checks after about 30 seconds, about 90 seconds, and about 3 minutes · Class times are exact; travel is 15 minutes each way between academic buildings and training.
 </footer>
 
 <dialog id="confirmDlg" aria-labelledby="dlgTitle">
   <h3 id="dlgTitle">Confirm</h3>
   <p id="dlgBody"></p>
-  <p style="font-size:13.5px;color:var(--ink-soft)">This is sent to the sync and applied <strong>within about 15 minutes</strong> — it is not instant, and this page updates after the next sync.</p>
+  <p style="font-size:13.5px;color:var(--ink-soft)">This change shows on this page right away and is sent to the sync — the app data and Sheet backup catch up within a few minutes.</p>
   <div class="dlg-actions">
     <button type="button" class="btn danger" id="dlgConfirm">Yes, send it</button>
     <button type="button" class="btn" id="dlgCancel">Cancel</button>
@@ -362,6 +362,158 @@ var YEARS = ["Fy.","So.","Jr.","Sr."];
 /* ============ State ============ */
 var DATA = null;
 var state = { teamId:null, semester:"Spring 2027", selectedCell:null };
+
+/* ============ Pending actions (localStorage) ============ */
+/* Each action Lea takes is stored here so it survives a refresh until the
+   published data catches up. Shape per action:
+   DELETE_SUBMISSION: {type, semester, team, teamId, athleteName, createdAt}
+   ADD_ATHLETE:       {type, team, teamId, athleteName, newClassYear}
+   EDIT_ATHLETE:      {type, team, teamId, athleteName, newName, newClassYear}
+   REMOVE_ATHLETE:    {type, team, teamId, athleteName} */
+var PENDING_KEY = "coachPendingActions.v1";
+function loadPendingActions(){
+  try{
+    var raw=localStorage.getItem(PENDING_KEY);
+    if(!raw) return [];
+    var parsed=JSON.parse(raw);
+    return Array.isArray(parsed)?parsed:[];
+  }catch(e){ return []; }
+}
+function savePendingActions(list){
+  try{ localStorage.setItem(PENDING_KEY, JSON.stringify(list)); }catch(e){}
+}
+function queuePendingAction(p){
+  if(!p) return;
+  var list=loadPendingActions();
+  list.push(p);
+  savePendingActions(list);
+}
+function removePendingAction(target){
+  if(!target) return;
+  var sig=JSON.stringify(target);
+  var list=loadPendingActions().filter(function(p){ return JSON.stringify(p)!==sig; });
+  savePendingActions(list);
+}
+function pendingType(p){ return p.type||p.action||""; }
+function teamForPending(p){
+  if(!DATA||!DATA.teams) return null;
+  if(p.teamId!=null && p.teamId!==""){
+    var byId=DATA.teams.filter(function(t){ return String(t.id)===String(p.teamId); })[0];
+    if(byId) return byId;
+  }
+  if(p.team){
+    var byName=DATA.teams.filter(function(t){ return t.name===p.team; })[0];
+    if(byName) return byName;
+  }
+  return null;
+}
+function submissionMatchesPending(s, p, team){
+  if(!s) return false;
+  if(p.semester && s.semester!==p.semester) return false;
+  if(normName(s.athleteName)!==normName(p.athleteName)) return false;
+  if(String(s.createdAt||"")!==String(p.createdAt||"")) return false;
+  if(team && String(s.teamId)!==String(team.id)) return false;
+  if(!team && p.teamId!=null && p.teamId!=="" && String(s.teamId)!==String(p.teamId)) return false;
+  return true;
+}
+function isPendingReflected(p){
+  if(!DATA) return false;
+  var type=pendingType(p);
+  var team=teamForPending(p);
+  if(type==="DELETE_SUBMISSION"){
+    var exists=(DATA.submissions||[]).some(function(s){ return submissionMatchesPending(s,p,team); });
+    return !exists;
+  }
+  if(type==="ADD_ATHLETE"){
+    if(!team) return false;
+    return (team.athletes||[]).some(function(a){ return normName(a.name)===normName(p.athleteName) && (!p.newClassYear || a.classYear===p.newClassYear); });
+  }
+  if(type==="REMOVE_ATHLETE"){
+    if(!team) return true;
+    return !(team.athletes||[]).some(function(a){ return normName(a.name)===normName(p.athleteName); });
+  }
+  if(type==="EDIT_ATHLETE"){
+    if(!team) return false;
+    var newName=p.newName||p.athleteName;
+    var hasNew=(team.athletes||[]).some(function(a){ return normName(a.name)===normName(newName) && (!p.newClassYear || a.classYear===p.newClassYear); });
+    if(normName(newName)===normName(p.athleteName)) return hasNew;
+    var hasOld=(team.athletes||[]).some(function(a){ return normName(a.name)===normName(p.athleteName); });
+    return hasNew && !hasOld;
+  }
+  return false;
+}
+function applyPendingLocally(p){
+  if(!DATA||!p) return;
+  var type=pendingType(p);
+  var team=teamForPending(p);
+  if(type==="DELETE_SUBMISSION"){
+    if(!DATA.submissions) return;
+    DATA.submissions=DATA.submissions.filter(function(s){ return !submissionMatchesPending(s,p,team); });
+    return;
+  }
+  if(!team) return;
+  if(!team.athletes) team.athletes=[];
+  if(type==="ADD_ATHLETE"){
+    var exists=team.athletes.some(function(a){ return normName(a.name)===normName(p.athleteName); });
+    if(!exists){
+      team.athletes.push({name:p.athleteName, classYear:p.newClassYear||""});
+    } else if(p.newClassYear){
+      team.athletes.forEach(function(a){ if(normName(a.name)===normName(p.athleteName)) a.classYear=p.newClassYear; });
+    }
+    team.athletes.sort(byFirstName);
+    return;
+  }
+  if(type==="REMOVE_ATHLETE"){
+    team.athletes=team.athletes.filter(function(a){ return normName(a.name)!==normName(p.athleteName); });
+    return;
+  }
+  if(type==="EDIT_ATHLETE"){
+    var found=false;
+    team.athletes.forEach(function(a){
+      if(normName(a.name)===normName(p.athleteName)){
+        a.name=p.newName||a.name;
+        if(p.newClassYear) a.classYear=p.newClassYear;
+        found=true;
+      }
+    });
+    if(!found && p.newName){
+      var hasNew=team.athletes.some(function(a){ return normName(a.name)===normName(p.newName); });
+      if(!hasNew) team.athletes.push({name:p.newName, classYear:p.newClassYear||""});
+    }
+    team.athletes.sort(byFirstName);
+    return;
+  }
+}
+function reconcilePendingActions(){
+  var list=loadPendingActions();
+  if(!list.length) return;
+  /* Judge "already reflected" against the freshly fetched data BEFORE any
+     local re-application, so one pending action cannot make another look done. */
+  var reflected=list.map(function(p){ return isPendingReflected(p); });
+  var remaining=[];
+  list.forEach(function(p,i){ if(!reflected[i]) remaining.push(p); });
+  remaining.forEach(function(p){ applyPendingLocally(p); });
+  savePendingActions(remaining);
+}
+function applyAndQueuePending(p){
+  if(!p) return;
+  queuePendingAction(p);
+  applyPendingLocally(p);
+  /* Keep the team dropdown counts in step with the roster change */
+  try{
+    var sel=$("teamSelect");
+    if(sel && DATA){
+      var currentVal=sel.value;
+      for(var i=0;i<sel.options.length;i++){
+        var opt=sel.options[i];
+        var t=DATA.teams.filter(function(x){ return String(x.id)===String(opt.value); })[0];
+        if(t) opt.textContent=t.name+" ("+(t.athletes||[]).length+")";
+      }
+      sel.value=currentVal;
+    }
+  }catch(e){}
+  if(DATA) render();
+}
 
 /* ============ Helpers ============ */
 function $(id){ return document.getElementById(id); }
@@ -557,11 +709,18 @@ function askConfirm(title, body, onYes){
   var d=$("confirmDlg");
   if (typeof d.showModal==="function") d.showModal(); else d.setAttribute("open","");
 }
-function sendAction(fields, successMsg, btn){
+function sendAction(fields, successMsg, btn, pending){
   if (btn) btn.disabled=true;
+  /* Instant local application: queue + apply to in-memory data and re-render
+     right away, in addition to posting the action to the form below. */
+  if (pending) applyAndQueuePending(pending);
   postAction(fields).then(function(){
-    showBanner(successMsg+" — received, will be applied within about 15 minutes. This page updates after the next sync.", true);
+    showBanner(successMsg+" — applied on this page now. The app data and Sheet backup catch up within a few minutes.", true);
   }).catch(function(){
+    if (pending){
+      removePendingAction(pending);
+      loadData(false);
+    }
     showBanner("Could not send that just now — check your connection and try again. Nothing was changed.", false);
   }).then(function(){ if (btn) btn.disabled=false; });
 }
@@ -721,7 +880,7 @@ function renderSubmissions(team, an){
       '<div class="blocks">'+blockSummary(s)+'</div>'+
       (s.notes?'<div class="notes">“'+esc(s.notes)+'”</div>':"")+
       '<div class="row-actions"><button type="button" class="btn danger small" data-del="'+idx+'">Delete submission</button>'+
-      '<span class="hint">Sends DELETE_SUBMISSION to the sync — removed within about 15 minutes, not instantly.</span></div></article>';
+      '<span class="hint">Sends DELETE_SUBMISSION to the sync — removed on this page right away; the app data and Sheet backup catch up within a few minutes.</span></div></article>';
   }).join("");
   var btns=el.querySelectorAll("[data-del]");
   for (var i=0;i<btns.length;i++){
@@ -730,7 +889,7 @@ function renderSubmissions(team, an){
       var btn=this;
       askConfirm("Delete this submission?",
         "Delete "+s.athleteName+"’s "+s.semester+" submission for "+team.name+" (submitted "+(s.createdAt?fmtSubmitted(s.createdAt):"—")+"). The athlete would count as missing again until they resubmit.",
-        function(){ sendAction({action:"DELETE_SUBMISSION", semester:s.semester, team:team.name, athleteName:s.athleteName, submissionTimestamp:s.createdAt||"", notes:"Deleted from Coach Web page"}, "Delete request for "+s.athleteName+"’s submission sent", btn); });
+        function(){ sendAction({action:"DELETE_SUBMISSION", semester:s.semester, team:team.name, athleteName:s.athleteName, submissionTimestamp:s.createdAt||"", notes:"Deleted from Coach Web page"}, "Delete request for "+s.athleteName+"’s submission sent", btn, {type:"DELETE_SUBMISSION", action:"DELETE_SUBMISSION", semester:s.semester, team:team.name, teamId:team.id, athleteName:s.athleteName, createdAt:s.createdAt||""}); });
     });
   }
 }
@@ -751,7 +910,7 @@ function renderRoster(team, an){
       var name=btn.getAttribute("data-remove");
       askConfirm("Remove athlete from roster?",
         "Remove "+name+" from the "+team.name+" roster. Their past submissions stay on file; they will no longer count in roster size, required counts, or missing lists.",
-        function(){ sendAction({action:"REMOVE_ATHLETE", semester:state.semester, team:team.name, athleteName:name, notes:"Removed from Coach Web roster manager"}, "Remove request for "+name+" sent", btn); });
+        function(){ sendAction({action:"REMOVE_ATHLETE", semester:state.semester, team:team.name, athleteName:name, notes:"Removed from Coach Web roster manager"}, "Remove request for "+name+" sent", btn, {type:"REMOVE_ATHLETE", action:"REMOVE_ATHLETE", semester:state.semester, team:team.name, teamId:team.id, athleteName:name}); });
     });
   });
   el.querySelectorAll("[data-edit]").forEach(function(btn){
@@ -765,7 +924,7 @@ function renderRoster(team, an){
         '<select aria-label="New class year">'+yearOpts+'</select>'+
         '<button type="button" class="btn primary small" data-save="1">Send edit</button>'+
         '<button type="button" class="btn small" data-cancel="1">Cancel</button>'+
-        '<span class="hint" style="font-size:12.5px;color:var(--ink-soft)">Sends EDIT_ATHLETE to the sync — applied within about 15 minutes.</span>';
+        '<span class="hint" style="font-size:12.5px;color:var(--ink-soft)">Sends EDIT_ATHLETE to the sync — shows on this page right away; the app data and Sheet backup catch up within a few minutes.</span>';
       row.querySelector("[data-cancel]").addEventListener("click", function(){ renderRoster(team, an); });
       row.querySelector("[data-save]").addEventListener("click", function(){
         var newName=row.querySelector("input").value.trim();
@@ -774,7 +933,7 @@ function renderRoster(team, an){
         if (newName===athlete.name && newYear===athlete.classYear){ showBanner("Nothing changed — the name and class year are the same as they are now.", false); return; }
         var saveBtn=this;
         sendAction({action:"EDIT_ATHLETE", semester:state.semester, team:team.name, athleteName:athlete.name, newName:newName, newClassYear:newYear, notes:"Edited from Coach Web roster manager"},
-          "Edit for "+athlete.name+" sent", saveBtn);
+          "Edit for "+athlete.name+" sent", saveBtn, {type:"EDIT_ATHLETE", action:"EDIT_ATHLETE", semester:state.semester, team:team.name, teamId:team.id, athleteName:athlete.name, newName:newName, newClassYear:newYear});
       });
     });
   });
@@ -804,10 +963,18 @@ function loadData(manual){
     return r.json();
   }).then(function(json){
     var prevTeam = DATA ? state.teamId : null;
+    var prevSemester = state.semester;
+    var prevCell = state.selectedCell;
     DATA=json;
     var teams=(DATA.teams||[]).slice().sort(function(a,b){ return a.name<b.name?-1:1; });
     if (!teams.length) throw new Error("empty");
     DATA.teams.forEach(function(t){ (t.athletes||[]).sort(byFirstName); });
+    /* Re-apply pending actions whose effect is not yet in the fetched data,
+       and drop any the fetched data already reflects. Preserves the selected
+       team, semester, and any open heat-map cell (restored below). */
+    reconcilePendingActions();
+    state.semester = prevSemester;
+    state.selectedCell = prevCell;
     var sel=$("teamSelect");
     sel.innerHTML=teams.map(function(t){
       return '<option value="'+esc(t.id)+'">'+esc(t.name)+' ('+(t.athletes||[]).length+')</option>';
@@ -821,7 +988,7 @@ function loadData(manual){
     $("app").hidden=false;
     updateFreshness();
     render();
-    if (manual) showBanner("Refreshed — you're looking at the newest published data (updated "+(DATA.generatedAt?fmtDateTime(DATA.generatedAt):"unknown")+"). New form submissions and any pending actions appear after the next sync publishes them (every 15 minutes, or about 2–3 minutes after a Sync now request).", true);
+    if (manual) showBanner("Refreshed — you're looking at the newest published data (updated "+(DATA.generatedAt?fmtDateTime(DATA.generatedAt):"unknown")+"). Changes you make show on this page right away and the app data and Sheet backup catch up within a few minutes. New form submissions appear after the next sync publishes them (every 15 minutes, or about 2–3 minutes after a Sync now request).", true);
   }).catch(function(){
     if (!DATA){
       $("loading").hidden=true;
@@ -837,9 +1004,10 @@ function loadData(manual){
   });
 }
 
-/* ============ Sync now: request a real sync, refresh, re-check in ~3 min ============ */
+/* ============ Sync now: request a real sync, refresh, re-check at ~30s, ~90s and ~3 min ============ */
 var syncInFlight = false;
 var syncRecheckTimer = null;
+var syncRecheckTimers = [];
 function requestSync(){
   if (syncInFlight) return;
   syncInFlight = true;
@@ -849,7 +1017,7 @@ function requestSync(){
      only the Action field is set, everything else stays blank. A watcher picks
      the request up within about a minute and runs the real sync. */
   postAction({action:"SYNC_NOW"}).then(function(){
-    showBanner("Sync requested — a watcher picks it up within about a minute and runs the real sync. New submissions and pending changes land in about 2–3 minutes; this page re-checks on its own then.", true);
+    showBanner("Sync requested — a watcher picks it up within about a minute and runs the real sync. This page re-checks after about 30 seconds, after about 90 seconds, and again about 3 minutes later. Changes you make show on this page right away and the app data and Sheet backup catch up within a few minutes.", true);
   }).catch(function(){
     showBanner("Couldn't send the sync request just now — check your connection and try Sync now again. Showing the newest published data in the meantime.", false);
   }).then(function(){
@@ -857,14 +1025,21 @@ function requestSync(){
     /* Re-fetch the data file right away, exactly as the button did before.
        (loadData's completion also restores the button's label and spin state.) */
     loadData(false);
-    /* One extra timed re-check ~3 minutes later, when the requested sync's new
-       data should be published. loadData keeps the selected team and semester,
-       and render() keeps any open heat-map cell. */
+    /* Timed re-checks sooner than before — after about 30 seconds and again
+       after about 90 seconds — keeping the existing later re-check about
+       3 minutes later, when the requested sync's new data should be published.
+       loadData preserves the selected team, semester, and any open heat-map
+       cell, and re-applies any pending actions not yet in the fetched data. */
     if (syncRecheckTimer) clearTimeout(syncRecheckTimer);
-    syncRecheckTimer = setTimeout(function(){
-      syncRecheckTimer = null;
-      loadData(false);
-    }, 3*60*1000);
+    syncRecheckTimers.forEach(function(t){ clearTimeout(t); });
+    syncRecheckTimers = [];
+    [30*1000, 90*1000, 3*60*1000].forEach(function(delay){
+      var timer = setTimeout(function(){
+        loadData(false);
+      }, delay);
+      syncRecheckTimers.push(timer);
+      if (delay===3*60*1000) syncRecheckTimer = timer;
+    });
   });
 }
 
@@ -888,7 +1063,7 @@ function init(){
     var dupe=analyze(team).roster.some(function(a){ return normName(a.name)===normName(name); });
     if (dupe){ showBanner(name+" is already on the "+team.name+" roster — use Edit on their row below if you need to fix the spelling or year.", false); return; }
     sendAction({action:"ADD_ATHLETE", semester:state.semester, team:team.name, athleteName:name, newClassYear:year, notes:"Added from Coach Web roster manager"},
-      "Add request for "+name+" ("+year+") to "+team.name+" sent", $("addBtn"));
+      "Add request for "+name+" ("+year+") to "+team.name+" sent", $("addBtn"), {type:"ADD_ATHLETE", action:"ADD_ATHLETE", semester:state.semester, team:team.name, teamId:team.id, athleteName:name, newClassYear:year});
     $("addName").value="";
   });
   $("refreshBtn").addEventListener("click", requestSync);
