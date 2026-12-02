@@ -178,7 +178,7 @@
 </header>
 <div class="freshness" role="status">
   <span id="freshnessText">Loading the latest data…</span>
-  <button type="button" class="btn small refresh-btn" id="refreshBtn" title="Pull the newest published data right now">
+  <button type="button" class="btn small refresh-btn" id="refreshBtn" title="Request a real sync run, then pull the newest published data">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
     <span id="refreshBtnLabel">Sync now</span>
   </button>
@@ -205,7 +205,7 @@
         <a href="https://lj-debug133.github.io/conncoll-schedule-form/coach-data.json" target="_blank" rel="noopener">Live data file this page reads</a>
         <a href="https://docs.google.com/forms/d/e/1FAIpQLSczyc0AZxRDsn5U7UCobf231HbBBYnD30TC4FeDRzUVW51Hlw/viewform" target="_blank" rel="noopener">Coach actions form (backup)</a>
       </div>
-      <p class="sync-note" style="margin-top:12px">This page reads the live data file, which the sync refreshes <strong>hourly</strong>. While this page is open it <strong>re-checks for new data every 15 minutes</strong> on its own — and the <strong>Sync now</strong> button at the top pulls the newest published copy immediately, no waiting. The action buttons on this page do <strong>not</strong> save instantly — each one sends the change to the sync, which applies it <strong>within about 15 minutes</strong>. You will get a “received” confirmation for every action; the change appears here after the next sync.</p>
+      <p class="sync-note" style="margin-top:12px">This page reads the live data file, which the sync refreshes <strong>every 15 minutes</strong>. While this page is open it <strong>re-checks for new data every 15 minutes</strong> on its own. The <strong>Sync now</strong> button at the top does more than refresh the view: it <strong>requests a real sync run</strong> — a watcher picks the request up within about a minute — pulls the newest published copy right away, and <strong>re-checks again about 3 minutes later</strong>, when new submissions and pending changes should be in. The action buttons on this page do <strong>not</strong> save instantly — each one sends the change to the sync, which applies it <strong>within about 15 minutes</strong>. You will get a “received” confirmation for every action; the change appears here after the next sync.</p>
     </div>
 
     <div class="stats" id="stats" aria-label="Team headcount summary"></div>
@@ -280,7 +280,7 @@
 </main>
 
 <footer>
-  Connecticut College Strength and Conditioning · Data refreshes hourly via the sync; this page re-checks every 15 minutes and on demand with Sync now · Class times are exact; travel is 15 minutes each way between academic buildings and training.
+  Connecticut College Strength and Conditioning · Data refreshes every 15 minutes via the sync; this page re-checks every 15 minutes, and Sync now requests a real sync run with an automatic re-check about 3 minutes later · Class times are exact; travel is 15 minutes each way between academic buildings and training.
 </footer>
 
 <dialog id="confirmDlg" aria-labelledby="dlgTitle">
@@ -513,7 +513,7 @@ function computeHeat(team, an){
   return heat;
 }
 
-/* ============ Actions (via Coach Actions form + hourly sync) ============ */
+/* ============ Actions (via Coach Actions form + the sync) ============ */
 function showBanner(msg, ok){
   var b=$("banner");
   b.textContent=msg;
@@ -696,7 +696,7 @@ function renderLists(team, an){
 function renderSubmissions(team, an){
   var el=$("subList");
   if (!an.subs.length){
-    el.innerHTML='<div class="empty">No submissions yet for '+esc(team.name)+' — '+esc(state.semester)+'. They will appear here as athletes submit on the student schedule form — tap Sync now at the top to check for the newest published data.</div>';
+    el.innerHTML='<div class="empty">No submissions yet for '+esc(team.name)+' — '+esc(state.semester)+'. They will appear here as athletes submit on the student schedule form — tap Sync now at the top to request a sync and check for the newest data.</div>';
     return;
   }
   el.innerHTML=an.subs.map(function(s, idx){
@@ -774,7 +774,7 @@ function updateFreshness(){
   var gen=DATA && DATA.generatedAt?fmtDateTime(DATA.generatedAt):"unknown";
   $("freshnessText").innerHTML='<span>Data updated <strong>'+esc(gen)+'</strong></span>'+
     (lastLoadAt?' <span>· Last checked <strong>'+esc(fmtClock(new Date(lastLoadAt)))+' ET</strong></span>':"")+
-    ' <span>· Source: live coach data file (sync publishes hourly; this page re-checks every 15 min)</span>'+
+    ' <span>· Source: live coach data file (sync publishes every 15 min; this page re-checks every 15 min)</span>'+
     ' <span>· Showing <strong>'+esc(state.semester)+'</strong> — use the semester switch to change</span>';
 }
 function loadData(manual){
@@ -805,7 +805,7 @@ function loadData(manual){
     $("app").hidden=false;
     updateFreshness();
     render();
-    if (manual) showBanner("Synced — you're looking at the newest published data (updated "+(DATA.generatedAt?fmtDateTime(DATA.generatedAt):"unknown")+"). New form submissions and any pending actions appear after the next hourly sync publishes them.", true);
+    if (manual) showBanner("Refreshed — you're looking at the newest published data (updated "+(DATA.generatedAt?fmtDateTime(DATA.generatedAt):"unknown")+"). New form submissions and any pending actions appear after the next sync publishes them (every 15 minutes, or about 2–3 minutes after a Sync now request).", true);
   }).catch(function(){
     if (!DATA){
       $("loading").hidden=true;
@@ -818,6 +818,37 @@ function loadData(manual){
   }).then(function(){
     loadInFlight = false;
     if (btn){ btn.disabled=false; btn.classList.remove("spinning"); if (label) label.textContent="Sync now"; }
+  });
+}
+
+/* ============ Sync now: request a real sync, refresh, re-check in ~3 min ============ */
+var syncInFlight = false;
+var syncRecheckTimer = null;
+function requestSync(){
+  if (syncInFlight) return;
+  syncInFlight = true;
+  var btn=$("refreshBtn"), label=$("refreshBtnLabel");
+  if (btn){ btn.disabled=true; btn.classList.add("spinning"); if (label) label.textContent="Syncing…"; }
+  /* Post SYNC_NOW to the same Coach Actions form the delete/edit buttons use;
+     only the Action field is set, everything else stays blank. A watcher picks
+     the request up within about a minute and runs the real sync. */
+  postAction({action:"SYNC_NOW"}).then(function(){
+    showBanner("Sync requested — a watcher picks it up within about a minute and runs the real sync. New submissions and pending changes land in about 2–3 minutes; this page re-checks on its own then.", true);
+  }).catch(function(){
+    showBanner("Couldn't send the sync request just now — check your connection and try Sync now again. Showing the newest published data in the meantime.", false);
+  }).then(function(){
+    syncInFlight = false;
+    /* Re-fetch the data file right away, exactly as the button did before.
+       (loadData's completion also restores the button's label and spin state.) */
+    loadData(false);
+    /* One extra timed re-check ~3 minutes later, when the requested sync's new
+       data should be published. loadData keeps the selected team and semester,
+       and render() keeps any open heat-map cell. */
+    if (syncRecheckTimer) clearTimeout(syncRecheckTimer);
+    syncRecheckTimer = setTimeout(function(){
+      syncRecheckTimer = null;
+      loadData(false);
+    }, 3*60*1000);
   });
 }
 
@@ -844,7 +875,7 @@ function init(){
       "Add request for "+name+" ("+year+") to "+team.name+" sent", $("addBtn"));
     $("addName").value="";
   });
-  $("refreshBtn").addEventListener("click", function(){ loadData(true); });
+  $("refreshBtn").addEventListener("click", requestSync);
 
   setSemester(state.semester, true);
   loadData(false);
