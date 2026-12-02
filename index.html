@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Team Schedule Form</title>
+    <style>
+      :root {
+        --navy: #002F5F;
+        --navy-deep: #00234A;
+        --sky: #9EC3DE;
+        --sky-soft: #E3EEF7;
+        --ink: #12283F;
+        --muted: #4A6076;
+        --bg: #F4F8FB;
+        --card: #FFFFFF;
+        --line: #C9DCEC;
+        --chip-bg: #FFFFFF;
+        --error-bg: #E3EEF7;
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --navy: #9EC3DE;
+          --navy-deep: #9EC3DE;
+          --sky: #9EC3DE;
+          --sky-soft: #0E3358;
+          --ink: #EAF2F9;
+          --muted: #A9C4DC;
+          --bg: #001A36;
+          --card: #00234A;
+          --line: #1D4A77;
+          --chip-bg: #002A52;
+          --error-bg: #0E3358;
+          color-scheme: dark;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 16px;
+        line-height: 1.45;
+        padding-bottom: 96px;
+      }
+      .wrap { max-width: 660px; margin: 0 auto; padding: 0 14px; }
+
+      header.masthead {
+        background: #002F5F;
+        color: #FFFFFF;
+        padding: 22px 0 20px;
+        margin-bottom: 18px;
+      }
+      header.masthead .school {
+        font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+        color: #9EC3DE; margin: 0 0 4px;
+      }
+      header.masthead h1 { font-size: 26px; line-height: 1.15; margin: 0 0 6px; font-weight: 800; }
+      header.masthead p { margin: 0; font-size: 15px; color: #D7E7F4; max-width: 34em; }
+
+      section.card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 16px 14px 18px;
+        margin-bottom: 14px;
+      }
+      section.card > h2 {
+        font-size: 17px; margin: 0 0 4px; font-weight: 700; color: var(--navy-deep);
+        display: flex; align-items: baseline; gap: 8px;
+      }
+      @media (prefers-color-scheme: dark) { section.card > h2 { color: var(--sky); } }
+      section.card > h2 .step {
+        flex: none; width: 24px; height: 24px; border-radius: 50%;
+        background: #002F5F; color: #fff; font-size: 13px; font-weight: 700;
+        display: inline-flex; align-items: center; justify-content: center;
+        transform: translateY(4px);
+      }
+      .hint { margin: 2px 0 12px; font-size: 14px; color: var(--muted); }
+
+      /* Semester toggle */
+      .seg { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+      .seg button {
+        min-height: 56px; border-radius: 8px; border: 2px solid var(--line);
+        background: var(--chip-bg); color: var(--ink);
+        font-size: 17px; font-weight: 700; cursor: pointer; padding: 10px 6px;
+      }
+      .seg button[aria-pressed="true"] { background: #002F5F; border-color: #002F5F; color: #fff; }
+
+      label.field-label { display: block; font-weight: 700; font-size: 15px; margin: 0 0 6px; }
+      select, input[type="text"], textarea {
+        width: 100%; font-size: 16px; color: var(--ink);
+        background: var(--chip-bg); border: 1.5px solid var(--line); border-radius: 8px;
+        padding: 12px; min-height: 52px; appearance: none;
+      }
+      select {
+        background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+        background-position: calc(100% - 20px) 50%, calc(100% - 14px) 50%;
+        background-size: 6px 6px; background-repeat: no-repeat;
+        padding-right: 36px;
+      }
+      textarea { min-height: 92px; resize: vertical; }
+      select:disabled { opacity: .55; }
+      .sub-block { margin-top: 14px; }
+      .hidden { display: none !important; }
+
+      /* Class-year chips */
+      .year-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+      .year-row button {
+        min-height: 48px; border-radius: 8px; border: 2px solid var(--line);
+        background: var(--chip-bg); color: var(--ink); font-size: 16px; font-weight: 700; cursor: pointer;
+      }
+      .year-row button[aria-pressed="true"] { background: #002F5F; border-color: #002F5F; color: #fff; }
+
+      /* Day sections */
+      .day { border-top: 1px solid var(--line); padding: 14px 0 4px; }
+      .day:first-of-type { border-top: none; padding-top: 2px; }
+      .day-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 2px; }
+      .day-head h3 { font-size: 16px; margin: 0; font-weight: 700; }
+      .day-count {
+        font-size: 12.5px; font-weight: 700; color: var(--muted);
+        background: var(--sky-soft); border-radius: 999px; padding: 3px 10px; white-space: nowrap;
+      }
+      .day-count.has { background: #002F5F; color: #fff; }
+      .day-note { font-size: 13px; color: var(--muted); margin: 0 0 8px; }
+      .group-label {
+        font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+        color: var(--muted); margin: 12px 0 6px;
+      }
+      .chips { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+      @media (min-width: 560px) { .chips { grid-template-columns: repeat(3, 1fr); } }
+      .chip {
+        min-height: 50px; border-radius: 8px; border: 2px solid var(--line);
+        background: var(--chip-bg); color: var(--ink);
+        font-size: 14.5px; font-weight: 600; cursor: pointer; padding: 8px 6px;
+        display: flex; align-items: center; justify-content: center; text-align: center; gap: 5px;
+      }
+      .chip .tick { display: none; font-weight: 800; }
+      .chip[aria-pressed="true"] { background: #002F5F; border-color: #002F5F; color: #fff; }
+      .chip[aria-pressed="true"] .tick { display: inline; }
+
+      .field-error {
+        display: none; margin-top: 10px; padding: 10px 12px; border-radius: 8px;
+        background: var(--error-bg); border: 1.5px solid #002F5F;
+        font-size: 14.5px; font-weight: 600; color: var(--ink);
+      }
+      @media (prefers-color-scheme: dark) { .field-error { border-color: var(--sky); } }
+      .field-error.show { display: block; }
+
+      /* Sticky submit bar */
+      .submit-bar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+        background: var(--card); border-top: 1px solid var(--line);
+        padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      }
+      .submit-bar .inner { max-width: 660px; margin: 0 auto; }
+      #submitBtn {
+        width: 100%; min-height: 56px; border: none; border-radius: 10px;
+        background: #002F5F; color: #fff; font-size: 18px; font-weight: 800; cursor: pointer;
+      }
+      #submitBtn:disabled { opacity: .6; cursor: default; }
+      .submit-status { font-size: 14px; text-align: center; margin: 8px 0 0; color: var(--muted); min-height: 1.2em; }
+      .submit-status.err { color: var(--ink); font-weight: 700; }
+
+      /* Confirmation */
+      .confirm { text-align: center; padding: 34px 18px 30px; }
+      .confirm .check {
+        width: 64px; height: 64px; border-radius: 50%; background: #002F5F; color: #fff;
+        font-size: 32px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;
+      }
+      .confirm h2 { font-size: 22px; margin: 0 0 8px; color: var(--ink); }
+      .confirm p { margin: 0 0 6px; font-size: 16px; }
+      .confirm .summary { color: var(--muted); font-size: 15px; }
+    </style>
