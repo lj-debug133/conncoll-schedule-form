@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T02:52:24.045769+00:00",
+ "generatedAt": "2026-12-03T03:17:20.111842+00:00",
  "teams": [
   {
    "id": 1,
@@ -3924,61 +3924,6 @@
    "createdAt": "2026-12-03T02:03:22.294Z"
   },
   {
-   "semester": "Fall 2026",
-   "teamId": 1,
-   "teamName": "Men's Soccer",
-   "athleteName": "Connor Taylor",
-   "classYear": "Fy.",
-   "blocks": [
-    {
-     "day": "Mon",
-     "blockId": "m50-1025"
-    },
-    {
-     "day": "Tue",
-     "blockId": "t50-0800"
-    },
-    {
-     "day": "Tue",
-     "blockId": "t75-0900"
-    },
-    {
-     "day": "Tue",
-     "blockId": "t75-1025"
-    },
-    {
-     "day": "Tue",
-     "blockId": "t75-1150"
-    },
-    {
-     "day": "Tue",
-     "blockId": "t75-1445"
-    },
-    {
-     "day": "Wed",
-     "blockId": "lab-1315"
-    },
-    {
-     "day": "Thu",
-     "blockId": "r50-0800"
-    },
-    {
-     "day": "Thu",
-     "blockId": "r75-1025"
-    },
-    {
-     "day": "Thu",
-     "blockId": "r75-1150"
-    },
-    {
-     "day": "Thu",
-     "blockId": "r75-1445"
-    }
-   ],
-   "notes": "",
-   "createdAt": "2026-12-03T02:03:26.921Z"
-  },
-  {
    "semester": "Spring 2027",
    "teamId": 1,
    "teamName": "Men's Soccer",
@@ -4490,6 +4435,104 @@
    ],
    "notes": "",
    "createdAt": "2026-12-03T02:50:42.264Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Connor Taylor",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m50-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t50-0800"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1150"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r50-0800"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1150"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T03:10:45.967Z"
+  },
+  {
+   "semester": "Spring 2027",
+   "teamId": 1,
+   "teamName": "Men's Soccer",
+   "athleteName": "Devin Kellan",
+   "classYear": "Fy.",
+   "blocks": [
+    {
+     "day": "Mon",
+     "blockId": "m75-1025"
+    },
+    {
+     "day": "Mon",
+     "blockId": "lab-1315"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-0900"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1025"
+    },
+    {
+     "day": "Tue",
+     "blockId": "t75-1445"
+    },
+    {
+     "day": "Wed",
+     "blockId": "w75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1025"
+    },
+    {
+     "day": "Thu",
+     "blockId": "r75-1445"
+    }
+   ],
+   "notes": "",
+   "createdAt": "2026-12-03T03:10:48.517Z"
   }
  ]
 }
